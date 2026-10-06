@@ -101,6 +101,11 @@
 #include "modules/StatusMessageModule.h"
 #endif
 
+#ifdef ENABLE_DTN_MODULE
+#include "modules/DTNModule.h"
+#endif
+
+
 #if defined(HAS_HARDWARE_WATCHDOG)
 #include "watchdog/watchdogThread.h"
 #endif
@@ -242,6 +247,11 @@ void setupModules()
 #if !MESHTASTIC_EXCLUDE_EXTERNALNOTIFICATION
     externalNotificationModule = new ExternalNotificationModule();
 #endif
+
+#ifdef ENABLE_DTN_MODULE
+    dtnModule = new DTNModule();
+#endif
+
 #if !MESHTASTIC_EXCLUDE_RANGETEST && !MESHTASTIC_EXCLUDE_GPS
     if (moduleConfig.has_range_test && moduleConfig.range_test.enabled)
         new RangeTestModule();
