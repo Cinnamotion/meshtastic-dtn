@@ -4,6 +4,7 @@
 #include "mesh/generated/meshtastic/mesh.pb.h"
 #include "FSCommon.h"
 #include "mesh/MeshService.h"
+#include "mesh/Throttle.h"
 
 #ifdef ENABLE_DTN_MODULE
 
@@ -13,40 +14,40 @@ DTNModule::DTNModule()
     : concurrency::OSThread("DTNModule"), MeshModule("DTNModule")
 {
     isPromiscuous = true;
-    LOG_INFO("Init DTN Module");
-    
-    // Suscribirse a los cambios en los nodos (Descubrimiento pasivo)
+    LOG_INFO("Init DTN Module (Sprint 3: Spray and Wait & Passive Discovery)");
+
+    // Suscripción al patrón Observer para escuchar cambios en NodeDB
     observe(&nodeDB->newStatus);
 
-    // Test LittleFS access
+    // Inicialización del sistema de archivos LittleFS
     if (FSBegin()) {
-        LOG_INFO("DTN: LittleFS initialized correctly. DTN is ready.");
+        LOG_INFO("DTN: LittleFS inicializado correctamente.");
         is_ready = true;
         loadIndexFromFlash();
     } else {
-        LOG_ERROR("DTN: Failed to initialize LittleFS. Disabling DTN.");
+        LOG_ERROR("DTN: Error inicializando LittleFS. Modulo deshabilitado.");
     }
 }
 
+DTNModule::~DTNModule() {}
+
 void DTNModule::loadIndexFromFlash()
 {
-    LOG_INFO("DTN: Cargando indice de mensajes desde la Flash...");
+    LOG_INFO("DTN: Cargando indice de mensajes retenidos desde Flash...");
     stored_index.clear();
 
     bool wasLimited = false;
-    // getFiles from root, max 4096 files
     auto files = getFiles("/", 1, 4096, &wasLimited);
-    
-    for (const auto& file : files) {
+
+    for (const auto &file : files) {
         if (strncmp(file.file_name, "/dtn_", 5) == 0 || strncmp(file.file_name, "dtn_", 4) == 0) {
-            
             uint32_t id = 0;
             unsigned int spray_count = 0;
             int parsed = sscanf(file.file_name, "/dtn_%u_%u.bin", &id, &spray_count);
             if (parsed != 2) parsed = sscanf(file.file_name, "dtn_%u_%u.bin", &id, &spray_count);
-            
+
             if (parsed != 2) {
-                // Compatibilidad con formato antiguo
+                // Compatibilidad con formato de Sprint 2 sin contador
                 parsed = sscanf(file.file_name, "/dtn_%u.bin", &id);
                 if (parsed != 1) parsed = sscanf(file.file_name, "dtn_%u.bin", &id);
                 if (parsed == 1) spray_count = 0;
@@ -63,118 +64,194 @@ void DTNModule::loadIndexFromFlash()
                         meshtastic_MeshPacket mp = meshtastic_MeshPacket_init_zero;
                         pb_istream_t stream = pb_istream_from_buffer(buffer, read_bytes);
                         if (pb_decode(&stream, meshtastic_MeshPacket_fields, &mp)) {
-                            stored_index.push_back({mp.id, mp.to, (uint8_t)spray_count});
+                            DTNMessageIndex entry;
+                            entry.id = mp.id;
+                            entry.to = mp.to;
+                            entry.spray_count = (uint8_t)spray_count;
+                            if (mp.from != 0) {
+                                entry.relayed_nodes.push_back(mp.from);
+                            }
+                            stored_index.push_back(entry);
                         } else {
-                            LOG_WARN("DTN: Error decodificando %s", file.file_name);
+                            LOG_WARN("DTN: Archivo corrupto %s, descartando", file.file_name);
+                            FSCom.remove(file.file_name);
                         }
                     }
                 }
             }
         }
     }
-    LOG_INFO("DTN: Indice cargado con %u mensajes.", stored_index.size());
+    LOG_INFO("DTN: Indice cargado con %u mensajes retenidos.", stored_index.size());
 }
 
-DTNModule::~DTNModule() {}
+bool DTNModule::isPacketStored(uint32_t id) const
+{
+    for (const auto &item : stored_index) {
+        if (item.id == id) return true;
+    }
+    return false;
+}
+
+bool DTNModule::isValidNeighbor(const meshtastic_NodeInfoLite *node) const
+{
+    if (!node || node->num == 0 || node->num == myNodeInfo.my_node_num) {
+        return false;
+    }
+    if (node->is_ignored) {
+        return false;
+    }
+    if (node->via_mqtt) {
+        return false; // Solo contactos de radio LoRa directa (OE3)
+    }
+    if (node->has_hops_away && node->hops_away > 0) {
+        return false; // Solo nodos adyacentes a 0 saltos
+    }
+    if (sinceLastSeen(node) > CONTACT_MAX_AGE_SECS) {
+        return false; // Contacto fuera de la ventana activa de 120 segundos
+    }
+    return true;
+}
+
+bool DTNModule::alreadyRelayedTo(const DTNMessageIndex &msg, uint32_t nodeNum) const
+{
+    for (uint32_t n : msg.relayed_nodes) {
+        if (n == nodeNum) return true;
+    }
+    return false;
+}
+
+bool DTNModule::dispatchPacket(DTNMessageIndex &msg, uint32_t targetNode, bool isDestination)
+{
+    char filename[32];
+    snprintf(filename, sizeof(filename), "/dtn_%u_%u.bin", msg.id, msg.spray_count);
+    if (!FSCom.exists(filename)) {
+        snprintf(filename, sizeof(filename), "/dtn_%u.bin", msg.id);
+        if (!FSCom.exists(filename)) {
+            LOG_WARN("DTN: Archivo para paquete %u no existe en Flash", msg.id);
+            return false;
+        }
+    }
+
+    File f = FSCom.open(filename, FILE_O_READ);
+    if (!f) {
+        LOG_ERROR("DTN: Error abriendo %s", filename);
+        return false;
+    }
+
+    uint8_t buffer[meshtastic_MeshPacket_size];
+    size_t read_bytes = f.read(buffer, sizeof(buffer));
+    f.close();
+
+    if (read_bytes == 0) {
+        LOG_ERROR("DTN: Archivo vacio %s", filename);
+        FSCom.remove(filename);
+        return false;
+    }
+
+    meshtastic_MeshPacket decoded = meshtastic_MeshPacket_init_zero;
+    pb_istream_t stream = pb_istream_from_buffer(buffer, read_bytes);
+    if (!pb_decode(&stream, meshtastic_MeshPacket_fields, &decoded)) {
+        LOG_ERROR("DTN: Fallo decodificacion Nanopb paquete %u", msg.id);
+        FSCom.remove(filename);
+        return false;
+    }
+
+    LOG_INFO("DTN: Despachando paquete %u hacia nodo 0x%x (%s - Spray %u/%u)",
+             decoded.id, targetNode, isDestination ? "Destino Final" : "Relevo Spray",
+             msg.spray_count + 1, SPRAY_LIMIT);
+
+    meshtastic_MeshPacket *p = packetPool.allocZeroed();
+    *p = decoded;
+    service->sendToMesh(p, RX_SRC_LOCAL, false);
+
+    last_tx_ms = millis();
+    msg.relayed_nodes.push_back(targetNode);
+
+    if (isDestination && msg.to != NODENUM_BROADCAST) {
+        LOG_INFO("DTN: Entrega directa completada para paquete %u. Custodia finalizada.", msg.id);
+        FSCom.remove(filename);
+        return true;
+    }
+
+    msg.spray_count++;
+    char new_filename[32];
+    snprintf(new_filename, sizeof(new_filename), "/dtn_%u_%u.bin", msg.id, msg.spray_count);
+    renameFile(filename, new_filename);
+
+    if (msg.spray_count >= SPRAY_LIMIT) {
+        LOG_INFO("DTN: Paquete %u alcanzo cota Spray (%u/%u). Entrando en fase WAIT.",
+                 msg.id, msg.spray_count, SPRAY_LIMIT);
+    }
+
+    return true;
+}
 
 int32_t DTNModule::runOnce()
 {
-    if (!is_ready) return disable(); // Stop thread if FS failed
+    if (!is_ready) return disable();
 
-    if (!nodeDB || !nodeDB->meshNodes) return 10000;
-
-    bool contact_available = false;
-    // Buscar si hay algún nodo reciente
-    for (const auto& node : *(nodeDB->meshNodes)) {
-        if (node.num == myNodeInfo.my_node_num) continue;
-        
-        // Si el nodo fue visto en los últimos 2 minutos
-        if (sinceLastSeen(&node) < 120) {
-            contact_available = true;
-            break;
-        }
+    if (stored_index.empty() || !nodeDB || !nodeDB->meshNodes) {
+        return 5000;
     }
 
-    if (contact_available && !stored_index.empty()) {
-        LOG_INFO("DTN: Nodo cercano detectado. Revisando %u mensajes retenidos...", stored_index.size());
-        
-        for (auto it = stored_index.begin(); it != stored_index.end(); ) {
-            char filename[32];
-            snprintf(filename, sizeof(filename), "/dtn_%u_%u.bin", it->id, it->spray_count);
-            if (!FSCom.exists(filename)) {
-                snprintf(filename, sizeof(filename), "/dtn_%u.bin", it->id);
-            }
-            
-            File f = FSCom.open(filename, FILE_O_READ);
-            if (f) {
-                uint8_t buffer[meshtastic_MeshPacket_size];
-                size_t read_bytes = f.read(buffer, sizeof(buffer));
-                f.close();
+    // Rate limiting para no saturar el canal de radio LoRa (RF-06)
+    if (Throttle::isWithinTimespanMs(last_tx_ms, MIN_TX_INTERVAL_MS)) {
+        uint32_t elapsed = millis() - last_tx_ms;
+        return (elapsed < MIN_TX_INTERVAL_MS) ? (MIN_TX_INTERVAL_MS - elapsed) : 100;
+    }
 
-                if (read_bytes > 0) {
-                    meshtastic_MeshPacket decoded = meshtastic_MeshPacket_init_zero;
-                    pb_istream_t stream = pb_istream_from_buffer(buffer, read_bytes);
-                    if (pb_decode(&stream, meshtastic_MeshPacket_fields, &decoded)) {
-                        LOG_INFO("DTN: Reinyectando paquete %u (Spray %u/5)", decoded.id, it->spray_count + 1);
-                        
-                        meshtastic_MeshPacket *p = packetPool.allocZeroed();
-                        *p = decoded;
-                        
-                        // Enviar el paquete a la red real (Service se encarga de enrutarlo y liberarlo)
-                        service->sendToMesh(p, RX_SRC_LOCAL, false);
-                        
-                        // Logica de Spray: Incrementar contador
-                        it->spray_count++;
-                        if (it->spray_count >= 5) {
-                            LOG_INFO("DTN: Limite de Spray (5) alcanzado para paquete %u. Eliminando de la memoria Flash.", decoded.id);
-                            FSCom.remove(filename);
-                            it = stored_index.erase(it);
-                            continue; // Saltar el incremento manual del iterador
-                        } else {
-                            char new_filename[32];
-                            snprintf(new_filename, sizeof(new_filename), "/dtn_%u_%u.bin", it->id, it->spray_count);
-                            renameFile(filename, new_filename);
-                            ++it;
-                            continue;
-                        }
+    for (auto it = stored_index.begin(); it != stored_index.end(); ) {
+        // Prioridad 1: Destinatario directo en rango (Fase Wait completada)
+        if (it->to != NODENUM_BROADCAST) {
+            meshtastic_NodeInfoLite *dest = nodeDB->getMeshNode(it->to);
+            if (dest && isValidNeighbor(dest)) {
+                if (dispatchPacket(*it, it->to, true)) {
+                    it = stored_index.erase(it);
+                    return MIN_TX_INTERVAL_MS;
+                }
+            }
+        }
+
+        // Prioridad 2: Difusión controlada Spray a nodos vecinos no visitados
+        if (it->spray_count < SPRAY_LIMIT) {
+            bool dispatched = false;
+            for (const auto &node : *(nodeDB->meshNodes)) {
+                if (!isValidNeighbor(&node)) continue;
+                if (node.num == it->to) continue; // Destino ya evaluado
+
+                if (!alreadyRelayedTo(*it, node.num)) {
+                    if (dispatchPacket(*it, node.num, false)) {
+                        dispatched = true;
+                        break;
                     }
                 }
-                // Si la decodificación falla, borrar archivo corrupto
-                FSCom.remove(filename);
             }
-            // Remover del índice si el archivo no existía o estaba corrupto
-            it = stored_index.erase(it);
+            if (dispatched) {
+                return MIN_TX_INTERVAL_MS;
+            }
         }
+
+        ++it;
     }
 
-    // Volver a dormir
-    return 10000;
+    return 5000;
 }
 
 int DTNModule::onNotify(const meshtastic::NodeStatus *status)
 {
     if (!status || !is_ready) return 0;
-    
-    int current_online = status->getNumOnline();
-    LOG_INFO("DTN: Cambio detectado en NodeDB. Nodos Online: %d, Total Nodos: %d", 
-             current_online, status->getNumTotal());
-    
-    // Solo despertar si detectamos un NODO NUEVO conectándose (incremento de nodos online)
-    if (current_online > last_online_count && current_online > 1) {
-        LOG_INFO("DTN: ¡Encuentro detectado! Nuevo nodo en el area. Iniciando Spray...");
-        this->setIntervalFromNow(10);
-    }
-    
-    last_online_count = current_online;
+
+    // Reactivar inmediatamente el hilo para evaluar la presencia del nuevo contacto
+    setIntervalFromNow(100);
     return 0;
 }
 
 bool DTNModule::wantPacket(const meshtastic_MeshPacket *p)
 {
-    // Intercept only text and telemetry packets as per proposal
+    if (!p) return false;
+
     switch (p->decoded.portnum) {
         case meshtastic_PortNum_TEXT_MESSAGE_APP:
-        case meshtastic_PortNum_TELEMETRY_APP:
             return true;
         default:
             return false;
@@ -183,33 +260,24 @@ bool DTNModule::wantPacket(const meshtastic_MeshPacket *p)
 
 ProcessMessage DTNModule::handleReceived(const meshtastic_MeshPacket &mp)
 {
-    // Solo interceptar paquetes que no van dirigidos a nosotros (son para enrutamiento)
-    // O si son locales y no pueden ser enviados.
-    // Para la prueba de concepto, guardaremos todos los paquetes de texto/telemetría válidos
-    
-    // Crear un nombre de archivo único basado en el ID del paquete con contador 0
-    char filename[32];
-    snprintf(filename, sizeof(filename), "/dtn_%u_0.bin", mp.id);
+    if (!is_ready) return ProcessMessage::CONTINUE;
 
-    // Si ya existe (con contador 0 o más), evitamos sobrescribir la misma carga útil
-    char old_filename[32];
-    snprintf(old_filename, sizeof(old_filename), "/dtn_%u.bin", mp.id);
-    if (FSCom.exists(filename) || FSCom.exists(old_filename)) {
+    if (isPacketStored(mp.id)) {
         return ProcessMessage::CONTINUE;
     }
 
-    // Preparar el buffer de serialización
+    char filename[32];
+    snprintf(filename, sizeof(filename), "/dtn_%u_0.bin", mp.id);
+
     uint8_t buffer[meshtastic_MeshPacket_size];
     pb_ostream_t stream = pb_ostream_from_buffer(buffer, sizeof(buffer));
 
-    // Serializar el paquete
     bool status = pb_encode(&stream, meshtastic_MeshPacket_fields, &mp);
     if (!status) {
         LOG_ERROR("DTN: Error serializando paquete %u: %s", mp.id, PB_GET_ERROR(&stream));
         return ProcessMessage::CONTINUE;
     }
 
-    // Guardar físicamente en LittleFS
     File file = FSCom.open(filename, FILE_O_WRITE);
     if (!file) {
         LOG_ERROR("DTN: Error abriendo archivo %s para escritura", filename);
@@ -218,11 +286,20 @@ ProcessMessage DTNModule::handleReceived(const meshtastic_MeshPacket &mp)
 
     file.write(buffer, stream.bytes_written);
     file.close();
-    
-    // Añadir al indice en RAM
-    stored_index.push_back({mp.id, mp.to, 0});
 
-    LOG_INFO("DTN: Paquete %u guardado en LittleFS (%d bytes). Total indexados: %u", mp.id, stream.bytes_written, stored_index.size());
+    DTNMessageIndex entry;
+    entry.id = mp.id;
+    entry.to = mp.to;
+    entry.spray_count = 0;
+    if (mp.from != 0) {
+        entry.relayed_nodes.push_back(mp.from);
+    }
+    stored_index.push_back(entry);
+
+    LOG_INFO("DTN: Paquete critico %u retenido en LittleFS (%d bytes). En cola: %u",
+             mp.id, stream.bytes_written, stored_index.size());
+
+    setIntervalFromNow(500);
 
     return ProcessMessage::CONTINUE;
 }

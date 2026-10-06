@@ -6,33 +6,48 @@
 #include "Observer.h"
 #include <vector>
 
+// Estructura en RAM para indexar los mensajes retenidos en LittleFS
 struct DTNMessageIndex {
-    uint32_t id;
-    uint32_t to;
-    uint8_t spray_count;
+    uint32_t id;                        // ID único del paquete
+    uint32_t to;                        // Destinatario (0xFFFFFFFF para broadcast / nodo específico)
+    uint8_t spray_count;                // Cantidad de réplicas distribuidas (0 a L)
+    std::vector<uint32_t> relayed_nodes;// Historial de nodos a los que ya se entregó copia
 };
 
 class DTNModule : private concurrency::OSThread, public MeshModule, public Observer<const meshtastic::NodeStatus *>
 {
     bool is_ready = false;
-    int last_online_count = 0;
+    uint32_t last_tx_ms = 0;            // Marca de tiempo de la última transmisión LoRa
     std::vector<DTNMessageIndex> stored_index;
 
-    // Load initial index from LittleFS on boot
+    // Parámetros algorítmicos del Sprint 3
+    static constexpr uint8_t SPRAY_LIMIT = 5;               // Cota máxima L de réplicas en Spray and Wait (OE2)
+    static constexpr uint32_t CONTACT_MAX_AGE_SECS = 120;   // Ventana temporal para considerar un contacto activo (OE3)
+    static constexpr uint32_t MIN_TX_INTERVAL_MS = 2500;    // Pausa mínima entre envíos LoRa para no saturar el canal (RF-06)
+
+    // Carga inicial y reconstrucción desde Flash tras arranque
     void loadIndexFromFlash();
+
+    // Verificaciones internas
+    bool isPacketStored(uint32_t id) const;
+    bool isValidNeighbor(const meshtastic_NodeInfoLite *node) const;
+    bool alreadyRelayedTo(const DTNMessageIndex &msg, uint32_t nodeNum) const;
+
+    // Despacho de paquete por radio LoRa
+    bool dispatchPacket(DTNMessageIndex &msg, uint32_t targetNode, bool isDestination);
 
   public:
     DTNModule();
     virtual ~DTNModule();
 
-    // Async thread loop for DTN logic
+    // Ciclo del hilo cooperativo FreeRTOS (RNF-05)
     virtual int32_t runOnce() override;
 
-    // MeshModule overrides for intercepting packets
+    // Intercepción selectiva de paquetes críticos (RF-01, RNF-03)
     virtual bool wantPacket(const meshtastic_MeshPacket *p) override;
     virtual ProcessMessage handleReceived(const meshtastic_MeshPacket &mp) override;
 
-    // Observer override for NodeDB discovery events
+    // Escucha pasiva de cambios en la tabla NodeDB nativa (OE3 / RF-03)
     virtual int onNotify(const meshtastic::NodeStatus *status) override;
 };
 
