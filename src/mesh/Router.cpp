@@ -257,6 +257,8 @@ ErrorCode Router::sendLocal(meshtastic_MeshPacket *p, RxSource src)
         // this allows local apps (and PCs) to see broadcasts sourced locally
         if (isBroadcast(p->to)) {
             handleReceived(p, src);
+        } else {
+            MeshModule::callModules(*p, src);
         }
 
         // don't override if a channel was requested and no need to set it when PKI is enforced

@@ -869,7 +869,7 @@ void setup()
         setenv("TZ", config.device.tzdef, 1);
     } else {
         if (strncmp((const char *)slipstreamTZString, "tzpl", 4) == 0) {
-            setenv("TZ", "GMT0", 1);
+            setenv("TZ", "CLT4CLST,M9.1.0/0,M4.1.0/0", 1);
         } else {
             setenv("TZ", (const char *)slipstreamTZString, 1);
             strcpy(config.device.tzdef, (const char *)slipstreamTZString);

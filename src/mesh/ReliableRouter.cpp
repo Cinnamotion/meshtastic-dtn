@@ -7,6 +7,9 @@
 #include "mesh-pb-constants.h"
 #include "modules/NodeInfoModule.h"
 #include "modules/RoutingModule.h"
+#ifdef ENABLE_DTN_MODULE
+#include "modules/DTNModule.h"
+#endif
 
 // ReliableRouter::ReliableRouter() {}
 
@@ -59,6 +62,11 @@ bool ReliableRouter::shouldFilterReceived(const meshtastic_MeshPacket *p)
             // Only stop retransmissions if the rebroadcast came via LoRa
             if (p->transport_mechanism == meshtastic_MeshPacket_TransportMechanism_TRANSPORT_LORA) {
                 stopRetransmission(key);
+#ifdef ENABLE_DTN_MODULE
+                if (dtnModule) {
+                    dtnModule->finalizeCustody(p->id);
+                }
+#endif
             }
         } else {
             LOG_DEBUG("Didn't find pending packet");
@@ -151,6 +159,11 @@ void ReliableRouter::sniffReceived(const meshtastic_MeshPacket *p, const meshtas
             LOG_DEBUG("Received a %s for 0x%x, stopping retransmissions", ackId ? "ACK" : "NAK", ackId);
             if (ackId) {
                 stopRetransmission(p->to, ackId);
+#ifdef ENABLE_DTN_MODULE
+                if (dtnModule) {
+                    dtnModule->finalizeCustody(ackId);
+                }
+#endif
             } else {
                 stopRetransmission(p->to, nakId);
             }

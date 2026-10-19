@@ -11,7 +11,13 @@ struct DTNMessageIndex {
     uint32_t id;                        // ID único del paquete
     uint32_t to;                        // Destinatario (0xFFFFFFFF para broadcast / nodo específico)
     uint8_t spray_count;                // Cantidad de réplicas distribuidas (0 a L)
+    uint32_t last_dispatch_ms = 0;      // Última vez que se despachó intento por radio
     std::vector<uint32_t> relayed_nodes;// Historial de nodos a los que ya se entregó copia
+};
+
+struct NeighborContact {
+    uint32_t nodeNum;
+    uint32_t last_seen_ms;
 };
 
 class DTNModule : private concurrency::OSThread, public MeshModule, public Observer<const meshtastic::NodeStatus *>
@@ -19,18 +25,20 @@ class DTNModule : private concurrency::OSThread, public MeshModule, public Obser
     bool is_ready = false;
     uint32_t last_tx_ms = 0;            // Marca de tiempo de la última transmisión LoRa
     std::vector<DTNMessageIndex> stored_index;
+    std::vector<NeighborContact> active_neighbors; // Vecinos vivos detectados por radio en esta sesión
 
     // Parámetros algorítmicos del Sprint 3
     static constexpr uint8_t SPRAY_LIMIT = 5;               // Cota máxima L de réplicas en Spray and Wait (OE2)
-    static constexpr uint32_t CONTACT_MAX_AGE_SECS = 120;   // Ventana temporal para considerar un contacto activo (OE3)
+    static constexpr uint32_t CONTACT_MAX_AGE_SECS = 45;    // Ventana de contacto activo en vivo (45 seg)
     static constexpr uint32_t MIN_TX_INTERVAL_MS = 2500;    // Pausa mínima entre envíos LoRa para no saturar el canal (RF-06)
 
     // Carga inicial y reconstrucción desde Flash tras arranque
     void loadIndexFromFlash();
 
-    // Verificaciones internas
+    // Verificaciones y contactos en vivo
     bool isPacketStored(uint32_t id) const;
-    bool isValidNeighbor(const meshtastic_NodeInfoLite *node) const;
+    void updateNeighborContact(uint32_t nodeNum);
+    bool isValidNeighbor(uint32_t nodeNum) const;
     bool alreadyRelayedTo(const DTNMessageIndex &msg, uint32_t nodeNum) const;
 
     // Despacho de paquete por radio LoRa
@@ -39,6 +47,9 @@ class DTNModule : private concurrency::OSThread, public MeshModule, public Obser
   public:
     DTNModule();
     virtual ~DTNModule();
+
+    // Finalización formal de custodia tras recibir confirmación ACK del receptor (RFC 5050)
+    bool finalizeCustody(uint32_t packetId);
 
     // Ciclo del hilo cooperativo FreeRTOS (RNF-05)
     virtual int32_t runOnce() override;

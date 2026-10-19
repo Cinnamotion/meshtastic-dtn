@@ -14,6 +14,8 @@ DTNModule::DTNModule()
     : concurrency::OSThread("DTNModule"), MeshModule("DTNModule")
 {
     isPromiscuous = true;
+    loopbackOk = true;   // Permite capturar paquetes generados por la app en el nodo local
+    encryptedOk = true;  // Permite capturar paquetes cifrados (DMs privados con PKI)
     LOG_INFO("Init DTN Module (Sprint 3: Spray and Wait & Passive Discovery)");
 
     // Suscripción al patrón Observer para escuchar cambios en NodeDB
@@ -40,18 +42,19 @@ void DTNModule::loadIndexFromFlash()
     auto files = getFiles("/", 1, 4096, &wasLimited);
 
     for (const auto &file : files) {
-        if (strncmp(file.file_name, "/dtn_", 5) == 0 || strncmp(file.file_name, "dtn_", 4) == 0) {
+        // Purgar archivos residuales antiguos de versiones previas (sin prefijo s3)
+        if ((strncmp(file.file_name, "/dtn_", 5) == 0 && strncmp(file.file_name, "/dtn_s3_", 8) != 0) ||
+            (strncmp(file.file_name, "dtn_", 4) == 0 && strncmp(file.file_name, "dtn_s3_", 7) != 0)) {
+            LOG_INFO("DTN: Purgando mensaje residual de pruebas previas: %s", file.file_name);
+            FSCom.remove(file.file_name);
+            continue;
+        }
+
+        if (strncmp(file.file_name, "/dtn_s3_", 8) == 0 || strncmp(file.file_name, "dtn_s3_", 7) == 0) {
             uint32_t id = 0;
             unsigned int spray_count = 0;
-            int parsed = sscanf(file.file_name, "/dtn_%u_%u.bin", &id, &spray_count);
-            if (parsed != 2) parsed = sscanf(file.file_name, "dtn_%u_%u.bin", &id, &spray_count);
-
-            if (parsed != 2) {
-                // Compatibilidad con formato de Sprint 2 sin contador
-                parsed = sscanf(file.file_name, "/dtn_%u.bin", &id);
-                if (parsed != 1) parsed = sscanf(file.file_name, "dtn_%u.bin", &id);
-                if (parsed == 1) spray_count = 0;
-            }
+            int parsed = sscanf(file.file_name, "/dtn_s3_%u_%u.bin", &id, &spray_count);
+            if (parsed != 2) parsed = sscanf(file.file_name, "dtn_s3_%u_%u.bin", &id, &spray_count);
 
             if (parsed > 0) {
                 File f = FSCom.open(file.file_name, FILE_O_READ);
@@ -92,24 +95,43 @@ bool DTNModule::isPacketStored(uint32_t id) const
     return false;
 }
 
-bool DTNModule::isValidNeighbor(const meshtastic_NodeInfoLite *node) const
+void DTNModule::updateNeighborContact(uint32_t nodeNum)
 {
-    if (!node || node->num == 0 || node->num == myNodeInfo.my_node_num) {
+    if (nodeNum == 0 || nodeNum == myNodeInfo.my_node_num || nodeNum == NODENUM_BROADCAST) return;
+
+    uint32_t now = millis();
+    bool isNew = true;
+    for (auto &c : active_neighbors) {
+        if (c.nodeNum == nodeNum) {
+            c.last_seen_ms = now;
+            isNew = false;
+            break;
+        }
+    }
+    if (isNew) {
+        active_neighbors.push_back({nodeNum, now});
+        LOG_INFO("DTN: ¡Contacto vivo por radio detectado!: nodo 0x%x (Vecinos activos: %u)",
+                 nodeNum, active_neighbors.size());
+    }
+    // Despertar inmediatamente el hilo de despacho DTN ante cualquier contacto o renovacion
+    setIntervalFromNow(100);
+}
+
+bool DTNModule::isValidNeighbor(uint32_t nodeNum) const
+{
+    if (nodeNum == 0 || nodeNum == myNodeInfo.my_node_num || nodeNum == NODENUM_BROADCAST) {
         return false;
     }
-    if (node->is_ignored) {
-        return false;
+
+    uint32_t now = millis();
+    for (const auto &c : active_neighbors) {
+        if (c.nodeNum == nodeNum) {
+            if (now >= c.last_seen_ms && (now - c.last_seen_ms) <= (CONTACT_MAX_AGE_SECS * 1000)) {
+                return true;
+            }
+        }
     }
-    if (node->via_mqtt) {
-        return false; // Solo contactos de radio LoRa directa (OE3)
-    }
-    if (node->has_hops_away && node->hops_away > 0) {
-        return false; // Solo nodos adyacentes a 0 saltos
-    }
-    if (sinceLastSeen(node) > CONTACT_MAX_AGE_SECS) {
-        return false; // Contacto fuera de la ventana activa de 120 segundos
-    }
-    return true;
+    return false;
 }
 
 bool DTNModule::alreadyRelayedTo(const DTNMessageIndex &msg, uint32_t nodeNum) const
@@ -123,13 +145,10 @@ bool DTNModule::alreadyRelayedTo(const DTNMessageIndex &msg, uint32_t nodeNum) c
 bool DTNModule::dispatchPacket(DTNMessageIndex &msg, uint32_t targetNode, bool isDestination)
 {
     char filename[32];
-    snprintf(filename, sizeof(filename), "/dtn_%u_%u.bin", msg.id, msg.spray_count);
+    snprintf(filename, sizeof(filename), "/dtn_s3_%u_%u.bin", msg.id, msg.spray_count);
     if (!FSCom.exists(filename)) {
-        snprintf(filename, sizeof(filename), "/dtn_%u.bin", msg.id);
-        if (!FSCom.exists(filename)) {
-            LOG_WARN("DTN: Archivo para paquete %u no existe en Flash", msg.id);
-            return false;
-        }
+        LOG_WARN("DTN: Archivo %s no existe en Flash", filename);
+        return false;
     }
 
     File f = FSCom.open(filename, FILE_O_READ);
@@ -162,20 +181,21 @@ bool DTNModule::dispatchPacket(DTNMessageIndex &msg, uint32_t targetNode, bool i
 
     meshtastic_MeshPacket *p = packetPool.allocZeroed();
     *p = decoded;
+    p->want_ack = true; // Exigir ACK para confirmar entrega antes de finalizar custodia
     service->sendToMesh(p, RX_SRC_LOCAL, false);
 
     last_tx_ms = millis();
+    msg.last_dispatch_ms = millis();
     msg.relayed_nodes.push_back(targetNode);
 
     if (isDestination && msg.to != NODENUM_BROADCAST) {
-        LOG_INFO("DTN: Entrega directa completada para paquete %u. Custodia finalizada.", msg.id);
-        FSCom.remove(filename);
+        LOG_INFO("DTN: Intento de entrega directa enviado para paquete %u. Esperando ACK para finalizar custodia.", msg.id);
         return true;
     }
 
     msg.spray_count++;
     char new_filename[32];
-    snprintf(new_filename, sizeof(new_filename), "/dtn_%u_%u.bin", msg.id, msg.spray_count);
+    snprintf(new_filename, sizeof(new_filename), "/dtn_s3_%u_%u.bin", msg.id, msg.spray_count);
     renameFile(filename, new_filename);
 
     if (msg.spray_count >= SPRAY_LIMIT) {
@@ -186,11 +206,30 @@ bool DTNModule::dispatchPacket(DTNMessageIndex &msg, uint32_t targetNode, bool i
     return true;
 }
 
+bool DTNModule::finalizeCustody(uint32_t packetId)
+{
+    if (packetId == 0) return false;
+
+    for (auto it = stored_index.begin(); it != stored_index.end(); ++it) {
+        if (it->id == packetId) {
+            char filename[32];
+            snprintf(filename, sizeof(filename), "/dtn_s3_%u_%u.bin", it->id, it->spray_count);
+            if (FSCom.exists(filename)) {
+                FSCom.remove(filename);
+            }
+            stored_index.erase(it);
+            LOG_INFO("DTN: [Custody Transfer] Confirmacion ACK recibida para paquete %u. Custodia en Flash finalizada con exito.", packetId);
+            return true;
+        }
+    }
+    return false;
+}
+
 int32_t DTNModule::runOnce()
 {
     if (!is_ready) return disable();
 
-    if (stored_index.empty() || !nodeDB || !nodeDB->meshNodes) {
+    if (stored_index.empty()) {
         return 5000;
     }
 
@@ -201,26 +240,26 @@ int32_t DTNModule::runOnce()
     }
 
     for (auto it = stored_index.begin(); it != stored_index.end(); ) {
-        // Prioridad 1: Destinatario directo en rango (Fase Wait completada)
+        // Prioridad 1: Destinatario directo en rango vivo por radio (Fase Wait completada)
         if (it->to != NODENUM_BROADCAST) {
-            meshtastic_NodeInfoLite *dest = nodeDB->getMeshNode(it->to);
-            if (dest && isValidNeighbor(dest)) {
-                if (dispatchPacket(*it, it->to, true)) {
-                    it = stored_index.erase(it);
-                    return MIN_TX_INTERVAL_MS;
+            if (isValidNeighbor(it->to)) {
+                if (it->last_dispatch_ms == 0 || !Throttle::isWithinTimespanMs(it->last_dispatch_ms, 10000)) {
+                    if (dispatchPacket(*it, it->to, true)) {
+                        return MIN_TX_INTERVAL_MS;
+                    }
                 }
             }
         }
 
-        // Prioridad 2: Difusión controlada Spray a nodos vecinos no visitados
+        // Prioridad 2: Difusión controlada Spray a nodos vecinos vivos no visitados
         if (it->spray_count < SPRAY_LIMIT) {
             bool dispatched = false;
-            for (const auto &node : *(nodeDB->meshNodes)) {
-                if (!isValidNeighbor(&node)) continue;
-                if (node.num == it->to) continue; // Destino ya evaluado
+            for (const auto &c : active_neighbors) {
+                if (!isValidNeighbor(c.nodeNum)) continue;
+                if (c.nodeNum == it->to) continue; // Destino ya evaluado
 
-                if (!alreadyRelayedTo(*it, node.num)) {
-                    if (dispatchPacket(*it, node.num, false)) {
+                if (!alreadyRelayedTo(*it, c.nodeNum)) {
+                    if (dispatchPacket(*it, c.nodeNum, false)) {
                         dispatched = true;
                         break;
                     }
@@ -250,24 +289,40 @@ bool DTNModule::wantPacket(const meshtastic_MeshPacket *p)
 {
     if (!p) return false;
 
-    switch (p->decoded.portnum) {
-        case meshtastic_PortNum_TEXT_MESSAGE_APP:
-            return true;
-        default:
-            return false;
+    // Si viene de un nodo remoto real por radio, registrar su presencia viva
+    if (p->from != 0 && p->from != myNodeInfo.my_node_num) {
+        updateNeighborContact(p->from);
     }
+
+    // Mensajes decodificados de texto (Broadcast / Canal)
+    if (p->which_payload_variant == meshtastic_MeshPacket_decoded_tag) {
+        return (p->decoded.portnum == meshtastic_PortNum_TEXT_MESSAGE_APP);
+    }
+
+    // Mensajes cifrados (Direct Messages / PKI de nodo a nodo)
+    if (p->which_payload_variant == meshtastic_MeshPacket_encrypted_tag) {
+        return true;
+    }
+
+    return false;
 }
 
 ProcessMessage DTNModule::handleReceived(const meshtastic_MeshPacket &mp)
 {
     if (!is_ready) return ProcessMessage::CONTINUE;
 
+    // Si el mensaje es para nosotros mismos, somos el destino final: no necesitamos retenerlo para reenviar
+    if (mp.to == myNodeInfo.my_node_num) {
+        return ProcessMessage::CONTINUE;
+    }
+
+    // Si ya lo tenemos almacenado o es un duplicado, no re-guardar
     if (isPacketStored(mp.id)) {
         return ProcessMessage::CONTINUE;
     }
 
     char filename[32];
-    snprintf(filename, sizeof(filename), "/dtn_%u_0.bin", mp.id);
+    snprintf(filename, sizeof(filename), "/dtn_s3_%u_0.bin", mp.id);
 
     uint8_t buffer[meshtastic_MeshPacket_size];
     pb_ostream_t stream = pb_ostream_from_buffer(buffer, sizeof(buffer));

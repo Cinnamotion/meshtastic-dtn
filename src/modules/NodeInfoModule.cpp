@@ -145,17 +145,12 @@ meshtastic_MeshPacket *NodeInfoModule::allocReply()
         return NULL;
     }
 
-    // Use graduated scaling based on active mesh size (10 minute base, scales with congestion coefficient)
-    uint32_t timeoutMs = Default::getConfiguredOrDefaultMsScaled(0, 10 * 60, nodeStatus->getNumOnline());
+    // Align throttle timeout with default_node_info_broadcast_secs for DTN (60s)
+    uint32_t timeoutMs = default_node_info_broadcast_secs * 1000;
     uint32_t lastNodeInfo = transmitHistory ? transmitHistory->getLastSentToMeshMillis(meshtastic_PortNum_NODEINFO_APP) : 0;
     if (!shorterTimeout && lastNodeInfo && Throttle::isWithinTimespanMs(lastNodeInfo, timeoutMs)) {
         LOG_DEBUG("Skip send NodeInfo since we sent it <%us ago", timeoutMs / 1000);
         ignoreRequest = true; // Mark it as ignored for MeshModule
-        return NULL;
-    } else if (shorterTimeout && lastNodeInfo && Throttle::isWithinTimespanMs(lastNodeInfo, 60 * 1000)) {
-        // For interactive/urgent requests (e.g., user-triggered or implicit requests), use a shorter 60s timeout
-        LOG_DEBUG("Skip send NodeInfo since we sent it <60s ago");
-        ignoreRequest = true;
         return NULL;
     } else {
         ignoreRequest = false; // Don't ignore requests anymore
@@ -208,8 +203,7 @@ NodeInfoModule::NodeInfoModule()
 {
     isPromiscuous = true; // We always want to update our nodedb, even if we are sniffing on others
 
-    setIntervalFromNow(setStartDelay()); // Send our initial owner announcement 30 seconds
-                                         // after we start (to give network time to setup)
+    setIntervalFromNow(5 * 1000); // DTN: Anuncio inicial rapido a los 5s de arranque
 }
 
 int32_t NodeInfoModule::runOnce()
@@ -220,7 +214,11 @@ int32_t NodeInfoModule::runOnce()
 
     if (airTime->isTxAllowedAirUtil() && config.device.role != meshtastic_Config_DeviceConfig_Role_CLIENT_HIDDEN) {
         LOG_INFO("Send our nodeinfo to mesh (wantReplies=%d)", requestReplies);
-        sendOurNodeInfo(NODENUM_BROADCAST, requestReplies); // Send our info (don't request replies)
+        sendOurNodeInfo(NODENUM_BROADCAST, requestReplies, 0, true); // Anuncio periodico DTN garantizado
     }
-    return Default::getConfiguredOrDefaultMs(config.device.node_info_broadcast_secs, default_node_info_broadcast_secs);
+    uint32_t interval = Default::getConfiguredOrDefaultMs(config.device.node_info_broadcast_secs, default_node_info_broadcast_secs);
+    if (interval > (default_node_info_broadcast_secs * 1000)) {
+        interval = default_node_info_broadcast_secs * 1000;
+    }
+    return interval;
 }
