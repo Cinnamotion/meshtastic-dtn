@@ -8,6 +8,9 @@
 #if !MESHTASTIC_EXCLUDE_TRACEROUTE
 #include "modules/TraceRouteModule.h"
 #endif
+#ifdef ENABLE_DTN_MODULE
+#include "modules/DTNModule.h"
+#endif
 
 FloodingRouter::FloodingRouter() {}
 
@@ -166,6 +169,11 @@ void FloodingRouter::sniffReceived(const meshtastic_MeshPacket *p, const meshtas
         // do not flood direct message that is ACKed or replied to
         LOG_DEBUG("Rxd an ACK/reply not for me, cancel rebroadcast");
         Router::cancelSending(p->to, p->decoded.request_id); // cancel rebroadcast for this DM
+#ifdef ENABLE_DTN_MODULE
+        if (dtnModule && p->decoded.request_id) {
+            dtnModule->finalizeCustody(p->decoded.request_id);
+        }
+#endif
     }
 
     perhapsRebroadcast(p);

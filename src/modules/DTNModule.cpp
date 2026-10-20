@@ -182,6 +182,9 @@ bool DTNModule::dispatchPacket(DTNMessageIndex &msg, uint32_t targetNode, bool i
     meshtastic_MeshPacket *p = packetPool.allocZeroed();
     *p = decoded;
     p->want_ack = true; // Exigir ACK para confirmar entrega antes de finalizar custodia
+    if (p->hop_limit < 1) {
+        p->hop_limit = 1;
+    }
     service->sendToMesh(p, RX_SRC_LOCAL, false);
 
     last_tx_ms = millis();
