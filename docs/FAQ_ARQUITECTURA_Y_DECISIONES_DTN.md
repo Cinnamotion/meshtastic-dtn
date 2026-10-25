@@ -253,6 +253,6 @@ Existen dos mecanismos complementarios según el tipo de tráfico:
   1. **Encabezado Estándar (`graphics::drawCommonHeader`):** Título `"Custodia DTN"` centrado junto al nivel de batería y reloj RTC.
   2. **Línea 1 (`En Flash: X / 200`):** Muestra en tiempo real la cantidad de paquetes críticos custodiados actualmente en el sistema de archivos LittleFS frente al límite de seguridad FIFO.
   3. **Línea 2 (`Vecinos activos: Y`):** Cantidad de nodos vivos escuchados por radio en la ventana de oportunidad actual (45 segundos).
-  4. **Línea 3 (`Cota Spray (L): 5`):** Cota máxima de réplicas configurada para el algoritmo *Spray and Wait*.
+  4. **Línea 3 (`Max. copias: 5`):** Límite máximo de réplicas configurado para el algoritmo *Spray and Wait*.
   5. **Línea 4 (`Estado: En espera` / `Estado: Custodiando`):** Indicador visual inmediato del estado operativo del nodo.
   6. **Pie Estándar (`graphics::drawCommonFooter`):** Puntos de paginación e iconos de navegación.

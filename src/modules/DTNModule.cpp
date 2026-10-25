@@ -429,7 +429,7 @@ void DTNModule::drawFrame(OLEDDisplay *display, OLEDDisplayUiState *state, int16
     snprintf(buf, sizeof(buf), "Vecinos activos: %u", activeCount);
     display->drawString(x + 2, textPos[2], buf);
 
-    snprintf(buf, sizeof(buf), "Cota Spray (L): %u", SPRAY_LIMIT);
+    snprintf(buf, sizeof(buf), "Max. copias: %u", SPRAY_LIMIT);
     display->drawString(x + 2, textPos[3], buf);
 
     const char *statusStr = stored_index.empty() ? "Estado: En espera" : "Estado: Custodiando";
