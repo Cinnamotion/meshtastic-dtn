@@ -31,7 +31,7 @@ class DTNModule : private concurrency::OSThread, public MeshModule, public Obser
     static constexpr uint8_t SPRAY_LIMIT = 5;               // Cota máxima L de réplicas en Spray and Wait (OE2)
     static constexpr uint32_t CONTACT_MAX_AGE_SECS = 45;    // Ventana de contacto activo en vivo (45 seg)
     static constexpr uint32_t MIN_TX_INTERVAL_MS = 2500;    // Pausa mínima entre envíos LoRa para no saturar el canal (RF-06)
-    static constexpr size_t MAX_STORED_PACKETS = 50;        // Límite FIFO de seguridad para memoria Flash LittleFS
+    static constexpr size_t MAX_STORED_PACKETS = 200;       // Límite FIFO de seguridad para memoria Flash LittleFS
 
     // Carga inicial y reconstrucción desde Flash tras arranque
     void loadIndexFromFlash();

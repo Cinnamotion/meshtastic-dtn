@@ -210,11 +210,32 @@ Existen dos mecanismos complementarios según el tipo de tráfico:
      Al recibir el paquete ACK, el nodo $A$ detiene sus retransmisiones y notifica a la aplicación móvil Meshtastic por Bluetooth, cambiando el indicador visual del mensaje de *"Relayed, not confirmed"* a **"Delivered" (Checkmark de entrega final)**.
 
 ### 4.8. Política de Capacidad Flash FIFO (Drop Oldest) vs Temporizadores RTC
-- **Pregunta:** ¿Por qué se utiliza una política FIFO (`MAX_STORED_PACKETS = 50`) en lugar de un temporizador de reloj de calendario (RTC) para purgar paquetes viejos?
+- **Pregunta:** ¿Por qué se utiliza una política FIFO (`MAX_STORED_PACKETS = 200`) en lugar de un temporizador de reloj de calendario (RTC) para purgar paquetes viejos?
 - **Justificación de Ingeniería:**
   1. **Independencia de Relojes de Red en Desastres:**
      En una catástrofe, los microcontroladores autónomos pueden operar sin conexión a teléfonos ni GPS. Al encenderse, su reloj interno arranca en `00:00:00` (tiempo de uptime relativo). Un temporizador basado en fechas de calendario (ej. 24 horas reloj de pared) es volátil y se reinicia cada vez que se cambia la batería de la placa.
   2. **Garantía Estricta de No Saturación Flash:**
-     Fijando una cota superior segura (`MAX_STORED_PACKETS = 50`), la partición LittleFS de 1.5MB nunca corre riesgo de saturarse o corromperse.
+     Fijando una cota superior segura (`MAX_STORED_PACKETS = 200`), la partición LittleFS de 1.5MB nunca corre riesgo de saturarse o corromperse.
   3. **Prioridad a Información Crítica Reciente:**
      Si la cola se llena, la política FIFO descarta automáticamente el paquete más antiguo (`stored_index.front()`), garantizando que los nuevos reportes de rescate o alertas de emergencia siempre encuentren espacio disponible en memoria Flash.
+
+### 4.9. Particionamiento de Flash: ¿Por qué los paquetes comparten LittleFS y no tienen una partición física separada?
+- **Pregunta:** ¿No se supone que tenemos un espacio en memoria definido exclusivamente para los paquetes? ¿Por qué podrían llegar a llenar la Flash si no ponemos límite?
+- **Estructura Física del Chip de Flash (8 MB):**
+  En la placa Heltec WiFi LoRa 32 V3, el chip de memoria Flash SPI de 8 MB está dividido por hardware en las siguientes particiones fijas (`partition-table-8MB.csv`):
+  1. `nvs` (20 KB): Parámetros de bajo nivel de Espressif (calibración RF, WiFi).
+  2. `otadata` (8 KB): Punteros de arranque de actualización de firmware.
+  3. `app0` y `app1` (3.2 MB cada una): Espacio para el código ejecutable C++ compilado del firmware.
+  4. `spiffs` / `LittleFS` (**1.5 MB = 1.536 KB**): El sistema de archivos montado en `/`.
+- **¿Cómo funciona el almacenamiento de paquetes DTN?**
+  - **No existe una sub-partición física de hardware para DTN:** Crear una partición física fija en la tabla de particiones sería rígido e ineficiente (e.g., asignar estáticamente 500 KB que no se pueden usar para nada más y requerir un segundo manejador de montaje de disco).
+  - En su lugar, el módulo DTN utiliza el sistema de archivos unificado `LittleFS` (`FSCom`), operando exactamente como una carpeta o directorio en un disco compartido.
+  - **Archivos que coexisten en la misma partición de 1.5 MB:**
+    - La base de datos de nodos conocidos (`nodedb.proto` / `/db.proto`).
+    - Archivos de preferencias y configuración del radio.
+    - Recursos estáticos del servidor web embebido.
+    - Los paquetes DTN persistentes (`/dtn_s3_X_Y.bin`).
+- **Por qué el límite FIFO es el que crea la "cuota virtual segura":**
+  - Al ser un sistema de archivos compartido, si entraran miles de mensajes sin control, los archivos `.bin` podrían consumir todo el espacio libre de 1.5 MB, dejando en cero a `nodedb.proto`.
+  - Al fijar la política FIFO en `MAX_STORED_PACKETS = 200`, el módulo DTN se autoimpone un **techo virtual máximo de ~150 a 200 KB** (un $10\%$ a $13\%$ de la partición).
+  - De esta forma, se garantiza por diseño de software que el restante **$87\%$ de la Flash permanezca permanentemente disponible e intocable** para Meshtastic y para los algoritmos de nivelación de desgaste (*wear-leveling*).
