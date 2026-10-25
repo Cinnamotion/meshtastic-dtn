@@ -181,7 +181,12 @@ bool DTNModule::dispatchPacket(DTNMessageIndex &msg, uint32_t targetNode, bool i
 
     meshtastic_MeshPacket *p = packetPool.allocZeroed();
     *p = decoded;
-    p->want_ack = true; // Exigir ACK para confirmar entrega antes de finalizar custodia
+    if (decoded.which_payload_variant == meshtastic_MeshPacket_decoded_tag &&
+        decoded.decoded.portnum == meshtastic_PortNum_ROUTING_APP) {
+        p->want_ack = false;
+    } else {
+        p->want_ack = true;
+    }
     if (p->hop_limit < 1) {
         p->hop_limit = 1;
     }
@@ -192,6 +197,13 @@ bool DTNModule::dispatchPacket(DTNMessageIndex &msg, uint32_t targetNode, bool i
     msg.relayed_nodes.push_back(targetNode);
 
     if (isDestination && msg.to != NODENUM_BROADCAST) {
+        // Si el paquete a entregar es una confirmacion ACK (ROUTING_APP), no requiere ACK de vuelta: la entrega ya se efectuo al emisor original
+        if (decoded.which_payload_variant == meshtastic_MeshPacket_decoded_tag &&
+            decoded.decoded.portnum == meshtastic_PortNum_ROUTING_APP) {
+            LOG_INFO("DTN: [Reverse Mule] ACK %u entregado al emisor original 0x%x. Finalizando custodia.", msg.id, targetNode);
+            finalizeCustody(msg.id);
+            return true;
+        }
         LOG_INFO("DTN: Intento de entrega directa enviado para paquete %u. Esperando ACK para finalizar custodia.", msg.id);
         return true;
     }
@@ -297,9 +309,17 @@ bool DTNModule::wantPacket(const meshtastic_MeshPacket *p)
         updateNeighborContact(p->from);
     }
 
-    // Mensajes decodificados de texto (Broadcast / Canal)
+    // Mensajes decodificados de texto o confirmaciones ACK
     if (p->which_payload_variant == meshtastic_MeshPacket_decoded_tag) {
-        return (p->decoded.portnum == meshtastic_PortNum_TEXT_MESSAGE_APP);
+        if (p->decoded.portnum == meshtastic_PortNum_TEXT_MESSAGE_APP) {
+            return true;
+        }
+        // Capturar paquetes de confirmación ACK dirigidos a terceros para actuar como Mula de Retorno (Two-Way DTN)
+        if (p->decoded.portnum == meshtastic_PortNum_ROUTING_APP && p->decoded.request_id != 0 &&
+            p->to != myNodeInfo.my_node_num) {
+            return true;
+        }
+        return false;
     }
 
     // Mensajes cifrados (Direct Messages / PKI de nodo a nodo)
@@ -322,6 +342,19 @@ ProcessMessage DTNModule::handleReceived(const meshtastic_MeshPacket &mp)
     // Si ya lo tenemos almacenado o es un duplicado, no re-guardar
     if (isPacketStored(mp.id)) {
         return ProcessMessage::CONTINUE;
+    }
+
+    // Política FIFO (Drop Oldest): Evitar desbordamiento de memoria Flash
+    if (stored_index.size() >= MAX_STORED_PACKETS) {
+        auto oldest = stored_index.front();
+        char old_filename[32];
+        snprintf(old_filename, sizeof(old_filename), "/dtn_s3_%u_%u.bin", oldest.id, oldest.spray_count);
+        if (FSCom.exists(old_filename)) {
+            FSCom.remove(old_filename);
+        }
+        stored_index.erase(stored_index.begin());
+        LOG_WARN("DTN: Capacidad maxima de paquetes alcanzada (%u). Purgando paquete mas antiguo %u (FIFO)",
+                 MAX_STORED_PACKETS, oldest.id);
     }
 
     char filename[32];
