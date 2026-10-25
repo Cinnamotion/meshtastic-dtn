@@ -4,6 +4,7 @@
 #include "mesh/NodeDB.h"
 #include "FSCommon.h"
 #include "Observer.h"
+#include "configuration.h"
 #include <vector>
 
 // Estructura en RAM para indexar los mensajes retenidos en LittleFS
@@ -61,6 +62,11 @@ class DTNModule : private concurrency::OSThread, public MeshModule, public Obser
 
     // Escucha pasiva de cambios en la tabla NodeDB nativa (OE3 / RF-03)
     virtual int onNotify(const meshtastic::NodeStatus *status) override;
+
+#if HAS_SCREEN
+    virtual bool wantUIFrame() override { return is_ready; }
+    virtual void drawFrame(OLEDDisplay *display, OLEDDisplayUiState *state, int16_t x, int16_t y) override;
+#endif
 };
 
 extern DTNModule *dtnModule;

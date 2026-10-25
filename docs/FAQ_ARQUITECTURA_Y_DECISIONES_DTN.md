@@ -239,3 +239,19 @@ Existen dos mecanismos complementarios según el tipo de tráfico:
   - Al ser un sistema de archivos compartido, si entraran miles de mensajes sin control, los archivos `.bin` podrían consumir todo el espacio libre de 1.5 MB, dejando en cero a `nodedb.proto`.
   - Al fijar la política FIFO en `MAX_STORED_PACKETS = 200`, el módulo DTN se autoimpone un **techo virtual máximo de ~150 a 200 KB** (un $10\%$ a $13\%$ de la partición).
   - De esta forma, se garantiza por diseño de software que el restante **$87\%$ de la Flash permanezca permanentemente disponible e intocable** para Meshtastic y para los algoritmos de nivelación de desgaste (*wear-leveling*).
+
+### 4.10. Vista en Pantalla OLED del Módulo DTN (`wantUIFrame` y `drawFrame`)
+- **Pregunta:** ¿Cómo se integra la vista de estado DTN en la pantalla OLED de la placa Heltec V3 sin romper o alterar las pantallas nativas de Meshtastic?
+- **Mecanismo Dinámico del Framework Meshtastic:**
+  - El sistema de pantallas de Meshtastic (`Screen.cpp`) maneja un carrusel dinámico de vistas a través del patrón `MeshModule`.
+  - Al inicializar el gestor de gráficos (`Screen::setFrames()`), el firmware consulta `MeshModule::GetMeshModulesWithUIFrames()`. Cada módulo con pantalla propia implementa:
+    - `wantUIFrame()`: Devuelve `true` si el módulo está listo y activo para desplegar interfaz.
+    - `drawFrame(display, state, x, y)`: Función callback de dibujo directo sobre el búfer gráfico.
+  - Al presionar el botón de usuario (*User Button*) en la Heltec V3, el microcontrolador cicla secuencialmente entre todas las pantallas activas (información de nodo, lista de pares, compás GPS si existe, métricas de sistema) y añade de forma fluida el marco del módulo DTN con su respectivo icono indicador (`icon_module`).
+- **Información Desplegada en la Pantalla OLED (128x64 px):**
+  1. **Encabezado Estándar (`graphics::drawCommonHeader`):** Título `"Custodia DTN"` centrado junto al nivel de batería y reloj RTC.
+  2. **Línea 1 (`En Flash: X / 200`):** Muestra en tiempo real la cantidad de paquetes críticos custodiados actualmente en el sistema de archivos LittleFS frente al límite de seguridad FIFO.
+  3. **Línea 2 (`Vecinos activos: Y`):** Cantidad de nodos vivos escuchados por radio en la ventana de oportunidad actual (45 segundos).
+  4. **Línea 3 (`Cota Spray (L): 5`):** Cota máxima de réplicas configurada para el algoritmo *Spray and Wait*.
+  5. **Línea 4 (`Estado: En espera` / `Estado: Custodiando`):** Indicador visual inmediato del estado operativo del nodo.
+  6. **Pie Estándar (`graphics::drawCommonFooter`):** Puntos de paginación e iconos de navegación.

@@ -395,4 +395,42 @@ ProcessMessage DTNModule::handleReceived(const meshtastic_MeshPacket &mp)
     return ProcessMessage::CONTINUE;
 }
 
+#if HAS_SCREEN
+#include "graphics/ScreenFonts.h"
+#include "graphics/SharedUIDisplay.h"
+
+void DTNModule::drawFrame(OLEDDisplay *display, OLEDDisplayUiState *state, int16_t x, int16_t y)
+{
+    display->clear();
+    display->setTextAlignment(TEXT_ALIGN_LEFT);
+    display->setFont(FONT_SMALL);
+
+    graphics::drawCommonHeader(display, x, y, "Custodia DTN");
+
+    const int *textPos = graphics::getTextPositions(display);
+    char buf[40];
+
+    snprintf(buf, sizeof(buf), "En Flash: %u / %u", stored_index.size(), MAX_STORED_PACKETS);
+    display->drawString(x + 2, textPos[1], buf);
+
+    size_t activeCount = 0;
+    for (const auto &nc : active_neighbors) {
+        if (Throttle::isWithinTimespanMs(nc.last_seen_ms, CONTACT_MAX_AGE_SECS * 1000)) {
+            activeCount++;
+        }
+    }
+    snprintf(buf, sizeof(buf), "Vecinos activos: %u", activeCount);
+    display->drawString(x + 2, textPos[2], buf);
+
+    snprintf(buf, sizeof(buf), "Cota Spray (L): %u", SPRAY_LIMIT);
+    display->drawString(x + 2, textPos[3], buf);
+
+    const char *statusStr = stored_index.empty() ? "Estado: En espera" : "Estado: Custodiando";
+    display->drawString(x + 2, textPos[4], statusStr);
+
+    graphics::drawCommonFooter(display, x, y);
+}
+#endif
+
 #endif // ENABLE_DTN_MODULE
+
