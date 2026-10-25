@@ -40,6 +40,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #include "draw/NotificationRenderer.h"
 #include "draw/UIRenderer.h"
 #include "modules/CannedMessageModule.h"
+#ifdef ENABLE_DTN_MODULE
+#include "modules/DTNModule.h"
+#endif
 
 #if !MESHTASTIC_EXCLUDE_GPS
 #include "GPS.h"
@@ -1174,6 +1177,13 @@ void Screen::setFrames(FrameFocus focus)
     fsi.positions.textMessage = numframes;
     normalFrames[numframes++] = graphics::MessageRenderer::drawTextMessageFrame;
     indicatorIcons.push_back(icon_mail);
+
+#ifdef ENABLE_DTN_MODULE
+    if (dtnModule && dtnModule->isReady()) {
+        normalFrames[numframes++] = DTNModule::drawDTNFrame;
+        indicatorIcons.push_back(icon_module);
+    }
+#endif
 
 #ifndef USE_EINK
     if (!hiddenFrames.nodelist_nodes) {

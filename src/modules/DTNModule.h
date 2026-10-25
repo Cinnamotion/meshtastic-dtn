@@ -63,9 +63,12 @@ class DTNModule : private concurrency::OSThread, public MeshModule, public Obser
     // Escucha pasiva de cambios en la tabla NodeDB nativa (OE3 / RF-03)
     virtual int onNotify(const meshtastic::NodeStatus *status) override;
 
+    bool isReady() const { return is_ready; }
+
 #if HAS_SCREEN
-    virtual bool wantUIFrame() override { return is_ready; }
+    virtual bool wantUIFrame() override { return false; } // Se renderiza de forma prioritaria tras mensajes en Screen.cpp
     virtual void drawFrame(OLEDDisplay *display, OLEDDisplayUiState *state, int16_t x, int16_t y) override;
+    static void drawDTNFrame(OLEDDisplay *display, OLEDDisplayUiState *state, int16_t x, int16_t y);
 #endif
 };
 

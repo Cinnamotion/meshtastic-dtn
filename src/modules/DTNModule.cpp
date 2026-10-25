@@ -399,6 +399,13 @@ ProcessMessage DTNModule::handleReceived(const meshtastic_MeshPacket &mp)
 #include "graphics/ScreenFonts.h"
 #include "graphics/SharedUIDisplay.h"
 
+void DTNModule::drawDTNFrame(OLEDDisplay *display, OLEDDisplayUiState *state, int16_t x, int16_t y)
+{
+    if (dtnModule) {
+        dtnModule->drawFrame(display, state, x, y);
+    }
+}
+
 void DTNModule::drawFrame(OLEDDisplay *display, OLEDDisplayUiState *state, int16_t x, int16_t y)
 {
     display->clear();

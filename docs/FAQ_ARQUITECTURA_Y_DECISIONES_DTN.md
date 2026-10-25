@@ -240,14 +240,15 @@ Existen dos mecanismos complementarios según el tipo de tráfico:
   - Al fijar la política FIFO en `MAX_STORED_PACKETS = 200`, el módulo DTN se autoimpone un **techo virtual máximo de ~150 a 200 KB** (un $10\%$ a $13\%$ de la partición).
   - De esta forma, se garantiza por diseño de software que el restante **$87\%$ de la Flash permanezca permanentemente disponible e intocable** para Meshtastic y para los algoritmos de nivelación de desgaste (*wear-leveling*).
 
-### 4.10. Vista en Pantalla OLED del Módulo DTN (`wantUIFrame` y `drawFrame`)
-- **Pregunta:** ¿Cómo se integra la vista de estado DTN en la pantalla OLED de la placa Heltec V3 sin romper o alterar las pantallas nativas de Meshtastic?
-- **Mecanismo Dinámico del Framework Meshtastic:**
-  - El sistema de pantallas de Meshtastic (`Screen.cpp`) maneja un carrusel dinámico de vistas a través del patrón `MeshModule`.
-  - Al inicializar el gestor de gráficos (`Screen::setFrames()`), el firmware consulta `MeshModule::GetMeshModulesWithUIFrames()`. Cada módulo con pantalla propia implementa:
-    - `wantUIFrame()`: Devuelve `true` si el módulo está listo y activo para desplegar interfaz.
-    - `drawFrame(display, state, x, y)`: Función callback de dibujo directo sobre el búfer gráfico.
-  - Al presionar el botón de usuario (*User Button*) en la Heltec V3, el microcontrolador cicla secuencialmente entre todas las pantallas activas (información de nodo, lista de pares, compás GPS si existe, métricas de sistema) y añade de forma fluida el marco del módulo DTN con su respectivo icono indicador (`icon_module`).
+### 4.10. Vista en Pantalla OLED del Módulo DTN (`drawDTNFrame` en Posición Prioritaria)
+- **Pregunta:** ¿Cómo se integra la vista de estado DTN en la pantalla OLED de la placa Heltec V3 y por qué se ubica inmediatamente después de los mensajes de texto?
+- **Orden Secuencial de Vistas en el Carrusel:**
+  - En `Screen.cpp`, el ciclo del carrusel de pantallas del microcontrolador se define en `Screen::setFrames()`.
+  - Para brindar máxima ergonomía y visibilidad al operador de rescate en terreno, la pantalla de DTN se configuró en **posición 3**, inmediatamente después de los mensajes de texto:
+    1. **Vista 1 (Home):** Resumen del nodo local, nombre de usuario y batería.
+    2. **Vista 2 (Mensajes de Texto):** Últimos mensajes recibidos (`MessageRenderer::drawTextMessageFrame`).
+    3. **Vista 3 (Custodia DTN):** Estado de retención física de paquetes y contactos en vivo (`DTNModule::drawDTNFrame`).
+    4. **Vistas 4+:** Lista de nodos descubiertos, estadísticas de LoRa y parámetros de sistema.
 - **Información Desplegada en la Pantalla OLED (128x64 px):**
   1. **Encabezado Estándar (`graphics::drawCommonHeader`):** Título `"Custodia DTN"` centrado junto al nivel de batería y reloj RTC.
   2. **Línea 1 (`En Flash: X / 200`):** Muestra en tiempo real la cantidad de paquetes críticos custodiados actualmente en el sistema de archivos LittleFS frente al límite de seguridad FIFO.
