@@ -16,7 +16,7 @@ DTNModule::DTNModule()
     isPromiscuous = true;
     loopbackOk = true;   // Permite capturar paquetes generados por la app en el nodo local
     encryptedOk = true;  // Permite capturar paquetes cifrados (DMs privados con PKI)
-    LOG_INFO("Init DTN Module (Sprint 3: Spray and Wait & Passive Discovery)");
+    LOG_INFO("Init DTN Module (Spray and Wait & Passive Discovery)");
 
     // Suscripción al patrón Observer para escuchar cambios en NodeDB
     observe(&nodeDB->newStatus);
