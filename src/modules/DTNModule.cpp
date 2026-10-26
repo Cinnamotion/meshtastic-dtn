@@ -14,8 +14,8 @@ DTNModule::DTNModule()
     : concurrency::OSThread("DTNModule"), MeshModule("DTNModule")
 {
     isPromiscuous = true;
-    loopbackOk = true;   // Permite capturar paquetes generados por la app en el nodo local
-    encryptedOk = true;  // Permite capturar paquetes cifrados (DMs privados con PKI)
+    loopbackOk = false;  // No re-capturar paquetes que el propio DTN despacha internamente
+    encryptedOk = true;  // Permite capturar DMs privados con PKI dirigidos a terceros
     LOG_INFO("Init DTN Module (Spray and Wait & Passive Discovery)");
 
     // Suscripción al patrón Observer para escuchar cambios en NodeDB
@@ -317,22 +317,24 @@ bool DTNModule::wantPacket(const meshtastic_MeshPacket *p)
         updateNeighborContact(p->from);
     }
 
-    // Mensajes decodificados de texto o confirmaciones ACK
+    // 1. Mensajes decodificados de texto
     if (p->which_payload_variant == meshtastic_MeshPacket_decoded_tag) {
         if (p->decoded.portnum == meshtastic_PortNum_TEXT_MESSAGE_APP) {
             return true;
         }
         // Capturar paquetes de confirmación ACK dirigidos a terceros para actuar como Mula de Retorno (Two-Way DTN)
         if (p->decoded.portnum == meshtastic_PortNum_ROUTING_APP && p->decoded.request_id != 0 &&
-            p->to != myNodeInfo.my_node_num) {
+            p->to != myNodeInfo.my_node_num && !isBroadcast(p->to)) {
             return true;
         }
         return false;
     }
 
-    // Mensajes cifrados (Direct Messages / PKI de nodo a nodo)
+    // 2. Mensajes cifrados: solo si son mensajes directos a un nodo específico (DMs con PKI), nunca beacons broadcast
     if (p->which_payload_variant == meshtastic_MeshPacket_encrypted_tag) {
-        return true;
+        if (!isBroadcast(p->to) && p->to != 0 && p->to != myNodeInfo.my_node_num) {
+            return true;
+        }
     }
 
     return false;
@@ -345,6 +347,14 @@ ProcessMessage DTNModule::handleReceived(const meshtastic_MeshPacket &mp)
     // Si el mensaje es para nosotros mismos, somos el destino final: no necesitamos retenerlo para reenviar
     if (mp.to == myNodeInfo.my_node_num) {
         return ProcessMessage::CONTINUE;
+    }
+
+    // Ignorar paquetes broadcast que no sean mensajes de texto explícitos (evitar guardar beacons de malla)
+    if (isBroadcast(mp.to)) {
+        if (mp.which_payload_variant != meshtastic_MeshPacket_decoded_tag ||
+            mp.decoded.portnum != meshtastic_PortNum_TEXT_MESSAGE_APP) {
+            return ProcessMessage::CONTINUE;
+        }
     }
 
     // Si ya lo tenemos almacenado o es un duplicado, no re-guardar
