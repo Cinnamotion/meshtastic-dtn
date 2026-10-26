@@ -171,7 +171,7 @@ void FloodingRouter::sniffReceived(const meshtastic_MeshPacket *p, const meshtas
         Router::cancelSending(p->to, p->decoded.request_id); // cancel rebroadcast for this DM
 #ifdef ENABLE_DTN_MODULE
         if (dtnModule && p->decoded.request_id) {
-            dtnModule->finalizeCustody(p->decoded.request_id);
+            dtnModule->finalizeCustody(p->decoded.request_id, getFrom(p));
         }
 #endif
     }

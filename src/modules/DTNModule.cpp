@@ -221,19 +221,27 @@ bool DTNModule::dispatchPacket(DTNMessageIndex &msg, uint32_t targetNode, bool i
     return true;
 }
 
-bool DTNModule::finalizeCustody(uint32_t packetId)
+bool DTNModule::finalizeCustody(uint32_t packetId, uint32_t fromNode)
 {
     if (packetId == 0) return false;
 
     for (auto it = stored_index.begin(); it != stored_index.end(); ++it) {
         if (it->id == packetId) {
+            // En Spray and Wait, solo el destinatario final puede liberar la custodia (no un relevo intermedio)
+            if (it->to != NODENUM_BROADCAST && fromNode != 0 && it->to != fromNode) {
+                LOG_INFO("DTN: ACK recibido de 0x%x no es del destino final 0x%x. Se mantiene custodia Spray en Flash.",
+                         fromNode, it->to);
+                return false;
+            }
+
             char filename[32];
             snprintf(filename, sizeof(filename), "/dtn_s3_%u_%u.bin", it->id, it->spray_count);
             if (FSCom.exists(filename)) {
                 FSCom.remove(filename);
             }
             stored_index.erase(it);
-            LOG_INFO("DTN: [Custody Transfer] Confirmacion ACK recibida para paquete %u. Custodia en Flash finalizada con exito.", packetId);
+            LOG_INFO("DTN: [Custody Finalized] Confirmacion final recibida de 0x%x para paquete %u. Custodia en Flash finalizada.",
+                     fromNode, packetId);
             return true;
         }
     }

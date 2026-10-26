@@ -62,11 +62,6 @@ bool ReliableRouter::shouldFilterReceived(const meshtastic_MeshPacket *p)
             // Only stop retransmissions if the rebroadcast came via LoRa
             if (p->transport_mechanism == meshtastic_MeshPacket_TransportMechanism_TRANSPORT_LORA) {
                 stopRetransmission(key);
-#ifdef ENABLE_DTN_MODULE
-                if (dtnModule) {
-                    dtnModule->finalizeCustody(p->id);
-                }
-#endif
             }
         } else {
             LOG_DEBUG("Didn't find pending packet");
@@ -161,7 +156,7 @@ void ReliableRouter::sniffReceived(const meshtastic_MeshPacket *p, const meshtas
                 stopRetransmission(p->to, ackId);
 #ifdef ENABLE_DTN_MODULE
                 if (dtnModule) {
-                    dtnModule->finalizeCustody(ackId);
+                    dtnModule->finalizeCustody(ackId, getFrom(p));
                 }
 #endif
             } else {

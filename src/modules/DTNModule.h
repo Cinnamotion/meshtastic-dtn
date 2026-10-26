@@ -50,8 +50,8 @@ class DTNModule : private concurrency::OSThread, public MeshModule, public Obser
     DTNModule();
     virtual ~DTNModule();
 
-    // Finalización formal de custodia tras recibir confirmación ACK del receptor (RFC 5050)
-    bool finalizeCustody(uint32_t packetId);
+    // Finalización formal de custodia tras recibir confirmación ACK del receptor final (RFC 5050)
+    bool finalizeCustody(uint32_t packetId, uint32_t fromNode = 0);
 
     // Ciclo del hilo cooperativo FreeRTOS (RNF-05)
     virtual int32_t runOnce() override;
