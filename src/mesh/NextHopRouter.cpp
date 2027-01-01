@@ -5,6 +5,7 @@
 #include "modules/TraceRouteModule.h"
 #endif
 #include "NodeDB.h"
+#include "modules/DTNModule.h"
 
 NextHopRouter::NextHopRouter() {}
 
@@ -114,6 +115,11 @@ void NextHopRouter::sniffReceived(const meshtastic_MeshPacket *p, const meshtast
             Router::cancelSending(p->to, p->decoded.request_id); // cancel rebroadcast for this DM
             // stop retransmission for the original packet
             stopRetransmission(p->to, p->decoded.request_id); // for original packet, from = to and id = request_id
+#ifdef ENABLE_DTN_MODULE
+            if (dtnModule && p->decoded.request_id) {
+                dtnModule->finalizeCustody(p->decoded.request_id, getFrom(p));
+            }
+#endif
         }
     }
 

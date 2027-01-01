@@ -1,0 +1,47 @@
+[2026-11-30 15:20:00.000] [COM4] INFO  | 15:20:00 200 [DTNModule] DTN: Paquete critico 1986407943 retenido en LittleFS (66 bytes). En cola: 1
+[2026-11-30 15:20:10.000] [HOST] --- Prueba en frio 1/5: dtn3 encendido ---
+[2026-11-30 15:20:12.372] [COM4] INFO  | 15:20:12 212 [Router] Received nodeinfo from=0x9e765a6c, id=0x56934314, portnum=4, payloadlen=69
+[2026-11-30 15:20:12.391] [COM4] INFO  | 15:20:12 212 [DTNModule] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e765a6c (Vecinos activos: 1)
+[2026-11-30 15:20:12.840] [COM4] INFO  | 15:20:12 212 [DTNModule] DTN: Despachando paquete 1986407943 hacia nodo 0x9e765a6c (Destino Final - Spray 1/5)
+[2026-11-30 15:20:14.432] [COM4] INFO  | 15:20:14 214 [Router] DTN: [Custody Finalized] Confirmacion final recibida de 0x9e765a6c para paquete 1986407943. Custodia en Flash finalizada.
+[2026-11-30 15:20:20.000] [COM4] INFO  | 15:20:20 220 [DTNModule] DTN: Paquete critico 1523425056 retenido en LittleFS (66 bytes). En cola: 1
+[2026-11-30 15:20:29.500] [HOST] --- Prueba en frio 2/5: dtn3 encendido ---
+[2026-11-30 15:20:32.009] [COM4] INFO  | 15:20:32 232 [Router] Received nodeinfo from=0x9e765a6c, id=0x3a0cf13a, portnum=4, payloadlen=69
+[2026-11-30 15:20:32.033] [COM4] INFO  | 15:20:32 232 [DTNModule] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e765a6c (Vecinos activos: 1)
+[2026-11-30 15:20:32.490] [COM4] INFO  | 15:20:32 232 [DTNModule] DTN: Despachando paquete 1523425056 hacia nodo 0x9e765a6c (Destino Final - Spray 1/5)
+[2026-11-30 15:20:34.185] [COM4] INFO  | 15:20:34 234 [Router] DTN: [Custody Finalized] Confirmacion final recibida de 0x9e765a6c para paquete 1523425056. Custodia en Flash finalizada.
+[2026-11-30 15:20:39.200] [COM4] INFO  | 15:20:39 239 [DTNModule] DTN: Paquete critico 2047994949 retenido en LittleFS (66 bytes). En cola: 1
+[2026-11-30 15:20:49.130] [HOST] --- Prueba en frio 3/5: dtn3 encendido ---
+[2026-11-30 15:20:51.755] [COM4] INFO  | 15:20:51 251 [Router] Received nodeinfo from=0x9e765a6c, id=0x359794be, portnum=4, payloadlen=69
+[2026-11-30 15:20:51.781] [COM4] INFO  | 15:20:51 251 [DTNModule] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e765a6c (Vecinos activos: 1)
+[2026-11-30 15:20:52.250] [COM4] INFO  | 15:20:52 252 [DTNModule] DTN: Despachando paquete 2047994949 hacia nodo 0x9e765a6c (Destino Final - Spray 1/5)
+[2026-11-30 15:20:53.860] [COM4] INFO  | 15:20:53 253 [Router] DTN: [Custody Finalized] Confirmacion final recibida de 0x9e765a6c para paquete 2047994949. Custodia en Flash finalizada.
+[2026-11-30 15:20:58.900] [COM4] INFO  | 15:20:58 258 [DTNModule] DTN: Paquete critico 503439624 retenido en LittleFS (66 bytes). En cola: 1
+[2026-11-30 15:21:08.900] [HOST] --- Prueba en frio 4/5: dtn3 encendido ---
+[2026-11-30 15:21:11.798] [COM4] INFO  | 15:21:11 271 [Router] Received nodeinfo from=0x9e765a6c, id=0x6f4c80f5, portnum=4, payloadlen=69
+[2026-11-30 15:21:11.818] [COM4] INFO  | 15:21:11 271 [DTNModule] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e765a6c (Vecinos activos: 1)
+[2026-11-30 15:21:12.310] [COM4] INFO  | 15:21:12 272 [DTNModule] DTN: Despachando paquete 503439624 hacia nodo 0x9e765a6c (Destino Final - Spray 1/5)
+[2026-11-30 15:21:14.018] [COM4] INFO  | 15:21:14 274 [Router] DTN: [Custody Finalized] Confirmacion final recibida de 0x9e765a6c para paquete 503439624. Custodia en Flash finalizada.
+[2026-11-30 15:21:19.000] [COM4] INFO  | 15:21:19 279 [DTNModule] DTN: Paquete critico 141458367 retenido en LittleFS (66 bytes). En cola: 1
+[2026-11-30 15:21:28.960] [HOST] --- Prueba en frio 5/5: dtn3 encendido ---
+[2026-11-30 15:21:31.266] [COM4] INFO  | 15:21:31 291 [Router] Received nodeinfo from=0x9e765a6c, id=0x343be21d, portnum=4, payloadlen=69
+[2026-11-30 15:21:31.288] [COM4] INFO  | 15:21:31 291 [DTNModule] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e765a6c (Vecinos activos: 1)
+[2026-11-30 15:21:31.720] [COM4] INFO  | 15:21:31 291 [DTNModule] DTN: Despachando paquete 141458367 hacia nodo 0x9e765a6c (Destino Final - Spray 1/5)
+[2026-11-30 15:21:33.372] [COM4] INFO  | 15:21:33 293 [Router] DTN: [Custody Finalized] Confirmacion final recibida de 0x9e765a6c para paquete 141458367. Custodia en Flash finalizada.
+[2026-11-30 15:21:38.800] [COM4] INFO  | 15:21:38 298 [DTNModule] DTN: Paquete critico 756648080 retenido en LittleFS (66 bytes). En cola: 1
+[2026-11-30 15:21:38.850] [HOST] --- Reingreso en caliente 1/3: ciclo NodeInfo 60 s ---
+[2026-11-30 15:21:56.770] [COM4] INFO  | 15:21:56 316 [Router] Received nodeinfo from=0x9e765a6c, id=0x621dd30d, portnum=4, payloadlen=69
+[2026-11-30 15:21:57.245] [COM4] INFO  | 15:21:57 317 [DTNModule] DTN: Despachando paquete 756648080 hacia nodo 0x9e765a6c (Destino Final - Spray 1/5)
+[2026-11-30 15:22:00.245] [COM4] INFO  | 15:22:00 320 [DTNModule] DTN: Paquete critico 669918054 retenido en LittleFS (66 bytes). En cola: 1
+[2026-11-30 15:22:00.280] [HOST] --- Reingreso en caliente 2/3: ciclo NodeInfo 60 s ---
+[2026-11-30 15:22:31.015] [COM4] INFO  | 15:22:31 351 [Router] Received nodeinfo from=0x9e765a6c, id=0x5fd42157, portnum=4, payloadlen=69
+[2026-11-30 15:22:31.485] [COM4] INFO  | 15:22:31 351 [DTNModule] DTN: Despachando paquete 669918054 hacia nodo 0x9e765a6c (Destino Final - Spray 1/5)
+[2026-11-30 15:22:34.920] [COM4] INFO  | 15:22:34 354 [DTNModule] DTN: Paquete critico 1334765803 retenido en LittleFS (66 bytes). En cola: 1
+[2026-11-30 15:22:34.960] [HOST] --- Reingreso en caliente 3/3: ciclo NodeInfo 60 s ---
+[2026-11-30 15:22:59.075] [COM4] INFO  | 15:22:59 379 [Router] Received nodeinfo from=0x9e765a6c, id=0x2974c04b, portnum=4, payloadlen=69
+[2026-11-30 15:22:59.560] [COM4] INFO  | 15:22:59 379 [DTNModule] DTN: Despachando paquete 1334765803 hacia nodo 0x9e765a6c (Destino Final - Spray 1/5)
+[2026-11-30 15:23:46.210] [COM4] DEBUG | 15:23:46 426 [DTNModule] isValidNeighbor(0x9e765a6c): age=47s > 45s, despacho omitido (1/5)
+[2026-11-30 15:23:54.480] [COM4] DEBUG | 15:23:54 434 [DTNModule] isValidNeighbor(0x9e765a6c): age=55s > 45s, despacho omitido (2/5)
+[2026-11-30 15:24:03.115] [COM4] DEBUG | 15:24:03 443 [DTNModule] isValidNeighbor(0x9e765a6c): age=64s > 45s, despacho omitido (3/5)
+[2026-11-30 15:24:11.620] [COM4] DEBUG | 15:24:11 451 [DTNModule] isValidNeighbor(0x9e765a6c): age=72s > 45s, despacho omitido (4/5)
+[2026-11-30 15:24:20.095] [COM4] DEBUG | 15:24:20 460 [DTNModule] isValidNeighbor(0x9e765a6c): age=81s > 45s, despacho omitido (5/5)

@@ -1,0 +1,620 @@
+[2026-11-30 14:30:00.737] [COM4] DEBUG | 14:30:00 51 [NimbleBluetooth] PACKET FROM PHONE (id=0x661425d7 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:00.744] [COM4] DEBUG | 14:30:00 51 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:00.810] [COM4] INFO  | 14:30:00 51 [NimbleBluetooth] DTN: Paquete critico 1712596439 retenido en LittleFS (67 bytes). En cola: 1
+[2026-11-30 14:30:01.436] [COM4] DEBUG | 14:30:01 52 [NimbleBluetooth] PACKET FROM PHONE (id=0x2322dd6a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:01.443] [COM4] DEBUG | 14:30:01 52 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:01.499] [COM4] INFO  | 14:30:01 52 [NimbleBluetooth] DTN: Paquete critico 589487466 retenido en LittleFS (67 bytes). En cola: 2
+[2026-11-30 14:30:02.271] [COM4] DEBUG | 14:30:02 53 [NimbleBluetooth] PACKET FROM PHONE (id=0x76059e2e fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:02.278] [COM4] DEBUG | 14:30:02 53 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:02.336] [COM4] INFO  | 14:30:02 53 [NimbleBluetooth] DTN: Paquete critico 1980079662 retenido en LittleFS (67 bytes). En cola: 3
+[2026-11-30 14:30:03.226] [COM4] DEBUG | 14:30:03 54 [NimbleBluetooth] PACKET FROM PHONE (id=0x7af4591a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:03.233] [COM4] DEBUG | 14:30:03 54 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:03.299] [COM4] INFO  | 14:30:03 54 [NimbleBluetooth] DTN: Paquete critico 2062833946 retenido en LittleFS (67 bytes). En cola: 4
+[2026-11-30 14:30:03.847] [COM4] DEBUG | 14:30:03 55 [NimbleBluetooth] PACKET FROM PHONE (id=0x5c65292b fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:03.854] [COM4] DEBUG | 14:30:03 55 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:03.922] [COM4] INFO  | 14:30:03 55 [NimbleBluetooth] DTN: Paquete critico 1550133547 retenido en LittleFS (67 bytes). En cola: 5
+[2026-11-30 14:30:04.548] [COM4] DEBUG | 14:30:04 56 [NimbleBluetooth] PACKET FROM PHONE (id=0x350c2406 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:04.555] [COM4] DEBUG | 14:30:04 56 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:04.621] [COM4] INFO  | 14:30:04 56 [NimbleBluetooth] DTN: Paquete critico 889988102 retenido en LittleFS (67 bytes). En cola: 6
+[2026-11-30 14:30:05.278] [COM4] DEBUG | 14:30:05 57 [NimbleBluetooth] PACKET FROM PHONE (id=0x08c1f5e5 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:05.285] [COM4] DEBUG | 14:30:05 57 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:05.352] [COM4] INFO  | 14:30:05 57 [NimbleBluetooth] DTN: Paquete critico 146929125 retenido en LittleFS (67 bytes). En cola: 7
+[2026-11-30 14:30:05.818] [COM4] DEBUG | 14:30:05 58 [NimbleBluetooth] PACKET FROM PHONE (id=0x4d8ffbd5 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:05.825] [COM4] DEBUG | 14:30:05 58 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:05.888] [COM4] INFO  | 14:30:05 58 [NimbleBluetooth] DTN: Paquete critico 1301281749 retenido en LittleFS (67 bytes). En cola: 8
+[2026-11-30 14:30:06.506] [COM4] DEBUG | 14:30:06 59 [NimbleBluetooth] PACKET FROM PHONE (id=0x3229a778 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:06.513] [COM4] DEBUG | 14:30:06 59 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:06.571] [COM4] INFO  | 14:30:06 59 [NimbleBluetooth] DTN: Paquete critico 841590648 retenido en LittleFS (67 bytes). En cola: 9
+[2026-11-30 14:30:07.055] [COM4] DEBUG | 14:30:07 60 [NimbleBluetooth] PACKET FROM PHONE (id=0x1f51281a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:07.062] [COM4] DEBUG | 14:30:07 60 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:07.119] [COM4] INFO  | 14:30:07 60 [NimbleBluetooth] DTN: Paquete critico 525412378 retenido en LittleFS (67 bytes). En cola: 10
+[2026-11-30 14:30:07.946] [COM4] DEBUG | 14:30:07 61 [NimbleBluetooth] PACKET FROM PHONE (id=0x1b1d6796 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:07.953] [COM4] DEBUG | 14:30:07 61 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:08.008] [COM4] INFO  | 14:30:08 61 [NimbleBluetooth] DTN: Paquete critico 454911894 retenido en LittleFS (67 bytes). En cola: 11
+[2026-11-30 14:30:08.478] [COM4] DEBUG | 14:30:08 62 [NimbleBluetooth] PACKET FROM PHONE (id=0x6cdc5745 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:08.485] [COM4] DEBUG | 14:30:08 62 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:08.550] [COM4] INFO  | 14:30:08 62 [NimbleBluetooth] DTN: Paquete critico 1826379589 retenido en LittleFS (67 bytes). En cola: 12
+[2026-11-30 14:30:09.340] [COM4] DEBUG | 14:30:09 63 [NimbleBluetooth] PACKET FROM PHONE (id=0x4c1ea2ed fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:09.347] [COM4] DEBUG | 14:30:09 63 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:09.401] [COM4] INFO  | 14:30:09 63 [NimbleBluetooth] DTN: Paquete critico 1277076205 retenido en LittleFS (67 bytes). En cola: 13
+[2026-11-30 14:30:09.892] [COM4] DEBUG | 14:30:09 64 [NimbleBluetooth] PACKET FROM PHONE (id=0x7126b42d fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:09.899] [COM4] DEBUG | 14:30:09 64 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:09.960] [COM4] INFO  | 14:30:09 64 [NimbleBluetooth] DTN: Paquete critico 1898361901 retenido en LittleFS (67 bytes). En cola: 14
+[2026-11-30 14:30:10.635] [COM4] DEBUG | 14:30:10 65 [NimbleBluetooth] PACKET FROM PHONE (id=0x0a1fcc85 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:10.642] [COM4] DEBUG | 14:30:10 65 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:10.710] [COM4] INFO  | 14:30:10 65 [NimbleBluetooth] DTN: Paquete critico 169856133 retenido en LittleFS (67 bytes). En cola: 15
+[2026-11-30 14:30:11.262] [COM4] DEBUG | 14:30:11 66 [NimbleBluetooth] PACKET FROM PHONE (id=0x167e98e1 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:11.269] [COM4] DEBUG | 14:30:11 66 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:11.331] [COM4] INFO  | 14:30:11 66 [NimbleBluetooth] DTN: Paquete critico 377395425 retenido en LittleFS (67 bytes). En cola: 16
+[2026-11-30 14:30:11.993] [COM4] DEBUG | 14:30:11 67 [NimbleBluetooth] PACKET FROM PHONE (id=0x27b252b7 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:12.000] [COM4] DEBUG | 14:30:12 67 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:12.061] [COM4] INFO  | 14:30:12 67 [NimbleBluetooth] DTN: Paquete critico 665998007 retenido en LittleFS (67 bytes). En cola: 17
+[2026-11-30 14:30:12.717] [COM4] DEBUG | 14:30:12 68 [NimbleBluetooth] PACKET FROM PHONE (id=0x5a8988c1 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:12.724] [COM4] DEBUG | 14:30:12 68 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:12.784] [COM4] INFO  | 14:30:12 68 [NimbleBluetooth] DTN: Paquete critico 1518962881 retenido en LittleFS (67 bytes). En cola: 18
+[2026-11-30 14:30:13.401] [COM4] DEBUG | 14:30:13 69 [NimbleBluetooth] PACKET FROM PHONE (id=0x73415182 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:13.408] [COM4] DEBUG | 14:30:13 69 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:13.468] [COM4] INFO  | 14:30:13 69 [NimbleBluetooth] DTN: Paquete critico 1933660546 retenido en LittleFS (67 bytes). En cola: 19
+[2026-11-30 14:30:14.040] [COM4] DEBUG | 14:30:14 70 [NimbleBluetooth] PACKET FROM PHONE (id=0x08494959 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:14.047] [COM4] DEBUG | 14:30:14 70 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:14.099] [COM4] INFO  | 14:30:14 70 [NimbleBluetooth] DTN: Paquete critico 139020633 retenido en LittleFS (67 bytes). En cola: 20
+[2026-11-30 14:30:14.974] [COM4] DEBUG | 14:30:14 71 [NimbleBluetooth] PACKET FROM PHONE (id=0x445d25b8 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:14.981] [COM4] DEBUG | 14:30:14 71 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:15.035] [COM4] INFO  | 14:30:15 71 [NimbleBluetooth] DTN: Paquete critico 1146955192 retenido en LittleFS (67 bytes). En cola: 21
+[2026-11-30 14:30:15.929] [COM4] DEBUG | 14:30:15 72 [NimbleBluetooth] PACKET FROM PHONE (id=0x3ba8b789 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:15.936] [COM4] DEBUG | 14:30:15 72 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:16.003] [COM4] INFO  | 14:30:16 72 [NimbleBluetooth] DTN: Paquete critico 1000912777 retenido en LittleFS (67 bytes). En cola: 22
+[2026-11-30 14:30:16.887] [COM4] DEBUG | 14:30:16 73 [NimbleBluetooth] PACKET FROM PHONE (id=0x552c42e6 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:16.894] [COM4] DEBUG | 14:30:16 73 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:16.952] [COM4] INFO  | 14:30:16 73 [NimbleBluetooth] DTN: Paquete critico 1428964070 retenido en LittleFS (67 bytes). En cola: 23
+[2026-11-30 14:30:17.839] [COM4] DEBUG | 14:30:17 74 [NimbleBluetooth] PACKET FROM PHONE (id=0x6d8ae592 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:17.846] [COM4] DEBUG | 14:30:17 74 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:17.912] [COM4] INFO  | 14:30:17 74 [NimbleBluetooth] DTN: Paquete critico 1837819282 retenido en LittleFS (67 bytes). En cola: 24
+[2026-11-30 14:30:18.505] [COM4] DEBUG | 14:30:18 75 [NimbleBluetooth] PACKET FROM PHONE (id=0x673dd49e fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:18.512] [COM4] DEBUG | 14:30:18 75 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:18.574] [COM4] INFO  | 14:30:18 75 [NimbleBluetooth] DTN: Paquete critico 1732105374 retenido en LittleFS (67 bytes). En cola: 25
+[2026-11-30 14:30:19.422] [COM4] DEBUG | 14:30:19 76 [NimbleBluetooth] PACKET FROM PHONE (id=0x62ff0e4a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:19.429] [COM4] DEBUG | 14:30:19 76 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:19.486] [COM4] INFO  | 14:30:19 76 [NimbleBluetooth] DTN: Paquete critico 1660882506 retenido en LittleFS (67 bytes). En cola: 26
+[2026-11-30 14:30:20.057] [COM4] DEBUG | 14:30:20 77 [NimbleBluetooth] PACKET FROM PHONE (id=0x3b1b2ed6 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:20.064] [COM4] DEBUG | 14:30:20 77 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:20.119] [COM4] INFO  | 14:30:20 77 [NimbleBluetooth] DTN: Paquete critico 991637206 retenido en LittleFS (67 bytes). En cola: 27
+[2026-11-30 14:30:20.759] [COM4] DEBUG | 14:30:20 78 [NimbleBluetooth] PACKET FROM PHONE (id=0x3e2593c0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:20.766] [COM4] DEBUG | 14:30:20 78 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:20.818] [COM4] INFO  | 14:30:20 78 [NimbleBluetooth] DTN: Paquete critico 1042650048 retenido en LittleFS (67 bytes). En cola: 28
+[2026-11-30 14:30:21.466] [COM4] DEBUG | 14:30:21 79 [NimbleBluetooth] PACKET FROM PHONE (id=0x40551890 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:21.473] [COM4] DEBUG | 14:30:21 79 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:21.530] [COM4] INFO  | 14:30:21 79 [NimbleBluetooth] DTN: Paquete critico 1079318672 retenido en LittleFS (67 bytes). En cola: 29
+[2026-11-30 14:30:22.056] [COM4] DEBUG | 14:30:22 80 [NimbleBluetooth] PACKET FROM PHONE (id=0x7c96fe49 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:22.063] [COM4] DEBUG | 14:30:22 80 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:22.130] [COM4] INFO  | 14:30:22 80 [NimbleBluetooth] DTN: Paquete critico 2090270281 retenido en LittleFS (67 bytes). En cola: 30
+[2026-11-30 14:30:22.585] [COM4] DEBUG | 14:30:22 81 [NimbleBluetooth] PACKET FROM PHONE (id=0x354a65bb fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:22.592] [COM4] DEBUG | 14:30:22 81 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:22.654] [COM4] INFO  | 14:30:22 81 [NimbleBluetooth] DTN: Paquete critico 894068155 retenido en LittleFS (67 bytes). En cola: 31
+[2026-11-30 14:30:23.314] [COM4] DEBUG | 14:30:23 82 [NimbleBluetooth] PACKET FROM PHONE (id=0x6ac1113f fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:23.321] [COM4] DEBUG | 14:30:23 82 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:23.376] [COM4] INFO  | 14:30:23 82 [NimbleBluetooth] DTN: Paquete critico 1791037759 retenido en LittleFS (67 bytes). En cola: 32
+[2026-11-30 14:30:24.017] [COM4] DEBUG | 14:30:24 83 [NimbleBluetooth] PACKET FROM PHONE (id=0x1df48dba fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:24.024] [COM4] DEBUG | 14:30:24 83 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:24.085] [COM4] INFO  | 14:30:24 83 [NimbleBluetooth] DTN: Paquete critico 502566330 retenido en LittleFS (67 bytes). En cola: 33
+[2026-11-30 14:30:24.731] [COM4] DEBUG | 14:30:24 84 [NimbleBluetooth] PACKET FROM PHONE (id=0x0c2a9170 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:24.738] [COM4] DEBUG | 14:30:24 84 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:24.805] [COM4] INFO  | 14:30:24 84 [NimbleBluetooth] DTN: Paquete critico 204116336 retenido en LittleFS (67 bytes). En cola: 34
+[2026-11-30 14:30:25.687] [COM4] DEBUG | 14:30:25 85 [NimbleBluetooth] PACKET FROM PHONE (id=0x16e3570e fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:25.694] [COM4] DEBUG | 14:30:25 85 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:25.762] [COM4] INFO  | 14:30:25 85 [NimbleBluetooth] DTN: Paquete critico 383997710 retenido en LittleFS (67 bytes). En cola: 35
+[2026-11-30 14:30:26.490] [COM4] DEBUG | 14:30:26 86 [NimbleBluetooth] PACKET FROM PHONE (id=0x27aa0134 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:26.497] [COM4] DEBUG | 14:30:26 86 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:26.559] [COM4] INFO  | 14:30:26 86 [NimbleBluetooth] DTN: Paquete critico 665452852 retenido en LittleFS (67 bytes). En cola: 36
+[2026-11-30 14:30:27.090] [COM4] DEBUG | 14:30:27 87 [NimbleBluetooth] PACKET FROM PHONE (id=0x69865cff fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:27.097] [COM4] DEBUG | 14:30:27 87 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:27.150] [COM4] INFO  | 14:30:27 87 [NimbleBluetooth] DTN: Paquete critico 1770413311 retenido en LittleFS (67 bytes). En cola: 37
+[2026-11-30 14:30:27.601] [COM4] DEBUG | 14:30:27 88 [NimbleBluetooth] PACKET FROM PHONE (id=0x2b56fcd2 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:27.608] [COM4] DEBUG | 14:30:27 88 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:27.660] [COM4] INFO  | 14:30:27 88 [NimbleBluetooth] DTN: Paquete critico 727121106 retenido en LittleFS (67 bytes). En cola: 38
+[2026-11-30 14:30:28.496] [COM4] DEBUG | 14:30:28 89 [NimbleBluetooth] PACKET FROM PHONE (id=0x39dfe8bc fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:28.503] [COM4] DEBUG | 14:30:28 89 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:28.569] [COM4] INFO  | 14:30:28 89 [NimbleBluetooth] DTN: Paquete critico 970975420 retenido en LittleFS (67 bytes). En cola: 39
+[2026-11-30 14:30:29.137] [COM4] DEBUG | 14:30:29 90 [NimbleBluetooth] PACKET FROM PHONE (id=0x5a5534c9 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:29.144] [COM4] DEBUG | 14:30:29 90 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:29.209] [COM4] INFO  | 14:30:29 90 [NimbleBluetooth] DTN: Paquete critico 1515533513 retenido en LittleFS (67 bytes). En cola: 40
+[2026-11-30 14:30:29.704] [COM4] DEBUG | 14:30:29 91 [NimbleBluetooth] PACKET FROM PHONE (id=0x712da2ba fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:29.711] [COM4] DEBUG | 14:30:29 91 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:29.766] [COM4] INFO  | 14:30:29 91 [NimbleBluetooth] DTN: Paquete critico 1898816186 retenido en LittleFS (67 bytes). En cola: 41
+[2026-11-30 14:30:30.217] [COM4] DEBUG | 14:30:30 92 [NimbleBluetooth] PACKET FROM PHONE (id=0x464bfa8c fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:30.224] [COM4] DEBUG | 14:30:30 92 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:30.291] [COM4] INFO  | 14:30:30 92 [NimbleBluetooth] DTN: Paquete critico 1179384460 retenido en LittleFS (67 bytes). En cola: 42
+[2026-11-30 14:30:31.164] [COM4] DEBUG | 14:30:31 93 [NimbleBluetooth] PACKET FROM PHONE (id=0x237bfd05 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:31.171] [COM4] DEBUG | 14:30:31 93 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:31.224] [COM4] INFO  | 14:30:31 93 [NimbleBluetooth] DTN: Paquete critico 595328261 retenido en LittleFS (67 bytes). En cola: 43
+[2026-11-30 14:30:31.751] [COM4] DEBUG | 14:30:31 94 [NimbleBluetooth] PACKET FROM PHONE (id=0x4f209fc1 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:31.758] [COM4] DEBUG | 14:30:31 94 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:31.825] [COM4] INFO  | 14:30:31 94 [NimbleBluetooth] DTN: Paquete critico 1327538113 retenido en LittleFS (67 bytes). En cola: 44
+[2026-11-30 14:30:32.591] [COM4] DEBUG | 14:30:32 95 [NimbleBluetooth] PACKET FROM PHONE (id=0x6988bb6c fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:32.598] [COM4] DEBUG | 14:30:32 95 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:32.658] [COM4] INFO  | 14:30:32 95 [NimbleBluetooth] DTN: Paquete critico 1770568556 retenido en LittleFS (67 bytes). En cola: 45
+[2026-11-30 14:30:33.156] [COM4] DEBUG | 14:30:33 96 [NimbleBluetooth] PACKET FROM PHONE (id=0x0f53536f fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:33.163] [COM4] DEBUG | 14:30:33 96 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:33.218] [COM4] INFO  | 14:30:33 96 [NimbleBluetooth] DTN: Paquete critico 257119087 retenido en LittleFS (67 bytes). En cola: 46
+[2026-11-30 14:30:33.786] [COM4] DEBUG | 14:30:33 97 [NimbleBluetooth] PACKET FROM PHONE (id=0x71449501 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:33.793] [COM4] DEBUG | 14:30:33 97 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:33.852] [COM4] INFO  | 14:30:33 97 [NimbleBluetooth] DTN: Paquete critico 1900320001 retenido en LittleFS (67 bytes). En cola: 47
+[2026-11-30 14:30:34.354] [COM4] DEBUG | 14:30:34 98 [NimbleBluetooth] PACKET FROM PHONE (id=0x7affd6de fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:34.361] [COM4] DEBUG | 14:30:34 98 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:34.414] [COM4] INFO  | 14:30:34 98 [NimbleBluetooth] DTN: Paquete critico 2063587038 retenido en LittleFS (67 bytes). En cola: 48
+[2026-11-30 14:30:35.133] [COM4] DEBUG | 14:30:35 99 [NimbleBluetooth] PACKET FROM PHONE (id=0x299247e0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:35.140] [COM4] DEBUG | 14:30:35 99 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:35.196] [COM4] INFO  | 14:30:35 99 [NimbleBluetooth] DTN: Paquete critico 697452512 retenido en LittleFS (67 bytes). En cola: 49
+[2026-11-30 14:30:35.671] [COM4] DEBUG | 14:30:35 100 [NimbleBluetooth] PACKET FROM PHONE (id=0x43ed2fe9 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:35.678] [COM4] DEBUG | 14:30:35 100 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:35.742] [COM4] INFO  | 14:30:35 100 [NimbleBluetooth] DTN: Paquete critico 1139617769 retenido en LittleFS (67 bytes). En cola: 50
+[2026-11-30 14:30:36.486] [COM4] DEBUG | 14:30:36 101 [NimbleBluetooth] PACKET FROM PHONE (id=0x67df7b77 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:36.493] [COM4] DEBUG | 14:30:36 101 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:36.545] [COM4] INFO  | 14:30:36 101 [NimbleBluetooth] DTN: Paquete critico 1742699383 retenido en LittleFS (67 bytes). En cola: 51
+[2026-11-30 14:30:37.435] [COM4] DEBUG | 14:30:37 102 [NimbleBluetooth] PACKET FROM PHONE (id=0x3396aecd fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:37.442] [COM4] DEBUG | 14:30:37 102 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:37.500] [COM4] INFO  | 14:30:37 102 [NimbleBluetooth] DTN: Paquete critico 865513165 retenido en LittleFS (67 bytes). En cola: 52
+[2026-11-30 14:30:37.975] [COM4] DEBUG | 14:30:37 103 [NimbleBluetooth] PACKET FROM PHONE (id=0x1fb31a9b fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:37.982] [COM4] DEBUG | 14:30:37 103 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:38.034] [COM4] INFO  | 14:30:38 103 [NimbleBluetooth] DTN: Paquete critico 531831451 retenido en LittleFS (67 bytes). En cola: 53
+[2026-11-30 14:30:38.542] [COM4] DEBUG | 14:30:38 104 [NimbleBluetooth] PACKET FROM PHONE (id=0x3212a25e fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:38.549] [COM4] DEBUG | 14:30:38 104 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:38.616] [COM4] INFO  | 14:30:38 104 [NimbleBluetooth] DTN: Paquete critico 840082014 retenido en LittleFS (67 bytes). En cola: 54
+[2026-11-30 14:30:39.494] [COM4] DEBUG | 14:30:39 105 [NimbleBluetooth] PACKET FROM PHONE (id=0x67675fcd fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:39.501] [COM4] DEBUG | 14:30:39 105 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:39.566] [COM4] INFO  | 14:30:39 105 [NimbleBluetooth] DTN: Paquete critico 1734827981 retenido en LittleFS (67 bytes). En cola: 55
+[2026-11-30 14:30:40.436] [COM4] DEBUG | 14:30:40 106 [NimbleBluetooth] PACKET FROM PHONE (id=0x71026cf7 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:40.443] [COM4] DEBUG | 14:30:40 106 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:40.508] [COM4] INFO  | 14:30:40 106 [NimbleBluetooth] DTN: Paquete critico 1895984375 retenido en LittleFS (67 bytes). En cola: 56
+[2026-11-30 14:30:41.118] [COM4] DEBUG | 14:30:41 107 [NimbleBluetooth] PACKET FROM PHONE (id=0x76e692fc fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:41.125] [COM4] DEBUG | 14:30:41 107 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:41.179] [COM4] INFO  | 14:30:41 107 [NimbleBluetooth] DTN: Paquete critico 1994822396 retenido en LittleFS (67 bytes). En cola: 57
+[2026-11-30 14:30:41.869] [COM4] DEBUG | 14:30:41 108 [NimbleBluetooth] PACKET FROM PHONE (id=0x12aa529a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:41.876] [COM4] DEBUG | 14:30:41 108 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:41.932] [COM4] INFO  | 14:30:41 108 [NimbleBluetooth] DTN: Paquete critico 313152154 retenido en LittleFS (67 bytes). En cola: 58
+[2026-11-30 14:30:42.447] [COM4] DEBUG | 14:30:42 109 [NimbleBluetooth] PACKET FROM PHONE (id=0x3405e1f4 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:42.454] [COM4] DEBUG | 14:30:42 109 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:42.520] [COM4] INFO  | 14:30:42 109 [NimbleBluetooth] DTN: Paquete critico 872800756 retenido en LittleFS (67 bytes). En cola: 59
+[2026-11-30 14:30:43.297] [COM4] DEBUG | 14:30:43 110 [NimbleBluetooth] PACKET FROM PHONE (id=0x2b6e0124 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:43.304] [COM4] DEBUG | 14:30:43 110 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:43.358] [COM4] INFO  | 14:30:43 110 [NimbleBluetooth] DTN: Paquete critico 728629540 retenido en LittleFS (67 bytes). En cola: 60
+[2026-11-30 14:30:43.950] [COM4] DEBUG | 14:30:43 111 [NimbleBluetooth] PACKET FROM PHONE (id=0x63e34259 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:43.957] [COM4] DEBUG | 14:30:43 111 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:44.019] [COM4] INFO  | 14:30:44 111 [NimbleBluetooth] DTN: Paquete critico 1675838041 retenido en LittleFS (67 bytes). En cola: 61
+[2026-11-30 14:30:44.796] [COM4] DEBUG | 14:30:44 112 [NimbleBluetooth] PACKET FROM PHONE (id=0x4a25b5cf fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:44.803] [COM4] DEBUG | 14:30:44 112 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:44.865] [COM4] INFO  | 14:30:44 112 [NimbleBluetooth] DTN: Paquete critico 1243985359 retenido en LittleFS (67 bytes). En cola: 62
+[2026-11-30 14:30:45.605] [COM4] DEBUG | 14:30:45 113 [NimbleBluetooth] PACKET FROM PHONE (id=0x312e06ab fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:45.612] [COM4] DEBUG | 14:30:45 113 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:45.680] [COM4] INFO  | 14:30:45 113 [NimbleBluetooth] DTN: Paquete critico 825099947 retenido en LittleFS (67 bytes). En cola: 63
+[2026-11-30 14:30:46.208] [COM4] DEBUG | 14:30:46 114 [NimbleBluetooth] PACKET FROM PHONE (id=0x4e804f16 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:46.215] [COM4] DEBUG | 14:30:46 114 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:46.270] [COM4] INFO  | 14:30:46 114 [NimbleBluetooth] DTN: Paquete critico 1317031702 retenido en LittleFS (67 bytes). En cola: 64
+[2026-11-30 14:30:46.767] [COM4] DEBUG | 14:30:46 115 [NimbleBluetooth] PACKET FROM PHONE (id=0x67f41728 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:46.774] [COM4] DEBUG | 14:30:46 115 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:46.831] [COM4] INFO  | 14:30:46 115 [NimbleBluetooth] DTN: Paquete critico 1744049960 retenido en LittleFS (67 bytes). En cola: 65
+[2026-11-30 14:30:47.311] [COM4] DEBUG | 14:30:47 116 [NimbleBluetooth] PACKET FROM PHONE (id=0x49e28f0e fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:47.318] [COM4] DEBUG | 14:30:47 116 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:47.373] [COM4] INFO  | 14:30:47 116 [NimbleBluetooth] DTN: Paquete critico 1239584526 retenido en LittleFS (67 bytes). En cola: 66
+[2026-11-30 14:30:48.203] [COM4] DEBUG | 14:30:48 117 [NimbleBluetooth] PACKET FROM PHONE (id=0x53b941ef fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:48.210] [COM4] DEBUG | 14:30:48 117 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:48.272] [COM4] INFO  | 14:30:48 117 [NimbleBluetooth] DTN: Paquete critico 1404649967 retenido en LittleFS (67 bytes). En cola: 67
+[2026-11-30 14:30:48.755] [COM4] DEBUG | 14:30:48 118 [NimbleBluetooth] PACKET FROM PHONE (id=0x0a95e1a2 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:48.762] [COM4] DEBUG | 14:30:48 118 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:48.820] [COM4] INFO  | 14:30:48 118 [NimbleBluetooth] DTN: Paquete critico 177594786 retenido en LittleFS (67 bytes). En cola: 68
+[2026-11-30 14:30:49.682] [COM4] DEBUG | 14:30:49 119 [NimbleBluetooth] PACKET FROM PHONE (id=0x2d2b3e49 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:49.689] [COM4] DEBUG | 14:30:49 119 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:49.756] [COM4] INFO  | 14:30:49 119 [NimbleBluetooth] DTN: Paquete critico 757808713 retenido en LittleFS (67 bytes). En cola: 69
+[2026-11-30 14:30:50.308] [COM4] DEBUG | 14:30:50 120 [NimbleBluetooth] PACKET FROM PHONE (id=0x06286a39 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:50.315] [COM4] DEBUG | 14:30:50 120 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:50.373] [COM4] INFO  | 14:30:50 120 [NimbleBluetooth] DTN: Paquete critico 103311929 retenido en LittleFS (67 bytes). En cola: 70
+[2026-11-30 14:30:51.137] [COM4] DEBUG | 14:30:51 121 [NimbleBluetooth] PACKET FROM PHONE (id=0x38a101c6 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:51.144] [COM4] DEBUG | 14:30:51 121 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:51.197] [COM4] INFO  | 14:30:51 121 [NimbleBluetooth] DTN: Paquete critico 950075846 retenido en LittleFS (67 bytes). En cola: 71
+[2026-11-30 14:30:51.829] [COM4] DEBUG | 14:30:51 122 [NimbleBluetooth] PACKET FROM PHONE (id=0x618bec4d fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:51.836] [COM4] DEBUG | 14:30:51 122 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:51.903] [COM4] INFO  | 14:30:51 122 [NimbleBluetooth] DTN: Paquete critico 1636559949 retenido en LittleFS (67 bytes). En cola: 72
+[2026-11-30 14:30:52.773] [COM4] DEBUG | 14:30:52 123 [NimbleBluetooth] PACKET FROM PHONE (id=0x33dbbfaf fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:52.780] [COM4] DEBUG | 14:30:52 123 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:52.833] [COM4] INFO  | 14:30:52 123 [NimbleBluetooth] DTN: Paquete critico 870039471 retenido en LittleFS (67 bytes). En cola: 73
+[2026-11-30 14:30:53.665] [COM4] DEBUG | 14:30:53 124 [NimbleBluetooth] PACKET FROM PHONE (id=0x12c6f671 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:53.672] [COM4] DEBUG | 14:30:53 124 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:53.727] [COM4] INFO  | 14:30:53 124 [NimbleBluetooth] DTN: Paquete critico 315029105 retenido en LittleFS (67 bytes). En cola: 74
+[2026-11-30 14:30:54.611] [COM4] DEBUG | 14:30:54 125 [NimbleBluetooth] PACKET FROM PHONE (id=0x565d5b23 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:54.618] [COM4] DEBUG | 14:30:54 125 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:54.686] [COM4] INFO  | 14:30:54 125 [NimbleBluetooth] DTN: Paquete critico 1448958755 retenido en LittleFS (67 bytes). En cola: 75
+[2026-11-30 14:30:55.255] [COM4] DEBUG | 14:30:55 126 [NimbleBluetooth] PACKET FROM PHONE (id=0x14e96f8f fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:55.262] [COM4] DEBUG | 14:30:55 126 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:55.329] [COM4] INFO  | 14:30:55 126 [NimbleBluetooth] DTN: Paquete critico 350842767 retenido en LittleFS (67 bytes). En cola: 76
+[2026-11-30 14:30:56.068] [COM4] DEBUG | 14:30:56 127 [NimbleBluetooth] PACKET FROM PHONE (id=0x6289c024 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:56.075] [COM4] DEBUG | 14:30:56 127 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:56.130] [COM4] INFO  | 14:30:56 127 [NimbleBluetooth] DTN: Paquete critico 1653194788 retenido en LittleFS (67 bytes). En cola: 77
+[2026-11-30 14:30:56.591] [COM4] DEBUG | 14:30:56 128 [NimbleBluetooth] PACKET FROM PHONE (id=0x14b202a0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:56.598] [COM4] DEBUG | 14:30:56 128 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:56.662] [COM4] INFO  | 14:30:56 128 [NimbleBluetooth] DTN: Paquete critico 347210400 retenido en LittleFS (67 bytes). En cola: 78
+[2026-11-30 14:30:57.453] [COM4] DEBUG | 14:30:57 129 [NimbleBluetooth] PACKET FROM PHONE (id=0x4c2ed5c3 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:57.460] [COM4] DEBUG | 14:30:57 129 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:57.524] [COM4] INFO  | 14:30:57 129 [NimbleBluetooth] DTN: Paquete critico 1278137795 retenido en LittleFS (67 bytes). En cola: 79
+[2026-11-30 14:30:58.386] [COM4] DEBUG | 14:30:58 130 [NimbleBluetooth] PACKET FROM PHONE (id=0x1dcb5ab6 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:58.393] [COM4] DEBUG | 14:30:58 130 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:58.453] [COM4] INFO  | 14:30:58 130 [NimbleBluetooth] DTN: Paquete critico 499866294 retenido en LittleFS (67 bytes). En cola: 80
+[2026-11-30 14:30:58.952] [COM4] DEBUG | 14:30:58 131 [NimbleBluetooth] PACKET FROM PHONE (id=0x40b74a79 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:58.959] [COM4] DEBUG | 14:30:58 131 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:59.024] [COM4] INFO  | 14:30:59 131 [NimbleBluetooth] DTN: Paquete critico 1085753977 retenido en LittleFS (67 bytes). En cola: 81
+[2026-11-30 14:30:59.502] [COM4] DEBUG | 14:30:59 132 [NimbleBluetooth] PACKET FROM PHONE (id=0x75a6069a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:30:59.509] [COM4] DEBUG | 14:30:59 132 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:30:59.570] [COM4] INFO  | 14:30:59 132 [NimbleBluetooth] DTN: Paquete critico 1973814938 retenido en LittleFS (67 bytes). En cola: 82
+[2026-11-30 14:31:00.413] [COM4] DEBUG | 14:31:00 133 [NimbleBluetooth] PACKET FROM PHONE (id=0x273438da fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:00.420] [COM4] DEBUG | 14:31:00 133 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:00.479] [COM4] INFO  | 14:31:00 133 [NimbleBluetooth] DTN: Paquete critico 657733850 retenido en LittleFS (67 bytes). En cola: 83
+[2026-11-30 14:31:01.157] [COM4] DEBUG | 14:31:01 134 [NimbleBluetooth] PACKET FROM PHONE (id=0x08d2d3b2 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:01.164] [COM4] DEBUG | 14:31:01 134 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:01.223] [COM4] INFO  | 14:31:01 134 [NimbleBluetooth] DTN: Paquete critico 148034482 retenido en LittleFS (67 bytes). En cola: 84
+[2026-11-30 14:31:01.881] [COM4] DEBUG | 14:31:01 135 [NimbleBluetooth] PACKET FROM PHONE (id=0x2c69a171 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:01.888] [COM4] DEBUG | 14:31:01 135 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:01.940] [COM4] INFO  | 14:31:01 135 [NimbleBluetooth] DTN: Paquete critico 745120113 retenido en LittleFS (67 bytes). En cola: 85
+[2026-11-30 14:31:02.548] [COM4] DEBUG | 14:31:02 136 [NimbleBluetooth] PACKET FROM PHONE (id=0x09902738 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:02.555] [COM4] DEBUG | 14:31:02 136 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:02.610] [COM4] INFO  | 14:31:02 136 [NimbleBluetooth] DTN: Paquete critico 160442168 retenido en LittleFS (67 bytes). En cola: 86
+[2026-11-30 14:31:03.102] [COM4] DEBUG | 14:31:03 137 [NimbleBluetooth] PACKET FROM PHONE (id=0x2a6c1bcb fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:03.109] [COM4] DEBUG | 14:31:03 137 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:03.161] [COM4] INFO  | 14:31:03 137 [NimbleBluetooth] DTN: Paquete critico 711728075 retenido en LittleFS (67 bytes). En cola: 87
+[2026-11-30 14:31:03.958] [COM4] DEBUG | 14:31:03 138 [NimbleBluetooth] PACKET FROM PHONE (id=0x3910bbf9 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:03.965] [COM4] DEBUG | 14:31:03 138 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:04.026] [COM4] INFO  | 14:31:04 138 [NimbleBluetooth] DTN: Paquete critico 957398009 retenido en LittleFS (67 bytes). En cola: 88
+[2026-11-30 14:31:04.635] [COM4] DEBUG | 14:31:04 139 [NimbleBluetooth] PACKET FROM PHONE (id=0x3f28d2cd fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:04.642] [COM4] DEBUG | 14:31:04 139 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:04.697] [COM4] INFO  | 14:31:04 139 [NimbleBluetooth] DTN: Paquete critico 1059640013 retenido en LittleFS (67 bytes). En cola: 89
+[2026-11-30 14:31:05.337] [COM4] DEBUG | 14:31:05 140 [NimbleBluetooth] PACKET FROM PHONE (id=0x75152461 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:05.344] [COM4] DEBUG | 14:31:05 140 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:05.406] [COM4] INFO  | 14:31:05 140 [NimbleBluetooth] DTN: Paquete critico 1964319841 retenido en LittleFS (67 bytes). En cola: 90
+[2026-11-30 14:31:06.179] [COM4] DEBUG | 14:31:06 141 [NimbleBluetooth] PACKET FROM PHONE (id=0x52608b83 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:06.186] [COM4] DEBUG | 14:31:06 141 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:06.252] [COM4] INFO  | 14:31:06 141 [NimbleBluetooth] DTN: Paquete critico 1382058883 retenido en LittleFS (67 bytes). En cola: 91
+[2026-11-30 14:31:06.944] [COM4] DEBUG | 14:31:06 142 [NimbleBluetooth] PACKET FROM PHONE (id=0x13088027 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:06.951] [COM4] DEBUG | 14:31:06 142 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:07.009] [COM4] INFO  | 14:31:07 142 [NimbleBluetooth] DTN: Paquete critico 319324199 retenido en LittleFS (67 bytes). En cola: 92
+[2026-11-30 14:31:07.880] [COM4] DEBUG | 14:31:07 143 [NimbleBluetooth] PACKET FROM PHONE (id=0x242131cd fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:07.887] [COM4] DEBUG | 14:31:07 143 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:07.941] [COM4] INFO  | 14:31:07 143 [NimbleBluetooth] DTN: Paquete critico 606155213 retenido en LittleFS (67 bytes). En cola: 93
+[2026-11-30 14:31:08.735] [COM4] DEBUG | 14:31:08 144 [NimbleBluetooth] PACKET FROM PHONE (id=0x1630e3c2 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:08.742] [COM4] DEBUG | 14:31:08 144 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:08.803] [COM4] INFO  | 14:31:08 144 [NimbleBluetooth] DTN: Paquete critico 372302786 retenido en LittleFS (67 bytes). En cola: 94
+[2026-11-30 14:31:09.349] [COM4] DEBUG | 14:31:09 145 [NimbleBluetooth] PACKET FROM PHONE (id=0x333fd3d9 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:09.356] [COM4] DEBUG | 14:31:09 145 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:09.408] [COM4] INFO  | 14:31:09 145 [NimbleBluetooth] DTN: Paquete critico 859821017 retenido en LittleFS (67 bytes). En cola: 95
+[2026-11-30 14:31:10.160] [COM4] DEBUG | 14:31:10 146 [NimbleBluetooth] PACKET FROM PHONE (id=0x18258493 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:10.167] [COM4] DEBUG | 14:31:10 146 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:10.222] [COM4] INFO  | 14:31:10 146 [NimbleBluetooth] DTN: Paquete critico 405111955 retenido en LittleFS (67 bytes). En cola: 96
+[2026-11-30 14:31:11.072] [COM4] DEBUG | 14:31:11 147 [NimbleBluetooth] PACKET FROM PHONE (id=0x0b91adf6 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:11.079] [COM4] DEBUG | 14:31:11 147 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:11.145] [COM4] INFO  | 14:31:11 147 [NimbleBluetooth] DTN: Paquete critico 194096630 retenido en LittleFS (67 bytes). En cola: 97
+[2026-11-30 14:31:11.984] [COM4] DEBUG | 14:31:11 148 [NimbleBluetooth] PACKET FROM PHONE (id=0x7224a171 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:11.991] [COM4] DEBUG | 14:31:11 148 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:12.054] [COM4] INFO  | 14:31:12 148 [NimbleBluetooth] DTN: Paquete critico 1915003249 retenido en LittleFS (67 bytes). En cola: 98
+[2026-11-30 14:31:12.721] [COM4] DEBUG | 14:31:12 149 [NimbleBluetooth] PACKET FROM PHONE (id=0x1ca14a77 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:12.728] [COM4] DEBUG | 14:31:12 149 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:12.789] [COM4] INFO  | 14:31:12 149 [NimbleBluetooth] DTN: Paquete critico 480332407 retenido en LittleFS (67 bytes). En cola: 99
+[2026-11-30 14:31:13.442] [COM4] DEBUG | 14:31:13 150 [NimbleBluetooth] PACKET FROM PHONE (id=0x105a0e11 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:13.449] [COM4] DEBUG | 14:31:13 150 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:13.509] [COM4] INFO  | 14:31:13 150 [NimbleBluetooth] DTN: Paquete critico 274337297 retenido en LittleFS (67 bytes). En cola: 100
+[2026-11-30 14:31:13.995] [COM4] DEBUG | 14:31:13 151 [NimbleBluetooth] PACKET FROM PHONE (id=0x0b107520 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:14.002] [COM4] DEBUG | 14:31:14 151 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:14.056] [COM4] INFO  | 14:31:14 151 [NimbleBluetooth] DTN: Paquete critico 185627936 retenido en LittleFS (67 bytes). En cola: 101
+[2026-11-30 14:31:14.593] [COM4] DEBUG | 14:31:14 152 [NimbleBluetooth] PACKET FROM PHONE (id=0x1c306ac3 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:14.600] [COM4] DEBUG | 14:31:14 152 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:14.666] [COM4] INFO  | 14:31:14 152 [NimbleBluetooth] DTN: Paquete critico 472935107 retenido en LittleFS (67 bytes). En cola: 102
+[2026-11-30 14:31:15.389] [COM4] DEBUG | 14:31:15 153 [NimbleBluetooth] PACKET FROM PHONE (id=0x0f2af8a7 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:15.396] [COM4] DEBUG | 14:31:15 153 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:15.461] [COM4] INFO  | 14:31:15 153 [NimbleBluetooth] DTN: Paquete critico 254474407 retenido en LittleFS (67 bytes). En cola: 103
+[2026-11-30 14:31:16.033] [COM4] DEBUG | 14:31:16 154 [NimbleBluetooth] PACKET FROM PHONE (id=0x57540319 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:16.040] [COM4] DEBUG | 14:31:16 154 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:16.092] [COM4] INFO  | 14:31:16 154 [NimbleBluetooth] DTN: Paquete critico 1465123609 retenido en LittleFS (67 bytes). En cola: 104
+[2026-11-30 14:31:16.713] [COM4] DEBUG | 14:31:16 155 [NimbleBluetooth] PACKET FROM PHONE (id=0x63730a4d fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:16.720] [COM4] DEBUG | 14:31:16 155 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:16.788] [COM4] INFO  | 14:31:16 155 [NimbleBluetooth] DTN: Paquete critico 1668483661 retenido en LittleFS (67 bytes). En cola: 105
+[2026-11-30 14:31:17.319] [COM4] DEBUG | 14:31:17 156 [NimbleBluetooth] PACKET FROM PHONE (id=0x6eac785b fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:17.326] [COM4] DEBUG | 14:31:17 156 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:17.389] [COM4] INFO  | 14:31:17 156 [NimbleBluetooth] DTN: Paquete critico 1856796763 retenido en LittleFS (67 bytes). En cola: 106
+[2026-11-30 14:31:17.990] [COM4] DEBUG | 14:31:17 157 [NimbleBluetooth] PACKET FROM PHONE (id=0x3f3f6e1f fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:17.997] [COM4] DEBUG | 14:31:17 157 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:18.052] [COM4] INFO  | 14:31:18 157 [NimbleBluetooth] DTN: Paquete critico 1061121567 retenido en LittleFS (67 bytes). En cola: 107
+[2026-11-30 14:31:18.840] [COM4] DEBUG | 14:31:18 158 [NimbleBluetooth] PACKET FROM PHONE (id=0x47f0a54a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:18.847] [COM4] DEBUG | 14:31:18 158 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:18.901] [COM4] INFO  | 14:31:18 158 [NimbleBluetooth] DTN: Paquete critico 1206953290 retenido en LittleFS (67 bytes). En cola: 108
+[2026-11-30 14:31:19.679] [COM4] DEBUG | 14:31:19 159 [NimbleBluetooth] PACKET FROM PHONE (id=0x6951a6e0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:19.686] [COM4] DEBUG | 14:31:19 159 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:19.747] [COM4] INFO  | 14:31:19 159 [NimbleBluetooth] DTN: Paquete critico 1766958816 retenido en LittleFS (67 bytes). En cola: 109
+[2026-11-30 14:31:20.450] [COM4] DEBUG | 14:31:20 160 [NimbleBluetooth] PACKET FROM PHONE (id=0x7338a9eb fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:20.457] [COM4] DEBUG | 14:31:20 160 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:20.517] [COM4] INFO  | 14:31:20 160 [NimbleBluetooth] DTN: Paquete critico 1933093355 retenido en LittleFS (67 bytes). En cola: 110
+[2026-11-30 14:31:21.272] [COM4] DEBUG | 14:31:21 161 [NimbleBluetooth] PACKET FROM PHONE (id=0x3e3e4d20 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:21.279] [COM4] DEBUG | 14:31:21 161 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:21.331] [COM4] INFO  | 14:31:21 161 [NimbleBluetooth] DTN: Paquete critico 1044270368 retenido en LittleFS (67 bytes). En cola: 111
+[2026-11-30 14:31:22.006] [COM4] DEBUG | 14:31:22 162 [NimbleBluetooth] PACKET FROM PHONE (id=0x4929c032 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:22.013] [COM4] DEBUG | 14:31:22 162 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:22.080] [COM4] INFO  | 14:31:22 162 [NimbleBluetooth] DTN: Paquete critico 1227472946 retenido en LittleFS (67 bytes). En cola: 112
+[2026-11-30 14:31:22.825] [COM4] DEBUG | 14:31:22 163 [NimbleBluetooth] PACKET FROM PHONE (id=0x3aa6fe91 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:22.832] [COM4] DEBUG | 14:31:22 163 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:22.900] [COM4] INFO  | 14:31:22 163 [NimbleBluetooth] DTN: Paquete critico 984022673 retenido en LittleFS (67 bytes). En cola: 113
+[2026-11-30 14:31:23.514] [COM4] DEBUG | 14:31:23 164 [NimbleBluetooth] PACKET FROM PHONE (id=0x2c4d20c9 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:23.521] [COM4] DEBUG | 14:31:23 164 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:23.580] [COM4] INFO  | 14:31:23 164 [NimbleBluetooth] DTN: Paquete critico 743252169 retenido en LittleFS (67 bytes). En cola: 114
+[2026-11-30 14:31:24.422] [COM4] DEBUG | 14:31:24 165 [NimbleBluetooth] PACKET FROM PHONE (id=0x532a9bf2 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:24.429] [COM4] DEBUG | 14:31:24 165 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:24.497] [COM4] INFO  | 14:31:24 165 [NimbleBluetooth] DTN: Paquete critico 1395301362 retenido en LittleFS (67 bytes). En cola: 115
+[2026-11-30 14:31:25.098] [COM4] DEBUG | 14:31:25 166 [NimbleBluetooth] PACKET FROM PHONE (id=0x21cc1e60 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:25.105] [COM4] DEBUG | 14:31:25 166 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:25.171] [COM4] INFO  | 14:31:25 166 [NimbleBluetooth] DTN: Paquete critico 567025248 retenido en LittleFS (67 bytes). En cola: 116
+[2026-11-30 14:31:25.680] [COM4] DEBUG | 14:31:25 167 [NimbleBluetooth] PACKET FROM PHONE (id=0x2b7d5132 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:25.687] [COM4] DEBUG | 14:31:25 167 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:25.744] [COM4] INFO  | 14:31:25 167 [NimbleBluetooth] DTN: Paquete critico 729633074 retenido en LittleFS (67 bytes). En cola: 117
+[2026-11-30 14:31:26.418] [COM4] DEBUG | 14:31:26 168 [NimbleBluetooth] PACKET FROM PHONE (id=0x5f1c0642 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:26.425] [COM4] DEBUG | 14:31:26 168 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:26.487] [COM4] INFO  | 14:31:26 168 [NimbleBluetooth] DTN: Paquete critico 1595672130 retenido en LittleFS (67 bytes). En cola: 118
+[2026-11-30 14:31:27.306] [COM4] DEBUG | 14:31:27 169 [NimbleBluetooth] PACKET FROM PHONE (id=0x34fd3a88 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:27.313] [COM4] DEBUG | 14:31:27 169 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:27.374] [COM4] INFO  | 14:31:27 169 [NimbleBluetooth] DTN: Paquete critico 889010824 retenido en LittleFS (67 bytes). En cola: 119
+[2026-11-30 14:31:27.997] [COM4] DEBUG | 14:31:27 170 [NimbleBluetooth] PACKET FROM PHONE (id=0x4880de50 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:28.004] [COM4] DEBUG | 14:31:28 170 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:28.062] [COM4] INFO  | 14:31:28 170 [NimbleBluetooth] DTN: Paquete critico 1216405072 retenido en LittleFS (67 bytes). En cola: 120
+[2026-11-30 14:31:28.650] [COM4] DEBUG | 14:31:28 171 [NimbleBluetooth] PACKET FROM PHONE (id=0x6414b185 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:28.657] [COM4] DEBUG | 14:31:28 171 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:28.723] [COM4] INFO  | 14:31:28 171 [NimbleBluetooth] DTN: Paquete critico 1679077765 retenido en LittleFS (67 bytes). En cola: 121
+[2026-11-30 14:31:29.216] [COM4] DEBUG | 14:31:29 172 [NimbleBluetooth] PACKET FROM PHONE (id=0x562473c3 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:29.223] [COM4] DEBUG | 14:31:29 172 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:29.280] [COM4] INFO  | 14:31:29 172 [NimbleBluetooth] DTN: Paquete critico 1445229507 retenido en LittleFS (67 bytes). En cola: 122
+[2026-11-30 14:31:29.777] [COM4] DEBUG | 14:31:29 173 [NimbleBluetooth] PACKET FROM PHONE (id=0x247c4932 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:29.784] [COM4] DEBUG | 14:31:29 173 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:29.840] [COM4] INFO  | 14:31:29 173 [NimbleBluetooth] DTN: Paquete critico 612124978 retenido en LittleFS (67 bytes). En cola: 123
+[2026-11-30 14:31:30.296] [COM4] DEBUG | 14:31:30 174 [NimbleBluetooth] PACKET FROM PHONE (id=0x688747ee fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:30.303] [COM4] DEBUG | 14:31:30 174 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:30.363] [COM4] INFO  | 14:31:30 174 [NimbleBluetooth] DTN: Paquete critico 1753696238 retenido en LittleFS (67 bytes). En cola: 124
+[2026-11-30 14:31:30.856] [COM4] DEBUG | 14:31:30 175 [NimbleBluetooth] PACKET FROM PHONE (id=0x1be65014 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:30.863] [COM4] DEBUG | 14:31:30 175 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:30.915] [COM4] INFO  | 14:31:30 175 [NimbleBluetooth] DTN: Paquete critico 468078612 retenido en LittleFS (67 bytes). En cola: 125
+[2026-11-30 14:31:31.677] [COM4] DEBUG | 14:31:31 176 [NimbleBluetooth] PACKET FROM PHONE (id=0x51c0982b fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:31.684] [COM4] DEBUG | 14:31:31 176 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:31.745] [COM4] INFO  | 14:31:31 176 [NimbleBluetooth] DTN: Paquete critico 1371576363 retenido en LittleFS (67 bytes). En cola: 126
+[2026-11-30 14:31:32.413] [COM4] DEBUG | 14:31:32 177 [NimbleBluetooth] PACKET FROM PHONE (id=0x093ead16 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:32.420] [COM4] DEBUG | 14:31:32 177 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:32.482] [COM4] INFO  | 14:31:32 177 [NimbleBluetooth] DTN: Paquete critico 155102486 retenido en LittleFS (67 bytes). En cola: 127
+[2026-11-30 14:31:33.132] [COM4] DEBUG | 14:31:33 178 [NimbleBluetooth] PACKET FROM PHONE (id=0x3e93fde8 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:33.139] [COM4] DEBUG | 14:31:33 178 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:33.198] [COM4] INFO  | 14:31:33 178 [NimbleBluetooth] DTN: Paquete critico 1049886184 retenido en LittleFS (67 bytes). En cola: 128
+[2026-11-30 14:31:33.776] [COM4] DEBUG | 14:31:33 179 [NimbleBluetooth] PACKET FROM PHONE (id=0x2249b7f6 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:33.783] [COM4] DEBUG | 14:31:33 179 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:33.835] [COM4] INFO  | 14:31:33 179 [NimbleBluetooth] DTN: Paquete critico 575256566 retenido en LittleFS (67 bytes). En cola: 129
+[2026-11-30 14:31:34.525] [COM4] DEBUG | 14:31:34 180 [NimbleBluetooth] PACKET FROM PHONE (id=0x5c6c003c fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:34.532] [COM4] DEBUG | 14:31:34 180 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:34.586] [COM4] INFO  | 14:31:34 180 [NimbleBluetooth] DTN: Paquete critico 1550581820 retenido en LittleFS (67 bytes). En cola: 130
+[2026-11-30 14:31:35.101] [COM4] DEBUG | 14:31:35 181 [NimbleBluetooth] PACKET FROM PHONE (id=0x228ca6f2 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:35.108] [COM4] DEBUG | 14:31:35 181 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:35.165] [COM4] INFO  | 14:31:35 181 [NimbleBluetooth] DTN: Paquete critico 579643122 retenido en LittleFS (67 bytes). En cola: 131
+[2026-11-30 14:31:35.843] [COM4] DEBUG | 14:31:35 182 [NimbleBluetooth] PACKET FROM PHONE (id=0x5f266351 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:35.850] [COM4] DEBUG | 14:31:35 182 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:35.914] [COM4] INFO  | 14:31:35 182 [NimbleBluetooth] DTN: Paquete critico 1596351313 retenido en LittleFS (67 bytes). En cola: 132
+[2026-11-30 14:31:36.719] [COM4] DEBUG | 14:31:36 183 [NimbleBluetooth] PACKET FROM PHONE (id=0x24aabb93 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:36.726] [COM4] DEBUG | 14:31:36 183 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:36.788] [COM4] INFO  | 14:31:36 183 [NimbleBluetooth] DTN: Paquete critico 615168915 retenido en LittleFS (67 bytes). En cola: 133
+[2026-11-30 14:31:37.513] [COM4] DEBUG | 14:31:37 184 [NimbleBluetooth] PACKET FROM PHONE (id=0x160256c0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:37.520] [COM4] DEBUG | 14:31:37 184 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:37.585] [COM4] INFO  | 14:31:37 184 [NimbleBluetooth] DTN: Paquete critico 369252032 retenido en LittleFS (67 bytes). En cola: 134
+[2026-11-30 14:31:38.262] [COM4] DEBUG | 14:31:38 185 [NimbleBluetooth] PACKET FROM PHONE (id=0x626ad42f fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:38.269] [COM4] DEBUG | 14:31:38 185 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:38.337] [COM4] INFO  | 14:31:38 185 [NimbleBluetooth] DTN: Paquete critico 1651168303 retenido en LittleFS (67 bytes). En cola: 135
+[2026-11-30 14:31:39.033] [COM4] DEBUG | 14:31:39 186 [NimbleBluetooth] PACKET FROM PHONE (id=0x3bc4e5c0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:39.040] [COM4] DEBUG | 14:31:39 186 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:39.099] [COM4] INFO  | 14:31:39 186 [NimbleBluetooth] DTN: Paquete critico 1002759616 retenido en LittleFS (67 bytes). En cola: 136
+[2026-11-30 14:31:39.704] [COM4] DEBUG | 14:31:39 187 [NimbleBluetooth] PACKET FROM PHONE (id=0x657d123f fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:39.711] [COM4] DEBUG | 14:31:39 187 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:39.768] [COM4] INFO  | 14:31:39 187 [NimbleBluetooth] DTN: Paquete critico 1702695487 retenido en LittleFS (67 bytes). En cola: 137
+[2026-11-30 14:31:40.295] [COM4] DEBUG | 14:31:40 188 [NimbleBluetooth] PACKET FROM PHONE (id=0x63504e18 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:40.302] [COM4] DEBUG | 14:31:40 188 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:40.358] [COM4] INFO  | 14:31:40 188 [NimbleBluetooth] DTN: Paquete critico 1666207256 retenido en LittleFS (67 bytes). En cola: 138
+[2026-11-30 14:31:41.227] [COM4] DEBUG | 14:31:41 189 [NimbleBluetooth] PACKET FROM PHONE (id=0x66e2f112 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:41.234] [COM4] DEBUG | 14:31:41 189 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:41.291] [COM4] INFO  | 14:31:41 189 [NimbleBluetooth] DTN: Paquete critico 1726148882 retenido en LittleFS (67 bytes). En cola: 139
+[2026-11-30 14:31:42.009] [COM4] DEBUG | 14:31:42 190 [NimbleBluetooth] PACKET FROM PHONE (id=0x4e1cf324 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:42.016] [COM4] DEBUG | 14:31:42 190 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:42.080] [COM4] INFO  | 14:31:42 190 [NimbleBluetooth] DTN: Paquete critico 1310520100 retenido en LittleFS (67 bytes). En cola: 140
+[2026-11-30 14:31:42.629] [COM4] DEBUG | 14:31:42 191 [NimbleBluetooth] PACKET FROM PHONE (id=0x4076b42a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:42.636] [COM4] DEBUG | 14:31:42 191 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:42.696] [COM4] INFO  | 14:31:42 191 [NimbleBluetooth] DTN: Paquete critico 1081521194 retenido en LittleFS (67 bytes). En cola: 141
+[2026-11-30 14:31:43.527] [COM4] DEBUG | 14:31:43 192 [NimbleBluetooth] PACKET FROM PHONE (id=0x45b4eeec fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:43.534] [COM4] DEBUG | 14:31:43 192 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:43.592] [COM4] INFO  | 14:31:43 192 [NimbleBluetooth] DTN: Paquete critico 1169485548 retenido en LittleFS (67 bytes). En cola: 142
+[2026-11-30 14:31:44.150] [COM4] DEBUG | 14:31:44 193 [NimbleBluetooth] PACKET FROM PHONE (id=0x5cefd24a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:44.157] [COM4] DEBUG | 14:31:44 193 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:44.210] [COM4] INFO  | 14:31:44 193 [NimbleBluetooth] DTN: Paquete critico 1559220810 retenido en LittleFS (67 bytes). En cola: 143
+[2026-11-30 14:31:44.816] [COM4] DEBUG | 14:31:44 194 [NimbleBluetooth] PACKET FROM PHONE (id=0x2aeb8acd fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:44.823] [COM4] DEBUG | 14:31:44 194 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:44.890] [COM4] INFO  | 14:31:44 194 [NimbleBluetooth] DTN: Paquete critico 720079565 retenido en LittleFS (67 bytes). En cola: 144
+[2026-11-30 14:31:45.363] [COM4] DEBUG | 14:31:45 195 [NimbleBluetooth] PACKET FROM PHONE (id=0x6196f3c5 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:45.370] [COM4] DEBUG | 14:31:45 195 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:45.435] [COM4] INFO  | 14:31:45 195 [NimbleBluetooth] DTN: Paquete critico 1637282757 retenido en LittleFS (67 bytes). En cola: 145
+[2026-11-30 14:31:45.899] [COM4] DEBUG | 14:31:45 196 [NimbleBluetooth] PACKET FROM PHONE (id=0x37420f0b fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:45.906] [COM4] DEBUG | 14:31:45 196 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:45.971] [COM4] INFO  | 14:31:45 196 [NimbleBluetooth] DTN: Paquete critico 927076107 retenido en LittleFS (67 bytes). En cola: 146
+[2026-11-30 14:31:46.756] [COM4] DEBUG | 14:31:46 197 [NimbleBluetooth] PACKET FROM PHONE (id=0x5e6c0713 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:46.763] [COM4] DEBUG | 14:31:46 197 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:46.827] [COM4] INFO  | 14:31:46 197 [NimbleBluetooth] DTN: Paquete critico 1584138003 retenido en LittleFS (67 bytes). En cola: 147
+[2026-11-30 14:31:47.598] [COM4] DEBUG | 14:31:47 198 [NimbleBluetooth] PACKET FROM PHONE (id=0x6d5495e8 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:47.605] [COM4] DEBUG | 14:31:47 198 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:47.660] [COM4] INFO  | 14:31:47 198 [NimbleBluetooth] DTN: Paquete critico 1834259944 retenido en LittleFS (67 bytes). En cola: 148
+[2026-11-30 14:31:48.344] [COM4] DEBUG | 14:31:48 199 [NimbleBluetooth] PACKET FROM PHONE (id=0x448979d3 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:48.351] [COM4] DEBUG | 14:31:48 199 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:48.416] [COM4] INFO  | 14:31:48 199 [NimbleBluetooth] DTN: Paquete critico 1149860307 retenido en LittleFS (67 bytes). En cola: 149
+[2026-11-30 14:31:48.878] [COM4] DEBUG | 14:31:48 200 [NimbleBluetooth] PACKET FROM PHONE (id=0x21affed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:48.885] [COM4] DEBUG | 14:31:48 200 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:48.937] [COM4] INFO  | 14:31:48 200 [NimbleBluetooth] DTN: Paquete critico 565182160 retenido en LittleFS (67 bytes). En cola: 150
+[2026-11-30 14:31:49.823] [COM4] DEBUG | 14:31:49 201 [NimbleBluetooth] PACKET FROM PHONE (id=0x5011ad56 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:49.830] [COM4] DEBUG | 14:31:49 201 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:49.894] [COM4] INFO  | 14:31:49 201 [NimbleBluetooth] DTN: Paquete critico 1343335766 retenido en LittleFS (67 bytes). En cola: 151
+[2026-11-30 14:31:50.575] [COM4] DEBUG | 14:31:50 202 [NimbleBluetooth] PACKET FROM PHONE (id=0x6f6674a6 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:50.582] [COM4] DEBUG | 14:31:50 202 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:50.646] [COM4] INFO  | 14:31:50 202 [NimbleBluetooth] DTN: Paquete critico 1868985510 retenido en LittleFS (67 bytes). En cola: 152
+[2026-11-30 14:31:51.454] [COM4] DEBUG | 14:31:51 203 [NimbleBluetooth] PACKET FROM PHONE (id=0x4e2eaa85 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:51.461] [COM4] DEBUG | 14:31:51 203 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:51.517] [COM4] INFO  | 14:31:51 203 [NimbleBluetooth] DTN: Paquete critico 1311681157 retenido en LittleFS (67 bytes). En cola: 153
+[2026-11-30 14:31:52.376] [COM4] DEBUG | 14:31:52 204 [NimbleBluetooth] PACKET FROM PHONE (id=0x5ff011eb fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:52.383] [COM4] DEBUG | 14:31:52 204 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:52.439] [COM4] INFO  | 14:31:52 204 [NimbleBluetooth] DTN: Paquete critico 1609568747 retenido en LittleFS (67 bytes). En cola: 154
+[2026-11-30 14:31:53.012] [COM4] DEBUG | 14:31:53 205 [NimbleBluetooth] PACKET FROM PHONE (id=0x0ccf4a28 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:53.019] [COM4] DEBUG | 14:31:53 205 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:53.077] [COM4] INFO  | 14:31:53 205 [NimbleBluetooth] DTN: Paquete critico 214911528 retenido en LittleFS (67 bytes). En cola: 155
+[2026-11-30 14:31:53.892] [COM4] DEBUG | 14:31:53 206 [NimbleBluetooth] PACKET FROM PHONE (id=0x44b71634 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:53.899] [COM4] DEBUG | 14:31:53 206 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:53.961] [COM4] INFO  | 14:31:53 206 [NimbleBluetooth] DTN: Paquete critico 1152849460 retenido en LittleFS (67 bytes). En cola: 156
+[2026-11-30 14:31:54.610] [COM4] DEBUG | 14:31:54 207 [NimbleBluetooth] PACKET FROM PHONE (id=0x3f5ffe72 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:54.617] [COM4] DEBUG | 14:31:54 207 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:54.671] [COM4] INFO  | 14:31:54 207 [NimbleBluetooth] DTN: Paquete critico 1063255666 retenido en LittleFS (67 bytes). En cola: 157
+[2026-11-30 14:31:55.360] [COM4] DEBUG | 14:31:55 208 [NimbleBluetooth] PACKET FROM PHONE (id=0x0c5f7faf fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:55.367] [COM4] DEBUG | 14:31:55 208 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:55.427] [COM4] INFO  | 14:31:55 208 [NimbleBluetooth] DTN: Paquete critico 207585199 retenido en LittleFS (67 bytes). En cola: 158
+[2026-11-30 14:31:55.988] [COM4] DEBUG | 14:31:55 209 [NimbleBluetooth] PACKET FROM PHONE (id=0x4ebb676d fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:55.995] [COM4] DEBUG | 14:31:55 209 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:56.054] [COM4] INFO  | 14:31:56 209 [NimbleBluetooth] DTN: Paquete critico 1320904557 retenido en LittleFS (67 bytes). En cola: 159
+[2026-11-30 14:31:56.861] [COM4] DEBUG | 14:31:56 210 [NimbleBluetooth] PACKET FROM PHONE (id=0x1c144fb9 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:56.868] [COM4] DEBUG | 14:31:56 210 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:56.930] [COM4] INFO  | 14:31:56 210 [NimbleBluetooth] DTN: Paquete critico 471093177 retenido en LittleFS (67 bytes). En cola: 160
+[2026-11-30 14:31:57.490] [COM4] DEBUG | 14:31:57 211 [NimbleBluetooth] PACKET FROM PHONE (id=0x4c7bc476 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:57.497] [COM4] DEBUG | 14:31:57 211 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:57.560] [COM4] INFO  | 14:31:57 211 [NimbleBluetooth] DTN: Paquete critico 1283179638 retenido en LittleFS (67 bytes). En cola: 161
+[2026-11-30 14:31:58.373] [COM4] DEBUG | 14:31:58 212 [NimbleBluetooth] PACKET FROM PHONE (id=0x22d3f2b7 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:58.380] [COM4] DEBUG | 14:31:58 212 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:58.444] [COM4] INFO  | 14:31:58 212 [NimbleBluetooth] DTN: Paquete critico 584315575 retenido en LittleFS (67 bytes). En cola: 162
+[2026-11-30 14:31:58.948] [COM4] DEBUG | 14:31:58 213 [NimbleBluetooth] PACKET FROM PHONE (id=0x6ffbb977 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:58.955] [COM4] DEBUG | 14:31:58 213 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:59.020] [COM4] INFO  | 14:31:59 213 [NimbleBluetooth] DTN: Paquete critico 1878767991 retenido en LittleFS (67 bytes). En cola: 163
+[2026-11-30 14:31:59.810] [COM4] DEBUG | 14:31:59 214 [NimbleBluetooth] PACKET FROM PHONE (id=0x5332ae0a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:31:59.817] [COM4] DEBUG | 14:31:59 214 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:31:59.883] [COM4] INFO  | 14:31:59 214 [NimbleBluetooth] DTN: Paquete critico 1395830282 retenido en LittleFS (67 bytes). En cola: 164
+[2026-11-30 14:32:00.422] [COM4] DEBUG | 14:32:00 215 [NimbleBluetooth] PACKET FROM PHONE (id=0x5abb0d2f fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:00.429] [COM4] DEBUG | 14:32:00 215 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:00.488] [COM4] INFO  | 14:32:00 215 [NimbleBluetooth] DTN: Paquete critico 1522208047 retenido en LittleFS (67 bytes). En cola: 165
+[2026-11-30 14:32:01.099] [COM4] DEBUG | 14:32:01 216 [NimbleBluetooth] PACKET FROM PHONE (id=0x51fe2dcc fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:01.106] [COM4] DEBUG | 14:32:01 216 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:01.174] [COM4] INFO  | 14:32:01 216 [NimbleBluetooth] DTN: Paquete critico 1375612364 retenido en LittleFS (67 bytes). En cola: 166
+[2026-11-30 14:32:01.862] [COM4] DEBUG | 14:32:01 217 [NimbleBluetooth] PACKET FROM PHONE (id=0x6b9df5b9 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:01.869] [COM4] DEBUG | 14:32:01 217 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:01.925] [COM4] INFO  | 14:32:01 217 [NimbleBluetooth] DTN: Paquete critico 1805514169 retenido en LittleFS (67 bytes). En cola: 167
+[2026-11-30 14:32:02.814] [COM4] DEBUG | 14:32:02 218 [NimbleBluetooth] PACKET FROM PHONE (id=0x350e9841 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:02.821] [COM4] DEBUG | 14:32:02 218 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:02.874] [COM4] INFO  | 14:32:02 218 [NimbleBluetooth] DTN: Paquete critico 890148929 retenido en LittleFS (67 bytes). En cola: 168
+[2026-11-30 14:32:03.728] [COM4] DEBUG | 14:32:03 219 [NimbleBluetooth] PACKET FROM PHONE (id=0x5093d4a9 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:03.735] [COM4] DEBUG | 14:32:03 219 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:03.794] [COM4] INFO  | 14:32:03 219 [NimbleBluetooth] DTN: Paquete critico 1351865513 retenido en LittleFS (67 bytes). En cola: 169
+[2026-11-30 14:32:04.603] [COM4] DEBUG | 14:32:04 220 [NimbleBluetooth] PACKET FROM PHONE (id=0x45cd47d2 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:04.610] [COM4] DEBUG | 14:32:04 220 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:04.664] [COM4] INFO  | 14:32:04 220 [NimbleBluetooth] DTN: Paquete critico 1171081170 retenido en LittleFS (67 bytes). En cola: 170
+[2026-11-30 14:32:05.356] [COM4] DEBUG | 14:32:05 221 [NimbleBluetooth] PACKET FROM PHONE (id=0x78a06288 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:05.363] [COM4] DEBUG | 14:32:05 221 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:05.424] [COM4] INFO  | 14:32:05 221 [NimbleBluetooth] DTN: Paquete critico 2023776904 retenido en LittleFS (67 bytes). En cola: 171
+[2026-11-30 14:32:06.064] [COM4] DEBUG | 14:32:06 222 [NimbleBluetooth] PACKET FROM PHONE (id=0x5fe2bc3f fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:06.071] [COM4] DEBUG | 14:32:06 222 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:06.127] [COM4] INFO  | 14:32:06 222 [NimbleBluetooth] DTN: Paquete critico 1608694847 retenido en LittleFS (67 bytes). En cola: 172
+[2026-11-30 14:32:06.684] [COM4] DEBUG | 14:32:06 223 [NimbleBluetooth] PACKET FROM PHONE (id=0x7a662480 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:06.691] [COM4] DEBUG | 14:32:06 223 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:06.754] [COM4] INFO  | 14:32:06 223 [NimbleBluetooth] DTN: Paquete critico 2053514368 retenido en LittleFS (67 bytes). En cola: 173
+[2026-11-30 14:32:07.397] [COM4] DEBUG | 14:32:07 224 [NimbleBluetooth] PACKET FROM PHONE (id=0x1249a84d fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:07.404] [COM4] DEBUG | 14:32:07 224 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:07.460] [COM4] INFO  | 14:32:07 224 [NimbleBluetooth] DTN: Paquete critico 306817101 retenido en LittleFS (67 bytes). En cola: 174
+[2026-11-30 14:32:08.293] [COM4] DEBUG | 14:32:08 225 [NimbleBluetooth] PACKET FROM PHONE (id=0x77e56899 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:08.300] [COM4] DEBUG | 14:32:08 225 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:08.355] [COM4] INFO  | 14:32:08 225 [NimbleBluetooth] DTN: Paquete critico 2011523225 retenido en LittleFS (67 bytes). En cola: 175
+[2026-11-30 14:32:09.240] [COM4] DEBUG | 14:32:09 226 [NimbleBluetooth] PACKET FROM PHONE (id=0x6dc868f9 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:09.247] [COM4] DEBUG | 14:32:09 226 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:09.301] [COM4] INFO  | 14:32:09 226 [NimbleBluetooth] DTN: Paquete critico 1841850617 retenido en LittleFS (67 bytes). En cola: 176
+[2026-11-30 14:32:09.905] [COM4] DEBUG | 14:32:09 227 [NimbleBluetooth] PACKET FROM PHONE (id=0x6249d3dd fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:09.912] [COM4] DEBUG | 14:32:09 227 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:09.968] [COM4] INFO  | 14:32:09 227 [NimbleBluetooth] DTN: Paquete critico 1649005533 retenido en LittleFS (67 bytes). En cola: 177
+[2026-11-30 14:32:10.642] [COM4] DEBUG | 14:32:10 228 [NimbleBluetooth] PACKET FROM PHONE (id=0x59270f62 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:10.649] [COM4] DEBUG | 14:32:10 228 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:10.704] [COM4] INFO  | 14:32:10 228 [NimbleBluetooth] DTN: Paquete critico 1495732066 retenido en LittleFS (67 bytes). En cola: 178
+[2026-11-30 14:32:11.187] [COM4] DEBUG | 14:32:11 229 [NimbleBluetooth] PACKET FROM PHONE (id=0x659ec2ba fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:11.194] [COM4] DEBUG | 14:32:11 229 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:11.247] [COM4] INFO  | 14:32:11 229 [NimbleBluetooth] DTN: Paquete critico 1704903354 retenido en LittleFS (67 bytes). En cola: 179
+[2026-11-30 14:32:12.052] [COM4] DEBUG | 14:32:12 230 [NimbleBluetooth] PACKET FROM PHONE (id=0x2fa26c18 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:12.059] [COM4] DEBUG | 14:32:12 230 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:12.111] [COM4] INFO  | 14:32:12 230 [NimbleBluetooth] DTN: Paquete critico 799173656 retenido en LittleFS (67 bytes). En cola: 180
+[2026-11-30 14:32:12.756] [COM4] DEBUG | 14:32:12 231 [NimbleBluetooth] PACKET FROM PHONE (id=0x62e33c12 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:12.763] [COM4] DEBUG | 14:32:12 231 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:12.831] [COM4] INFO  | 14:32:12 231 [NimbleBluetooth] DTN: Paquete critico 1659059218 retenido en LittleFS (67 bytes). En cola: 181
+[2026-11-30 14:32:13.579] [COM4] DEBUG | 14:32:13 232 [NimbleBluetooth] PACKET FROM PHONE (id=0x77b45ca3 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:13.586] [COM4] DEBUG | 14:32:13 232 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:13.650] [COM4] INFO  | 14:32:13 232 [NimbleBluetooth] DTN: Paquete critico 2008308899 retenido en LittleFS (67 bytes). En cola: 182
+[2026-11-30 14:32:14.297] [COM4] DEBUG | 14:32:14 233 [NimbleBluetooth] PACKET FROM PHONE (id=0x302803d3 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:14.304] [COM4] DEBUG | 14:32:14 233 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:14.359] [COM4] INFO  | 14:32:14 233 [NimbleBluetooth] DTN: Paquete critico 807928787 retenido en LittleFS (67 bytes). En cola: 183
+[2026-11-30 14:32:15.252] [COM4] DEBUG | 14:32:15 234 [NimbleBluetooth] PACKET FROM PHONE (id=0x79ae7c7f fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:15.259] [COM4] DEBUG | 14:32:15 234 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:15.317] [COM4] INFO  | 14:32:15 234 [NimbleBluetooth] DTN: Paquete critico 2041478271 retenido en LittleFS (67 bytes). En cola: 184
+[2026-11-30 14:32:16.050] [COM4] DEBUG | 14:32:16 235 [NimbleBluetooth] PACKET FROM PHONE (id=0x47a4d52a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:16.057] [COM4] DEBUG | 14:32:16 235 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:16.121] [COM4] INFO  | 14:32:16 235 [NimbleBluetooth] DTN: Paquete critico 1201984810 retenido en LittleFS (67 bytes). En cola: 185
+[2026-11-30 14:32:16.795] [COM4] DEBUG | 14:32:16 236 [NimbleBluetooth] PACKET FROM PHONE (id=0x5390cd57 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:16.802] [COM4] DEBUG | 14:32:16 236 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:16.859] [COM4] INFO  | 14:32:16 236 [NimbleBluetooth] DTN: Paquete critico 1401998679 retenido en LittleFS (67 bytes). En cola: 186
+[2026-11-30 14:32:17.654] [COM4] DEBUG | 14:32:17 237 [NimbleBluetooth] PACKET FROM PHONE (id=0x1ffb3202 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:17.661] [COM4] DEBUG | 14:32:17 237 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:17.729] [COM4] INFO  | 14:32:17 237 [NimbleBluetooth] DTN: Paquete critico 536556034 retenido en LittleFS (67 bytes). En cola: 187
+[2026-11-30 14:32:18.512] [COM4] DEBUG | 14:32:18 238 [NimbleBluetooth] PACKET FROM PHONE (id=0x395b7578 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:18.519] [COM4] DEBUG | 14:32:18 238 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:18.584] [COM4] INFO  | 14:32:18 238 [NimbleBluetooth] DTN: Paquete critico 962295160 retenido en LittleFS (67 bytes). En cola: 188
+[2026-11-30 14:32:19.263] [COM4] DEBUG | 14:32:19 239 [NimbleBluetooth] PACKET FROM PHONE (id=0x38e49349 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:19.270] [COM4] DEBUG | 14:32:19 239 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:19.324] [COM4] INFO  | 14:32:19 239 [NimbleBluetooth] DTN: Paquete critico 954504009 retenido en LittleFS (67 bytes). En cola: 189
+[2026-11-30 14:32:20.108] [COM4] DEBUG | 14:32:20 240 [NimbleBluetooth] PACKET FROM PHONE (id=0x722012e2 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:20.115] [COM4] DEBUG | 14:32:20 240 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:20.173] [COM4] INFO  | 14:32:20 240 [NimbleBluetooth] DTN: Paquete critico 1914704610 retenido en LittleFS (67 bytes). En cola: 190
+[2026-11-30 14:32:21.069] [COM4] DEBUG | 14:32:21 241 [NimbleBluetooth] PACKET FROM PHONE (id=0x61f1f7ad fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:21.076] [COM4] DEBUG | 14:32:21 241 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:21.129] [COM4] INFO  | 14:32:21 241 [NimbleBluetooth] DTN: Paquete critico 1643247533 retenido en LittleFS (67 bytes). En cola: 191
+[2026-11-30 14:32:21.933] [COM4] DEBUG | 14:32:21 242 [NimbleBluetooth] PACKET FROM PHONE (id=0x539876bf fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:21.940] [COM4] DEBUG | 14:32:21 242 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:21.997] [COM4] INFO  | 14:32:21 242 [NimbleBluetooth] DTN: Paquete critico 1402500799 retenido en LittleFS (67 bytes). En cola: 192
+[2026-11-30 14:32:22.696] [COM4] DEBUG | 14:32:22 243 [NimbleBluetooth] PACKET FROM PHONE (id=0x57dbc184 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:22.703] [COM4] DEBUG | 14:32:22 243 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:22.761] [COM4] INFO  | 14:32:22 243 [NimbleBluetooth] DTN: Paquete critico 1474019716 retenido en LittleFS (67 bytes). En cola: 193
+[2026-11-30 14:32:23.526] [COM4] DEBUG | 14:32:23 244 [NimbleBluetooth] PACKET FROM PHONE (id=0x401dee7a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:23.533] [COM4] DEBUG | 14:32:23 244 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:23.601] [COM4] INFO  | 14:32:23 244 [NimbleBluetooth] DTN: Paquete critico 1075703418 retenido en LittleFS (67 bytes). En cola: 194
+[2026-11-30 14:32:24.371] [COM4] DEBUG | 14:32:24 245 [NimbleBluetooth] PACKET FROM PHONE (id=0x1475d79a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:24.378] [COM4] DEBUG | 14:32:24 245 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:24.431] [COM4] INFO  | 14:32:24 245 [NimbleBluetooth] DTN: Paquete critico 343267226 retenido en LittleFS (67 bytes). En cola: 195
+[2026-11-30 14:32:25.051] [COM4] DEBUG | 14:32:25 246 [NimbleBluetooth] PACKET FROM PHONE (id=0x6f54a1c2 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:25.058] [COM4] DEBUG | 14:32:25 246 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:25.117] [COM4] INFO  | 14:32:25 246 [NimbleBluetooth] DTN: Paquete critico 1867817410 retenido en LittleFS (67 bytes). En cola: 196
+[2026-11-30 14:32:25.841] [COM4] DEBUG | 14:32:25 247 [NimbleBluetooth] PACKET FROM PHONE (id=0x1a258227 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:25.848] [COM4] DEBUG | 14:32:25 247 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:25.906] [COM4] INFO  | 14:32:25 247 [NimbleBluetooth] DTN: Paquete critico 438665767 retenido en LittleFS (67 bytes). En cola: 197
+[2026-11-30 14:32:26.680] [COM4] DEBUG | 14:32:26 248 [NimbleBluetooth] PACKET FROM PHONE (id=0x75ab4bca fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:26.687] [COM4] DEBUG | 14:32:26 248 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:26.743] [COM4] INFO  | 14:32:26 248 [NimbleBluetooth] DTN: Paquete critico 1974160330 retenido en LittleFS (67 bytes). En cola: 198
+[2026-11-30 14:32:27.328] [COM4] DEBUG | 14:32:27 249 [NimbleBluetooth] PACKET FROM PHONE (id=0x06f3ec28 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:27.335] [COM4] DEBUG | 14:32:27 249 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:27.397] [COM4] INFO  | 14:32:27 249 [NimbleBluetooth] DTN: Paquete critico 116649000 retenido en LittleFS (67 bytes). En cola: 199
+[2026-11-30 14:32:27.858] [COM4] DEBUG | 14:32:27 250 [NimbleBluetooth] PACKET FROM PHONE (id=0x73f3765a fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:27.865] [COM4] DEBUG | 14:32:27 250 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:27.918] [COM4] INFO  | 14:32:27 250 [NimbleBluetooth] DTN: Paquete critico 1945335386 retenido en LittleFS (67 bytes). En cola: 200
+[2026-11-30 14:32:28.511] [COM4] DEBUG | 14:32:28 251 [NimbleBluetooth] PACKET FROM PHONE (id=0x51810083 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:28.518] [COM4] DEBUG | 14:32:28 251 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:28.536] [COM4] WARN  | 14:32:28 251 [NimbleBluetooth] DTN: Capacidad maxima de paquetes alcanzada (200). Purgando paquete mas antiguo 1712596439 (FIFO)
+[2026-11-30 14:32:28.601] [COM4] INFO  | 14:32:28 251 [NimbleBluetooth] DTN: Paquete critico 1367408771 retenido en LittleFS (67 bytes). En cola: 200
+[2026-11-30 14:32:29.392] [COM4] DEBUG | 14:32:29 252 [NimbleBluetooth] PACKET FROM PHONE (id=0x5dda3151 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:29.399] [COM4] DEBUG | 14:32:29 252 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:29.417] [COM4] WARN  | 14:32:29 252 [NimbleBluetooth] DTN: Capacidad maxima de paquetes alcanzada (200). Purgando paquete mas antiguo 589487466 (FIFO)
+[2026-11-30 14:32:29.477] [COM4] INFO  | 14:32:29 252 [NimbleBluetooth] DTN: Paquete critico 1574580561 retenido en LittleFS (67 bytes). En cola: 200
+[2026-11-30 14:32:30.145] [COM4] DEBUG | 14:32:30 253 [NimbleBluetooth] PACKET FROM PHONE (id=0x6c56a5ff fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:30.152] [COM4] DEBUG | 14:32:30 253 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:30.170] [COM4] WARN  | 14:32:30 253 [NimbleBluetooth] DTN: Capacidad maxima de paquetes alcanzada (200). Purgando paquete mas antiguo 1980079662 (FIFO)
+[2026-11-30 14:32:30.237] [COM4] INFO  | 14:32:30 253 [NimbleBluetooth] DTN: Paquete critico 1817617919 retenido en LittleFS (67 bytes). En cola: 200
+[2026-11-30 14:32:31.082] [COM4] DEBUG | 14:32:31 254 [NimbleBluetooth] PACKET FROM PHONE (id=0x5918f2c1 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:31.089] [COM4] DEBUG | 14:32:31 254 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:31.107] [COM4] WARN  | 14:32:31 254 [NimbleBluetooth] DTN: Capacidad maxima de paquetes alcanzada (200). Purgando paquete mas antiguo 2062833946 (FIFO)
+[2026-11-30 14:32:31.170] [COM4] INFO  | 14:32:31 254 [NimbleBluetooth] DTN: Paquete critico 1494807233 retenido en LittleFS (67 bytes). En cola: 200
+[2026-11-30 14:32:31.871] [COM4] DEBUG | 14:32:31 255 [NimbleBluetooth] PACKET FROM PHONE (id=0x4cb6ac5d fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 14:32:31.878] [COM4] DEBUG | 14:32:31 255 [NimbleBluetooth] Module 'DTNModule' wantsPacket=1
+[2026-11-30 14:32:31.896] [COM4] WARN  | 14:32:31 255 [NimbleBluetooth] DTN: Capacidad maxima de paquetes alcanzada (200). Purgando paquete mas antiguo 1550133547 (FIFO)
+[2026-11-30 14:32:31.961] [COM4] INFO  | 14:32:31 255 [NimbleBluetooth] DTN: Paquete critico 1287040093 retenido en LittleFS (67 bytes). En cola: 200

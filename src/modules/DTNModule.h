@@ -13,6 +13,7 @@ struct DTNMessageIndex {
     uint32_t to;                        // Destinatario (0xFFFFFFFF para broadcast / nodo específico)
     uint8_t spray_count;                // Cantidad de réplicas distribuidas (0 a L)
     uint32_t last_dispatch_ms = 0;      // Última vez que se despachó intento por radio
+    uint32_t stored_at_ms = 0;          // Momento local (millis) en que el paquete ingresó a Flash
     std::vector<uint32_t> relayed_nodes;// Historial de nodos a los que ya se entregó copia
 };
 
@@ -40,7 +41,7 @@ class DTNModule : private concurrency::OSThread, public MeshModule, public Obser
     // Verificaciones y contactos en vivo
     bool isPacketStored(uint32_t id) const;
     void updateNeighborContact(uint32_t nodeNum);
-    bool isValidNeighbor(uint32_t nodeNum) const;
+    bool isValidNeighbor(uint32_t nodeNum, uint32_t minSeenMs = 0) const;
     bool alreadyRelayedTo(const DTNMessageIndex &msg, uint32_t nodeNum) const;
 
     // Despacho de paquete por radio LoRa

@@ -67,6 +67,13 @@ void DTNModule::loadIndexFromFlash()
                         meshtastic_MeshPacket mp = meshtastic_MeshPacket_init_zero;
                         pb_istream_t stream = pb_istream_from_buffer(buffer, read_bytes);
                         if (pb_decode(&stream, meshtastic_MeshPacket_fields, &mp)) {
+                            if ((isFromUs(&mp) || mp.from == myNodeInfo.my_node_num) &&
+                                mp.which_payload_variant == meshtastic_MeshPacket_decoded_tag &&
+                                mp.decoded.portnum == meshtastic_PortNum_ROUTING_APP) {
+                                LOG_INFO("DTN: Purgando ACK propio residual: %s", file.file_name);
+                                FSCom.remove(file.file_name);
+                                continue;
+                            }
                             DTNMessageIndex entry;
                             entry.id = mp.id;
                             entry.to = mp.to;
@@ -117,7 +124,7 @@ void DTNModule::updateNeighborContact(uint32_t nodeNum)
     setIntervalFromNow(100);
 }
 
-bool DTNModule::isValidNeighbor(uint32_t nodeNum) const
+bool DTNModule::isValidNeighbor(uint32_t nodeNum, uint32_t minSeenMs) const
 {
     if (nodeNum == 0 || nodeNum == myNodeInfo.my_node_num || nodeNum == NODENUM_BROADCAST) {
         return false;
@@ -127,7 +134,9 @@ bool DTNModule::isValidNeighbor(uint32_t nodeNum) const
     for (const auto &c : active_neighbors) {
         if (c.nodeNum == nodeNum) {
             if (now >= c.last_seen_ms && (now - c.last_seen_ms) <= (CONTACT_MAX_AGE_SECS * 1000)) {
-                return true;
+                if (c.last_seen_ms >= minSeenMs) {
+                    return true;
+                }
             }
         }
     }
@@ -265,7 +274,7 @@ int32_t DTNModule::runOnce()
     for (auto it = stored_index.begin(); it != stored_index.end(); ) {
         // Prioridad 1: Destinatario directo en rango vivo por radio (Fase Wait completada)
         if (it->to != NODENUM_BROADCAST) {
-            if (isValidNeighbor(it->to)) {
+            if (isValidNeighbor(it->to, it->stored_at_ms)) {
                 if (it->last_dispatch_ms == 0 || !Throttle::isWithinTimespanMs(it->last_dispatch_ms, 10000)) {
                     if (dispatchPacket(*it, it->to, true)) {
                         return MIN_TX_INTERVAL_MS;
@@ -324,7 +333,7 @@ bool DTNModule::wantPacket(const meshtastic_MeshPacket *p)
         }
         // Capturar paquetes de confirmación ACK dirigidos a terceros para actuar como Mula de Retorno (Two-Way DTN)
         if (p->decoded.portnum == meshtastic_PortNum_ROUTING_APP && p->decoded.request_id != 0 &&
-            p->to != myNodeInfo.my_node_num && !isBroadcast(p->to)) {
+            !isFromUs(p) && p->to != myNodeInfo.my_node_num && !isBroadcast(p->to)) {
             return true;
         }
         return false;
@@ -346,7 +355,19 @@ ProcessMessage DTNModule::handleReceived(const meshtastic_MeshPacket &mp)
 
     // Si el mensaje es para nosotros mismos, somos el destino final: no necesitamos retenerlo para reenviar
     if (mp.to == myNodeInfo.my_node_num) {
+        // Si recibimos un ACK dirigido a nosotros, somos el emisor original: finalizar custodia en Flash
+        if (mp.which_payload_variant == meshtastic_MeshPacket_decoded_tag &&
+            mp.decoded.portnum == meshtastic_PortNum_ROUTING_APP && mp.decoded.request_id != 0) {
+            finalizeCustody(mp.decoded.request_id, mp.from);
+        }
         return ProcessMessage::CONTINUE;
+    }
+
+    // Si recibimos un ACK dirigido a un tercero, somos Mula de Retorno (Two-Way DTN)
+    // 1. Liberar de inmediato la custodia del mensaje de texto original entregado al destinatario
+    if (mp.which_payload_variant == meshtastic_MeshPacket_decoded_tag &&
+        mp.decoded.portnum == meshtastic_PortNum_ROUTING_APP && mp.decoded.request_id != 0) {
+        finalizeCustody(mp.decoded.request_id, mp.from);
     }
 
     // Ignorar paquetes broadcast que no sean mensajes de texto explícitos (evitar guardar beacons de malla)
@@ -400,6 +421,7 @@ ProcessMessage DTNModule::handleReceived(const meshtastic_MeshPacket &mp)
     entry.id = mp.id;
     entry.to = mp.to;
     entry.spray_count = 0;
+    entry.stored_at_ms = millis();
     if (mp.from != 0) {
         entry.relayed_nodes.push_back(mp.from);
     }

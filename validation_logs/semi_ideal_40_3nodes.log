@@ -1,0 +1,574 @@
+[2026-11-30 16:01:28.000] DEBUG | ??:??:?? 178 [RadioIf] Lora RX (id=0x339149c4 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 rxSNR=10.5 rxRSSI=-73 hopStart=3 relay=0x38)
+[2026-11-30 16:01:28.006] DEBUG | ??:??:?? 178 [RadioIf] Packet RX: 927ms
+[2026-11-30 16:01:28.055] DEBUG | ??:??:?? 178 [Router] decoded message (id=0x339149c4 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=10.5 rxRSSI=-73 hopStart=3 relay=0x38)
+[2026-11-30 16:01:28.092] INFO  | ??:??:?? 178 [Router] Received nodeinfo from=0x9e765838, id=0x339149c4, portnum=4, payloadlen=69
+[2026-11-30 16:01:40.000] DEBUG | ??:??:?? 190 [RadioIf] Corrected frequency offset: -213.507791
+[2026-11-30 16:01:40.018] DEBUG | ??:??:?? 190 [RadioIf] Lora RX (id=0x23e6c098 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=38 rxSNR=10.5 rxRSSI=-73 hopStart=3 relay=0x38)
+[2026-11-30 16:01:40.024] DEBUG | ??:??:?? 190 [RadioIf] Packet RX: 559ms
+[2026-11-30 16:01:40.038] INFO  | ??:??:?? 190 [Router] Packet History - insert: Using new slot @uptime 190.000s TRACE NEW
+[2026-11-30 16:01:40.158] INFO  | ??:??:?? 190 [Router] PKI Decryption worked!
+[2026-11-30 16:01:40.180] DEBUG | ??:??:?? 190 [Router] decoded message (id=0x23e6c098 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=10.5 rxRSSI=-73 hopStart=3 relay=0x38)
+[2026-11-30 16:01:40.198] DEBUG | ??:??:?? 190 [Router] handleReceived(REMOTE) (id=0x23e6c098 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=10.5 rxRSSI=-73 hopStart=3 relay=0x38)
+[2026-11-30 16:01:40.215] INFO  | ??:??:?? 190 [Router] Received text msg from=0x9e765110, id=0x23e6c098, msg=95mt
+[2026-11-30 16:01:40.267] DEBUG | ??:??:?? 190 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:01:40.322] INFO  | ??:??:?? 190 [Router] Received routing from=0x9e765a6c, id=0x1d1539f6, portnum=5, payloadlen=2
+[2026-11-30 16:01:40.340] DEBUG | ??:??:?? 190 [Router] Routing sniffing (id=0x1d1539f6 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=23e6c098 priority=120)
+[2026-11-30 16:01:40.412] DEBUG | ??:??:?? 190 [Router] enqueue for send (id=0x1d1539f6 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:01:40.922] DEBUG | ??:??:?? 190 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:02:58.000] DEBUG | ??:??:?? 280 [RadioIf] Corrected frequency offset: -216.958469
+[2026-11-30 16:02:58.018] DEBUG | ??:??:?? 280 [RadioIf] Lora RX (id=0x3df30947 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=39 rxSNR=10.5 rxRSSI=-85 hopStart=3 relay=0x38)
+[2026-11-30 16:02:58.024] DEBUG | ??:??:?? 280 [RadioIf] Packet RX: 559ms
+[2026-11-30 16:02:58.038] INFO  | ??:??:?? 280 [Router] Packet History - insert: Using new slot @uptime 280.000s TRACE NEW
+[2026-11-30 16:02:58.158] INFO  | ??:??:?? 280 [Router] PKI Decryption worked!
+[2026-11-30 16:02:58.180] DEBUG | ??:??:?? 280 [Router] decoded message (id=0x3df30947 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=10.5 rxRSSI=-85 hopStart=3 relay=0x38)
+[2026-11-30 16:02:58.198] DEBUG | ??:??:?? 280 [Router] handleReceived(REMOTE) (id=0x3df30947 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=10.5 rxRSSI=-85 hopStart=3 relay=0x38)
+[2026-11-30 16:02:58.215] INFO  | ??:??:?? 280 [Router] Received text msg from=0x9e765110, id=0x3df30947, msg=185mt
+[2026-11-30 16:02:58.267] DEBUG | ??:??:?? 280 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:02:58.322] INFO  | ??:??:?? 280 [Router] Received routing from=0x9e765a6c, id=0x774ffabf, portnum=5, payloadlen=2
+[2026-11-30 16:02:58.340] DEBUG | ??:??:?? 280 [Router] Routing sniffing (id=0x774ffabf fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=3df30947 priority=120)
+[2026-11-30 16:02:58.412] DEBUG | ??:??:?? 280 [Router] enqueue for send (id=0x774ffabf fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:02:58.922] DEBUG | ??:??:?? 280 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:04:15.000] DEBUG | ??:??:?? 358 [RadioIf] Lora RX (id=0x4073d089 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 rxSNR=4.5 rxRSSI=-95 hopStart=3 relay=0x38)
+[2026-11-30 16:04:15.006] DEBUG | ??:??:?? 358 [RadioIf] Packet RX: 927ms
+[2026-11-30 16:04:15.055] DEBUG | ??:??:?? 358 [Router] decoded message (id=0x4073d089 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=4.5 rxRSSI=-95 hopStart=3 relay=0x38)
+[2026-11-30 16:04:15.092] INFO  | ??:??:?? 358 [Router] Received nodeinfo from=0x9e765838, id=0x4073d089, portnum=4, payloadlen=69
+[2026-11-30 16:04:27.000] DEBUG | ??:??:?? 370 [RadioIf] Corrected frequency offset: -158.018378
+[2026-11-30 16:04:27.018] DEBUG | ??:??:?? 370 [RadioIf] Lora RX (id=0x1a161ff4 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=39 rxSNR=4.75 rxRSSI=-95 hopStart=3 relay=0x38)
+[2026-11-30 16:04:27.024] DEBUG | ??:??:?? 370 [RadioIf] Packet RX: 559ms
+[2026-11-30 16:04:27.038] INFO  | ??:??:?? 370 [Router] Packet History - insert: Using new slot @uptime 370.000s TRACE NEW
+[2026-11-30 16:04:27.158] INFO  | ??:??:?? 370 [Router] PKI Decryption worked!
+[2026-11-30 16:04:27.180] DEBUG | ??:??:?? 370 [Router] decoded message (id=0x1a161ff4 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=4.75 rxRSSI=-95 hopStart=3 relay=0x38)
+[2026-11-30 16:04:27.198] DEBUG | ??:??:?? 370 [Router] handleReceived(REMOTE) (id=0x1a161ff4 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=4.75 rxRSSI=-95 hopStart=3 relay=0x38)
+[2026-11-30 16:04:27.215] INFO  | ??:??:?? 370 [Router] Received text msg from=0x9e765110, id=0x1a161ff4, msg=310mt
+[2026-11-30 16:04:27.267] DEBUG | ??:??:?? 370 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:04:27.322] INFO  | ??:??:?? 370 [Router] Received routing from=0x9e765a6c, id=0x5f2ba7bd, portnum=5, payloadlen=2
+[2026-11-30 16:04:27.340] DEBUG | ??:??:?? 370 [Router] Routing sniffing (id=0x5f2ba7bd fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=1a161ff4 priority=120)
+[2026-11-30 16:04:27.412] DEBUG | ??:??:?? 370 [Router] enqueue for send (id=0x5f2ba7bd fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:04:27.922] DEBUG | ??:??:?? 370 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:05:53.000] DEBUG | ??:??:?? 460 [RadioIf] Corrected frequency offset: -204.047121
+[2026-11-30 16:05:53.018] DEBUG | ??:??:?? 460 [RadioIf] Lora RX (id=0x59e6acdf fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=39 rxSNR=-1.75 rxRSSI=-102 hopStart=3 relay=0x38)
+[2026-11-30 16:05:53.024] DEBUG | ??:??:?? 460 [RadioIf] Packet RX: 559ms
+[2026-11-30 16:05:53.038] INFO  | ??:??:?? 460 [Router] Packet History - insert: Using new slot @uptime 460.000s TRACE NEW
+[2026-11-30 16:05:53.158] INFO  | ??:??:?? 460 [Router] PKI Decryption worked!
+[2026-11-30 16:05:53.180] DEBUG | ??:??:?? 460 [Router] decoded message (id=0x59e6acdf fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-1.75 rxRSSI=-102 hopStart=3 relay=0x38)
+[2026-11-30 16:05:53.198] DEBUG | ??:??:?? 460 [Router] handleReceived(REMOTE) (id=0x59e6acdf fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-1.75 rxRSSI=-102 hopStart=3 relay=0x38)
+[2026-11-30 16:05:53.215] INFO  | ??:??:?? 460 [Router] Received text msg from=0x9e765110, id=0x59e6acdf, msg=440mt
+[2026-11-30 16:05:53.267] DEBUG | ??:??:?? 460 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:05:53.322] INFO  | ??:??:?? 460 [Router] Received routing from=0x9e765a6c, id=0x64a446cc, portnum=5, payloadlen=2
+[2026-11-30 16:05:53.340] DEBUG | ??:??:?? 460 [Router] Routing sniffing (id=0x64a446cc fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=59e6acdf priority=120)
+[2026-11-30 16:05:53.412] DEBUG | ??:??:?? 460 [Router] enqueue for send (id=0x64a446cc fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:05:53.922] DEBUG | ??:??:?? 460 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:07:05.000] DEBUG | ??:??:?? 538 [RadioIf] Lora RX (id=0x7ee8efd9 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 rxSNR=-6.5 rxRSSI=-106 hopStart=3 relay=0x38)
+[2026-11-30 16:07:05.006] DEBUG | ??:??:?? 538 [RadioIf] Packet RX: 927ms
+[2026-11-30 16:07:05.055] DEBUG | ??:??:?? 538 [Router] decoded message (id=0x7ee8efd9 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=-6.5 rxRSSI=-106 hopStart=3 relay=0x38)
+[2026-11-30 16:07:05.092] INFO  | ??:??:?? 538 [Router] Received nodeinfo from=0x9e765838, id=0x7ee8efd9, portnum=4, payloadlen=69
+[2026-11-30 16:07:17.000] DEBUG | ??:??:?? 550 [RadioIf] Corrected frequency offset: -194.461747
+[2026-11-30 16:07:17.018] DEBUG | ??:??:?? 550 [RadioIf] Lora RX (id=0x1ced9d68 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=39 rxSNR=-7.5 rxRSSI=-108 hopStart=3 relay=0x38)
+[2026-11-30 16:07:17.024] DEBUG | ??:??:?? 550 [RadioIf] Packet RX: 559ms
+[2026-11-30 16:07:17.038] INFO  | ??:??:?? 550 [Router] Packet History - insert: Using new slot @uptime 550.000s TRACE NEW
+[2026-11-30 16:07:17.158] INFO  | ??:??:?? 550 [Router] PKI Decryption worked!
+[2026-11-30 16:07:17.180] DEBUG | ??:??:?? 550 [Router] decoded message (id=0x1ced9d68 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-7.5 rxRSSI=-108 hopStart=3 relay=0x38)
+[2026-11-30 16:07:17.198] DEBUG | ??:??:?? 550 [Router] handleReceived(REMOTE) (id=0x1ced9d68 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-7.5 rxRSSI=-108 hopStart=3 relay=0x38)
+[2026-11-30 16:07:17.215] INFO  | ??:??:?? 550 [Router] Received text msg from=0x9e765110, id=0x1ced9d68, msg=590mt
+[2026-11-30 16:07:17.267] DEBUG | ??:??:?? 550 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:07:17.322] INFO  | ??:??:?? 550 [Router] Received routing from=0x9e765a6c, id=0x7ac4216f, portnum=5, payloadlen=2
+[2026-11-30 16:07:17.340] DEBUG | ??:??:?? 550 [Router] Routing sniffing (id=0x7ac4216f fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=1ced9d68 priority=120)
+[2026-11-30 16:07:17.412] DEBUG | ??:??:?? 550 [Router] enqueue for send (id=0x7ac4216f fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:07:17.922] DEBUG | ??:??:?? 550 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:08:43.000] DEBUG | ??:??:?? 640 [RadioIf] Corrected frequency offset: -174.637523
+[2026-11-30 16:08:43.018] DEBUG | ??:??:?? 640 [RadioIf] Lora RX (id=0x3d7982a9 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=39 rxSNR=-11.75 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:08:43.024] DEBUG | ??:??:?? 640 [RadioIf] Packet RX: 559ms
+[2026-11-30 16:08:43.038] INFO  | ??:??:?? 640 [Router] Packet History - insert: Using new slot @uptime 640.000s TRACE NEW
+[2026-11-30 16:08:43.158] INFO  | ??:??:?? 640 [Router] PKI Decryption worked!
+[2026-11-30 16:08:43.180] DEBUG | ??:??:?? 640 [Router] decoded message (id=0x3d7982a9 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-11.75 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:08:43.198] DEBUG | ??:??:?? 640 [Router] handleReceived(REMOTE) (id=0x3d7982a9 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-11.75 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:08:43.215] INFO  | ??:??:?? 640 [Router] Received text msg from=0x9e765110, id=0x3d7982a9, msg=710mt
+[2026-11-30 16:08:43.267] DEBUG | ??:??:?? 640 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:08:43.322] INFO  | ??:??:?? 640 [Router] Received routing from=0x9e765a6c, id=0x677e7d6c, portnum=5, payloadlen=2
+[2026-11-30 16:08:43.340] DEBUG | ??:??:?? 640 [Router] Routing sniffing (id=0x677e7d6c fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=3d7982a9 priority=120)
+[2026-11-30 16:08:43.412] DEBUG | ??:??:?? 640 [Router] enqueue for send (id=0x677e7d6c fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:08:43.922] DEBUG | ??:??:?? 640 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:10:05.000] DEBUG | ??:??:?? 718 [RadioIf] Lora RX (id=0x2f55f6e5 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 rxSNR=-13.5 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:10:05.006] DEBUG | ??:??:?? 718 [RadioIf] Packet RX: 927ms
+[2026-11-30 16:10:05.055] DEBUG | ??:??:?? 718 [Router] decoded message (id=0x2f55f6e5 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=-13.5 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:10:05.092] INFO  | ??:??:?? 718 [Router] Received nodeinfo from=0x9e765838, id=0x2f55f6e5, portnum=4, payloadlen=69
+[2026-11-30 16:10:17.000] DEBUG | ??:??:?? 730 [RadioIf] Corrected frequency offset: -171.828663
+[2026-11-30 16:10:17.018] DEBUG | ??:??:?? 730 [RadioIf] Lora RX (id=0x24ea5f77 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=39 rxSNR=-13.5 rxRSSI=-114 hopStart=3 relay=0x38)
+[2026-11-30 16:10:17.024] DEBUG | ??:??:?? 730 [RadioIf] Packet RX: 559ms
+[2026-11-30 16:10:17.038] INFO  | ??:??:?? 730 [Router] Packet History - insert: Using new slot @uptime 730.000s TRACE NEW
+[2026-11-30 16:10:17.158] INFO  | ??:??:?? 730 [Router] PKI Decryption worked!
+[2026-11-30 16:10:17.180] DEBUG | ??:??:?? 730 [Router] decoded message (id=0x24ea5f77 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-13.5 rxRSSI=-114 hopStart=3 relay=0x38)
+[2026-11-30 16:10:17.198] DEBUG | ??:??:?? 730 [Router] handleReceived(REMOTE) (id=0x24ea5f77 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-13.5 rxRSSI=-114 hopStart=3 relay=0x38)
+[2026-11-30 16:10:17.215] INFO  | ??:??:?? 730 [Router] Received text msg from=0x9e765110, id=0x24ea5f77, msg=805mt
+[2026-11-30 16:10:17.267] DEBUG | ??:??:?? 730 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:10:17.322] INFO  | ??:??:?? 730 [Router] Received routing from=0x9e765a6c, id=0x61eb8314, portnum=5, payloadlen=2
+[2026-11-30 16:10:17.340] DEBUG | ??:??:?? 730 [Router] Routing sniffing (id=0x61eb8314 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=24ea5f77 priority=120)
+[2026-11-30 16:10:17.412] DEBUG | ??:??:?? 730 [Router] enqueue for send (id=0x61eb8314 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:10:17.922] DEBUG | ??:??:?? 730 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:11:39.000] DEBUG | ??:??:?? 820 [RadioIf] Corrected frequency offset: -203.966635
+[2026-11-30 16:11:39.018] DEBUG | ??:??:?? 820 [RadioIf] Lora RX (id=0x67a17097 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=39 rxSNR=-16.25 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:11:39.024] DEBUG | ??:??:?? 820 [RadioIf] Packet RX: 559ms
+[2026-11-30 16:11:39.038] INFO  | ??:??:?? 820 [Router] Packet History - insert: Using new slot @uptime 820.000s TRACE NEW
+[2026-11-30 16:11:39.158] INFO  | ??:??:?? 820 [Router] PKI Decryption worked!
+[2026-11-30 16:11:39.180] DEBUG | ??:??:?? 820 [Router] decoded message (id=0x67a17097 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-16.25 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:11:39.198] DEBUG | ??:??:?? 820 [Router] handleReceived(REMOTE) (id=0x67a17097 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-16.25 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:11:39.215] INFO  | ??:??:?? 820 [Router] Received text msg from=0x9e765110, id=0x67a17097, msg=870mt
+[2026-11-30 16:11:39.267] DEBUG | ??:??:?? 820 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:11:39.322] INFO  | ??:??:?? 820 [Router] Received routing from=0x9e765a6c, id=0x1728f986, portnum=5, payloadlen=2
+[2026-11-30 16:11:39.340] DEBUG | ??:??:?? 820 [Router] Routing sniffing (id=0x1728f986 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=67a17097 priority=120)
+[2026-11-30 16:11:39.412] DEBUG | ??:??:?? 820 [Router] enqueue for send (id=0x1728f986 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:11:39.922] DEBUG | ??:??:?? 820 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:12:43.000] DEBUG | ??:??:?? 898 [RadioIf] Lora RX (id=0x1878de40 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 rxSNR=-15.5 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:12:43.006] DEBUG | ??:??:?? 898 [RadioIf] Packet RX: 927ms
+[2026-11-30 16:12:43.055] DEBUG | ??:??:?? 898 [Router] decoded message (id=0x1878de40 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=-15.5 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:12:43.092] INFO  | ??:??:?? 898 [Router] Received nodeinfo from=0x9e765838, id=0x1878de40, portnum=4, payloadlen=69
+[2026-11-30 16:12:55.000] DEBUG | ??:??:?? 910 [RadioIf] Corrected frequency offset: -197.972548
+[2026-11-30 16:12:55.018] DEBUG | ??:??:?? 910 [RadioIf] Lora RX (id=0x2b017c56 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=39 rxSNR=-15.5 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:12:55.024] DEBUG | ??:??:?? 910 [RadioIf] Packet RX: 559ms
+[2026-11-30 16:12:55.038] INFO  | ??:??:?? 910 [Router] Packet History - insert: Using new slot @uptime 910.000s TRACE NEW
+[2026-11-30 16:12:55.158] INFO  | ??:??:?? 910 [Router] PKI Decryption worked!
+[2026-11-30 16:12:55.180] DEBUG | ??:??:?? 910 [Router] decoded message (id=0x2b017c56 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-15.5 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:12:55.198] DEBUG | ??:??:?? 910 [Router] handleReceived(REMOTE) (id=0x2b017c56 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-15.5 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:12:55.215] INFO  | ??:??:?? 910 [Router] Received text msg from=0x9e765110, id=0x2b017c56, msg=915mt
+[2026-11-30 16:12:55.267] DEBUG | ??:??:?? 910 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:12:55.322] INFO  | ??:??:?? 910 [Router] Received routing from=0x9e765a6c, id=0x6be49d67, portnum=5, payloadlen=2
+[2026-11-30 16:12:55.340] DEBUG | ??:??:?? 910 [Router] Routing sniffing (id=0x6be49d67 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=2b017c56 priority=120)
+[2026-11-30 16:12:55.412] DEBUG | ??:??:?? 910 [Router] enqueue for send (id=0x6be49d67 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:12:55.922] DEBUG | ??:??:?? 910 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:14:30.000] DEBUG | ??:??:?? 1000 [RadioIf] Corrected frequency offset: -209.998989
+[2026-11-30 16:14:30.018] DEBUG | ??:??:?? 1000 [RadioIf] Lora RX (id=0x4fe6cf58 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=39 rxSNR=-17.0 rxRSSI=-117 hopStart=3 relay=0x38)
+[2026-11-30 16:14:30.024] DEBUG | ??:??:?? 1000 [RadioIf] Packet RX: 559ms
+[2026-11-30 16:14:30.038] INFO  | ??:??:?? 1000 [Router] Packet History - insert: Using new slot @uptime 1000.000s TRACE NEW
+[2026-11-30 16:14:30.158] INFO  | ??:??:?? 1000 [Router] PKI Decryption worked!
+[2026-11-30 16:14:30.180] DEBUG | ??:??:?? 1000 [Router] decoded message (id=0x4fe6cf58 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-17.0 rxRSSI=-117 hopStart=3 relay=0x38)
+[2026-11-30 16:14:30.198] DEBUG | ??:??:?? 1000 [Router] handleReceived(REMOTE) (id=0x4fe6cf58 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=1 PKI rxSNR=-17.0 rxRSSI=-117 hopStart=3 relay=0x38)
+[2026-11-30 16:14:30.215] INFO  | ??:??:?? 1000 [Router] Received text msg from=0x9e765110, id=0x4fe6cf58, msg=935mt
+[2026-11-30 16:14:30.267] DEBUG | ??:??:?? 1000 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:14:30.322] INFO  | ??:??:?? 1000 [Router] Received routing from=0x9e765a6c, id=0x4abba854, portnum=5, payloadlen=2
+[2026-11-30 16:14:30.340] DEBUG | ??:??:?? 1000 [Router] Routing sniffing (id=0x4abba854 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=4fe6cf58 priority=120)
+[2026-11-30 16:14:30.412] DEBUG | ??:??:?? 1000 [Router] enqueue for send (id=0x4abba854 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:14:30.922] DEBUG | ??:??:?? 1000 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:15:30.000] INFO  | ??:??:?? 1060 [NodeInfo] Send owner !9e765a6c/dtn3/dtn3 (Zona aislada >950mt sin cobertura)
+[2026-11-30 16:16:30.000] INFO  | ??:??:?? 1120 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:16:30.950] DEBUG | ??:??:?? 1121 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:17:30.000] INFO  | ??:??:?? 1180 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:17:30.950] DEBUG | ??:??:?? 1181 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:18:30.000] INFO  | ??:??:?? 1240 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:18:30.950] DEBUG | ??:??:?? 1241 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:19:30.000] INFO  | ??:??:?? 1300 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:19:30.950] DEBUG | ??:??:?? 1301 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:20:30.000] INFO  | ??:??:?? 1360 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:20:30.950] DEBUG | ??:??:?? 1361 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:21:30.000] INFO  | ??:??:?? 1420 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:21:30.950] DEBUG | ??:??:?? 1421 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:22:30.000] INFO  | ??:??:?? 1480 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:22:30.950] DEBUG | ??:??:?? 1481 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:23:30.000] INFO  | ??:??:?? 1540 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:23:30.950] DEBUG | ??:??:?? 1541 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:24:30.000] INFO  | ??:??:?? 1600 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:24:30.950] DEBUG | ??:??:?? 1601 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:25:30.000] INFO  | ??:??:?? 1660 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:25:30.950] DEBUG | ??:??:?? 1661 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:26:30.000] INFO  | ??:??:?? 1720 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:26:30.950] DEBUG | ??:??:?? 1721 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:27:30.000] INFO  | ??:??:?? 1780 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:27:30.950] DEBUG | ??:??:?? 1781 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:28:30.000] INFO  | ??:??:?? 1840 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:28:30.950] DEBUG | ??:??:?? 1841 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:29:30.000] INFO  | ??:??:?? 1900 [NodeInfo] Send our nodeinfo to mesh (wantReplies=0)
+[2026-11-30 16:29:30.950] DEBUG | ??:??:?? 1901 [RadioIf] Packet TX: 927ms
+[2026-11-30 16:30:00.000] DEBUG | ??:??:?? 1930 [RadioIf] Lora RX (id=0x54fd3534 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 rxSNR=-17.0 rxRSSI=-117 hopStart=3 relay=0x38)
+[2026-11-30 16:30:00.006] DEBUG | ??:??:?? 1930 [RadioIf] Packet RX: 927ms
+[2026-11-30 16:30:00.055] DEBUG | ??:??:?? 1930 [Router] decoded message (id=0x54fd3534 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=-17.0 rxRSSI=-117 hopStart=3 relay=0x38)
+[2026-11-30 16:30:00.092] INFO  | ??:??:?? 1930 [Router] Received nodeinfo from=0x9e765838, id=0x54fd3534, portnum=4, payloadlen=69
+[2026-11-30 16:30:00.120] INFO  | ??:??:?? 1930 [Router] DTN: Contacto vivo por radio detectado!: nodo 0x9e765838 (Vecinos activos: 1)
+[2026-11-30 16:30:03.194] DEBUG | ??:??:?? 1933 [RadioIf] Corrected frequency offset: -204.647547
+[2026-11-30 16:30:03.212] DEBUG | ??:??:?? 1933 [RadioIf] Lora RX (id=0x5ad3b6bc fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-16.5 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:03.218] DEBUG | ??:??:?? 1933 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:03.232] INFO  | ??:??:?? 1933 [Router] Packet History - insert: Using new slot @uptime 1933.194s TRACE NEW
+[2026-11-30 16:30:03.352] INFO  | ??:??:?? 1933 [Router] PKI Decryption worked!
+[2026-11-30 16:30:03.374] DEBUG | ??:??:?? 1933 [Router] decoded message (id=0x5ad3b6bc fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-16.5 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:03.392] DEBUG | ??:??:?? 1933 [Router] handleReceived(REMOTE) (id=0x5ad3b6bc fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-16.5 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:03.409] INFO  | ??:??:?? 1933 [Router] Received text msg from=0x9e765110, id=0x5ad3b6bc, msg=1040mt dtn-01
+[2026-11-30 16:30:03.461] DEBUG | ??:??:?? 1933 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:03.516] INFO  | ??:??:?? 1933 [Router] Received routing from=0x9e765a6c, id=0x3e55e64b, portnum=5, payloadlen=2
+[2026-11-30 16:30:03.534] DEBUG | ??:??:?? 1933 [Router] Routing sniffing (id=0x3e55e64b fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=5ad3b6bc priority=120)
+[2026-11-30 16:30:03.606] DEBUG | ??:??:?? 1933 [Router] enqueue for send (id=0x3e55e64b fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:04.116] DEBUG | ??:??:?? 1934 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:07.490] DEBUG | ??:??:?? 1937 [RadioIf] Corrected frequency offset: -212.324561
+[2026-11-30 16:30:07.508] DEBUG | ??:??:?? 1937 [RadioIf] Lora RX (id=0x51382854 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-16.25 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:07.514] DEBUG | ??:??:?? 1937 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:07.528] INFO  | ??:??:?? 1937 [Router] Packet History - insert: Using new slot @uptime 1937.490s TRACE NEW
+[2026-11-30 16:30:07.648] INFO  | ??:??:?? 1937 [Router] PKI Decryption worked!
+[2026-11-30 16:30:07.670] DEBUG | ??:??:?? 1937 [Router] decoded message (id=0x51382854 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-16.25 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:07.688] DEBUG | ??:??:?? 1937 [Router] handleReceived(REMOTE) (id=0x51382854 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-16.25 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:07.705] INFO  | ??:??:?? 1937 [Router] Received text msg from=0x9e765110, id=0x51382854, msg=1040mt dtn-02
+[2026-11-30 16:30:07.757] DEBUG | ??:??:?? 1937 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:07.812] INFO  | ??:??:?? 1937 [Router] Received routing from=0x9e765a6c, id=0x7e389ecb, portnum=5, payloadlen=2
+[2026-11-30 16:30:07.830] DEBUG | ??:??:?? 1937 [Router] Routing sniffing (id=0x7e389ecb fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=51382854 priority=120)
+[2026-11-30 16:30:07.902] DEBUG | ??:??:?? 1937 [Router] enqueue for send (id=0x7e389ecb fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:08.412] DEBUG | ??:??:?? 1938 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:11.231] DEBUG | ??:??:?? 1941 [RadioIf] Corrected frequency offset: -193.286650
+[2026-11-30 16:30:11.249] DEBUG | ??:??:?? 1941 [RadioIf] Lora RX (id=0x7562db46 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-15.25 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:30:11.255] DEBUG | ??:??:?? 1941 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:11.269] INFO  | ??:??:?? 1941 [Router] Packet History - insert: Using new slot @uptime 1941.232s TRACE NEW
+[2026-11-30 16:30:11.389] INFO  | ??:??:?? 1941 [Router] PKI Decryption worked!
+[2026-11-30 16:30:11.411] DEBUG | ??:??:?? 1941 [Router] decoded message (id=0x7562db46 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-15.25 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:30:11.429] DEBUG | ??:??:?? 1941 [Router] handleReceived(REMOTE) (id=0x7562db46 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-15.25 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:30:11.446] INFO  | ??:??:?? 1941 [Router] Received text msg from=0x9e765110, id=0x7562db46, msg=1040mt dtn-03
+[2026-11-30 16:30:11.498] DEBUG | ??:??:?? 1941 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:11.553] INFO  | ??:??:?? 1941 [Router] Received routing from=0x9e765a6c, id=0x41400e22, portnum=5, payloadlen=2
+[2026-11-30 16:30:11.571] DEBUG | ??:??:?? 1941 [Router] Routing sniffing (id=0x41400e22 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=7562db46 priority=120)
+[2026-11-30 16:30:11.643] DEBUG | ??:??:?? 1941 [Router] enqueue for send (id=0x41400e22 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:12.153] DEBUG | ??:??:?? 1942 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:15.525] DEBUG | ??:??:?? 1945 [RadioIf] Corrected frequency offset: -172.380161
+[2026-11-30 16:30:15.543] DEBUG | ??:??:?? 1945 [RadioIf] Lora RX (id=0x53ba04d4 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-16.25 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:15.549] DEBUG | ??:??:?? 1945 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:15.563] INFO  | ??:??:?? 1945 [Router] Packet History - insert: Using new slot @uptime 1945.526s TRACE NEW
+[2026-11-30 16:30:15.683] INFO  | ??:??:?? 1945 [Router] PKI Decryption worked!
+[2026-11-30 16:30:15.705] DEBUG | ??:??:?? 1945 [Router] decoded message (id=0x53ba04d4 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-16.25 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:15.723] DEBUG | ??:??:?? 1945 [Router] handleReceived(REMOTE) (id=0x53ba04d4 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-16.25 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:15.740] INFO  | ??:??:?? 1945 [Router] Received text msg from=0x9e765110, id=0x53ba04d4, msg=1040mt dtn-04
+[2026-11-30 16:30:15.792] DEBUG | ??:??:?? 1945 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:15.847] INFO  | ??:??:?? 1945 [Router] Received routing from=0x9e765a6c, id=0x117835c8, portnum=5, payloadlen=2
+[2026-11-30 16:30:15.865] DEBUG | ??:??:?? 1945 [Router] Routing sniffing (id=0x117835c8 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=53ba04d4 priority=120)
+[2026-11-30 16:30:15.937] DEBUG | ??:??:?? 1945 [Router] enqueue for send (id=0x117835c8 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:16.447] DEBUG | ??:??:?? 1946 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:16.583] DEBUG | ??:??:?? 1946 [RadioIf] Corrected frequency offset: -212.191348
+[2026-11-30 16:30:16.601] DEBUG | ??:??:?? 1946 [RadioIf] Lora RX (id=0x54bb719a fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-15.0 rxRSSI=-114 hopStart=3 relay=0x38)
+[2026-11-30 16:30:16.607] DEBUG | ??:??:?? 1946 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:16.621] INFO  | ??:??:?? 1946 [Router] Packet History - insert: Using new slot @uptime 1946.583s TRACE NEW
+[2026-11-30 16:30:16.741] INFO  | ??:??:?? 1946 [Router] PKI Decryption worked!
+[2026-11-30 16:30:16.763] DEBUG | ??:??:?? 1946 [Router] decoded message (id=0x54bb719a fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-15.0 rxRSSI=-114 hopStart=3 relay=0x38)
+[2026-11-30 16:30:16.781] DEBUG | ??:??:?? 1946 [Router] handleReceived(REMOTE) (id=0x54bb719a fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-15.0 rxRSSI=-114 hopStart=3 relay=0x38)
+[2026-11-30 16:30:16.798] INFO  | ??:??:?? 1946 [Router] Received text msg from=0x9e765110, id=0x54bb719a, msg=1040mt dtn-05
+[2026-11-30 16:30:16.850] DEBUG | ??:??:?? 1946 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:16.905] INFO  | ??:??:?? 1946 [Router] Received routing from=0x9e765a6c, id=0x3b8adeb7, portnum=5, payloadlen=2
+[2026-11-30 16:30:16.923] DEBUG | ??:??:?? 1946 [Router] Routing sniffing (id=0x3b8adeb7 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=54bb719a priority=120)
+[2026-11-30 16:30:16.995] DEBUG | ??:??:?? 1946 [Router] enqueue for send (id=0x3b8adeb7 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:17.505] DEBUG | ??:??:?? 1947 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:20.035] DEBUG | ??:??:?? 1950 [RadioIf] Corrected frequency offset: -201.562766
+[2026-11-30 16:30:20.053] DEBUG | ??:??:?? 1950 [RadioIf] Lora RX (id=0x4a139e51 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-16.75 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:20.059] DEBUG | ??:??:?? 1950 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:20.073] INFO  | ??:??:?? 1950 [Router] Packet History - insert: Using new slot @uptime 1950.035s TRACE NEW
+[2026-11-30 16:30:20.193] INFO  | ??:??:?? 1950 [Router] PKI Decryption worked!
+[2026-11-30 16:30:20.215] DEBUG | ??:??:?? 1950 [Router] decoded message (id=0x4a139e51 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-16.75 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:20.233] DEBUG | ??:??:?? 1950 [Router] handleReceived(REMOTE) (id=0x4a139e51 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-16.75 rxRSSI=-116 hopStart=3 relay=0x38)
+[2026-11-30 16:30:20.250] INFO  | ??:??:?? 1950 [Router] Received text msg from=0x9e765110, id=0x4a139e51, msg=1050mt dtn-06
+[2026-11-30 16:30:20.302] DEBUG | ??:??:?? 1950 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:20.357] INFO  | ??:??:?? 1950 [Router] Received routing from=0x9e765a6c, id=0x6c1e7f05, portnum=5, payloadlen=2
+[2026-11-30 16:30:20.375] DEBUG | ??:??:?? 1950 [Router] Routing sniffing (id=0x6c1e7f05 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=4a139e51 priority=120)
+[2026-11-30 16:30:20.447] DEBUG | ??:??:?? 1950 [Router] enqueue for send (id=0x6c1e7f05 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:20.957] DEBUG | ??:??:?? 1950 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:23.586] DEBUG | ??:??:?? 1953 [RadioIf] Corrected frequency offset: -199.108865
+[2026-11-30 16:30:23.604] DEBUG | ??:??:?? 1953 [RadioIf] Lora RX (id=0x26de109a fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-14.0 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:30:23.610] DEBUG | ??:??:?? 1953 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:23.624] INFO  | ??:??:?? 1953 [Router] Packet History - insert: Using new slot @uptime 1953.586s TRACE NEW
+[2026-11-30 16:30:23.744] INFO  | ??:??:?? 1953 [Router] PKI Decryption worked!
+[2026-11-30 16:30:23.766] DEBUG | ??:??:?? 1953 [Router] decoded message (id=0x26de109a fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-14.0 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:30:23.784] DEBUG | ??:??:?? 1953 [Router] handleReceived(REMOTE) (id=0x26de109a fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-14.0 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:30:23.801] INFO  | ??:??:?? 1953 [Router] Received text msg from=0x9e765110, id=0x26de109a, msg=1050mt dtn-07
+[2026-11-30 16:30:23.853] DEBUG | ??:??:?? 1953 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:23.908] INFO  | ??:??:?? 1953 [Router] Received routing from=0x9e765a6c, id=0x6009d637, portnum=5, payloadlen=2
+[2026-11-30 16:30:23.926] DEBUG | ??:??:?? 1953 [Router] Routing sniffing (id=0x6009d637 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=26de109a priority=120)
+[2026-11-30 16:30:23.998] DEBUG | ??:??:?? 1953 [Router] enqueue for send (id=0x6009d637 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:24.508] DEBUG | ??:??:?? 1954 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:27.344] DEBUG | ??:??:?? 1957 [RadioIf] Corrected frequency offset: -182.243468
+[2026-11-30 16:30:27.362] DEBUG | ??:??:?? 1957 [RadioIf] Lora RX (id=0x5df2bc63 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-15.25 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:30:27.368] DEBUG | ??:??:?? 1957 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:27.382] INFO  | ??:??:?? 1957 [Router] Packet History - insert: Using new slot @uptime 1957.344s TRACE NEW
+[2026-11-30 16:30:27.502] INFO  | ??:??:?? 1957 [Router] PKI Decryption worked!
+[2026-11-30 16:30:27.524] DEBUG | ??:??:?? 1957 [Router] decoded message (id=0x5df2bc63 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-15.25 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:30:27.542] DEBUG | ??:??:?? 1957 [Router] handleReceived(REMOTE) (id=0x5df2bc63 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-15.25 rxRSSI=-115 hopStart=3 relay=0x38)
+[2026-11-30 16:30:27.559] INFO  | ??:??:?? 1957 [Router] Received text msg from=0x9e765110, id=0x5df2bc63, msg=1050mt dtn-08
+[2026-11-30 16:30:27.611] DEBUG | ??:??:?? 1957 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:27.666] INFO  | ??:??:?? 1957 [Router] Received routing from=0x9e765a6c, id=0x24ada38a, portnum=5, payloadlen=2
+[2026-11-30 16:30:27.684] DEBUG | ??:??:?? 1957 [Router] Routing sniffing (id=0x24ada38a fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=5df2bc63 priority=120)
+[2026-11-30 16:30:27.756] DEBUG | ??:??:?? 1957 [Router] enqueue for send (id=0x24ada38a fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:28.266] DEBUG | ??:??:?? 1958 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:31.312] DEBUG | ??:??:?? 1961 [RadioIf] Corrected frequency offset: -218.636628
+[2026-11-30 16:30:31.330] DEBUG | ??:??:?? 1961 [RadioIf] Lora RX (id=0x53e2a10f fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-13.25 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:31.336] DEBUG | ??:??:?? 1961 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:31.350] INFO  | ??:??:?? 1961 [Router] Packet History - insert: Using new slot @uptime 1961.312s TRACE NEW
+[2026-11-30 16:30:31.470] INFO  | ??:??:?? 1961 [Router] PKI Decryption worked!
+[2026-11-30 16:30:31.492] DEBUG | ??:??:?? 1961 [Router] decoded message (id=0x53e2a10f fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-13.25 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:31.510] DEBUG | ??:??:?? 1961 [Router] handleReceived(REMOTE) (id=0x53e2a10f fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-13.25 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:31.527] INFO  | ??:??:?? 1961 [Router] Received text msg from=0x9e765110, id=0x53e2a10f, msg=1050mt dtn-09
+[2026-11-30 16:30:31.579] DEBUG | ??:??:?? 1961 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:31.634] INFO  | ??:??:?? 1961 [Router] Received routing from=0x9e765a6c, id=0x4e8aa1c2, portnum=5, payloadlen=2
+[2026-11-30 16:30:31.652] DEBUG | ??:??:?? 1961 [Router] Routing sniffing (id=0x4e8aa1c2 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=53e2a10f priority=120)
+[2026-11-30 16:30:31.724] DEBUG | ??:??:?? 1961 [Router] enqueue for send (id=0x4e8aa1c2 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:32.234] DEBUG | ??:??:?? 1962 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:35.506] DEBUG | ??:??:?? 1965 [RadioIf] Corrected frequency offset: -158.539328
+[2026-11-30 16:30:35.524] DEBUG | ??:??:?? 1965 [RadioIf] Lora RX (id=0x7a74041c fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-12.75 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:35.530] DEBUG | ??:??:?? 1965 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:35.544] INFO  | ??:??:?? 1965 [Router] Packet History - insert: Using new slot @uptime 1965.506s TRACE NEW
+[2026-11-30 16:30:35.664] INFO  | ??:??:?? 1965 [Router] PKI Decryption worked!
+[2026-11-30 16:30:35.686] DEBUG | ??:??:?? 1965 [Router] decoded message (id=0x7a74041c fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.75 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:35.704] DEBUG | ??:??:?? 1965 [Router] handleReceived(REMOTE) (id=0x7a74041c fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.75 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:35.721] INFO  | ??:??:?? 1965 [Router] Received text msg from=0x9e765110, id=0x7a74041c, msg=1050mt dtn-10
+[2026-11-30 16:30:35.773] DEBUG | ??:??:?? 1965 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:35.828] INFO  | ??:??:?? 1965 [Router] Received routing from=0x9e765a6c, id=0x2ed4e154, portnum=5, payloadlen=2
+[2026-11-30 16:30:35.846] DEBUG | ??:??:?? 1965 [Router] Routing sniffing (id=0x2ed4e154 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=7a74041c priority=120)
+[2026-11-30 16:30:35.918] DEBUG | ??:??:?? 1965 [Router] enqueue for send (id=0x2ed4e154 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:36.428] DEBUG | ??:??:?? 1966 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:39.726] DEBUG | ??:??:?? 1969 [RadioIf] Corrected frequency offset: -182.710568
+[2026-11-30 16:30:39.744] DEBUG | ??:??:?? 1969 [RadioIf] Lora RX (id=0x1af6b134 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-13.75 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:39.750] DEBUG | ??:??:?? 1969 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:39.764] INFO  | ??:??:?? 1969 [Router] Packet History - insert: Using new slot @uptime 1969.727s TRACE NEW
+[2026-11-30 16:30:39.884] INFO  | ??:??:?? 1969 [Router] PKI Decryption worked!
+[2026-11-30 16:30:39.906] DEBUG | ??:??:?? 1969 [Router] decoded message (id=0x1af6b134 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-13.75 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:39.924] DEBUG | ??:??:?? 1969 [Router] handleReceived(REMOTE) (id=0x1af6b134 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-13.75 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:39.941] INFO  | ??:??:?? 1969 [Router] Received text msg from=0x9e765110, id=0x1af6b134, msg=1065mt dtn-11
+[2026-11-30 16:30:39.993] DEBUG | ??:??:?? 1970 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:40.048] INFO  | ??:??:?? 1970 [Router] Received routing from=0x9e765a6c, id=0x715b6962, portnum=5, payloadlen=2
+[2026-11-30 16:30:40.066] DEBUG | ??:??:?? 1970 [Router] Routing sniffing (id=0x715b6962 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=1af6b134 priority=120)
+[2026-11-30 16:30:40.138] DEBUG | ??:??:?? 1970 [Router] enqueue for send (id=0x715b6962 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:40.648] DEBUG | ??:??:?? 1970 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:48.215] DEBUG | ??:??:?? 1978 [RadioIf] Corrected frequency offset: -183.062835
+[2026-11-30 16:30:48.233] DEBUG | ??:??:?? 1978 [RadioIf] Lora RX (id=0x6472b706 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-13.75 rxRSSI=-114 hopStart=3 relay=0x38)
+[2026-11-30 16:30:48.239] DEBUG | ??:??:?? 1978 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:48.253] INFO  | ??:??:?? 1978 [Router] Packet History - insert: Using new slot @uptime 1978.216s TRACE NEW
+[2026-11-30 16:30:48.373] INFO  | ??:??:?? 1978 [Router] PKI Decryption worked!
+[2026-11-30 16:30:48.395] DEBUG | ??:??:?? 1978 [Router] decoded message (id=0x6472b706 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-13.75 rxRSSI=-114 hopStart=3 relay=0x38)
+[2026-11-30 16:30:48.413] DEBUG | ??:??:?? 1978 [Router] handleReceived(REMOTE) (id=0x6472b706 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-13.75 rxRSSI=-114 hopStart=3 relay=0x38)
+[2026-11-30 16:30:48.430] INFO  | ??:??:?? 1978 [Router] Received text msg from=0x9e765110, id=0x6472b706, msg=1065mt dtn-12
+[2026-11-30 16:30:48.482] DEBUG | ??:??:?? 1978 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:48.537] INFO  | ??:??:?? 1978 [Router] Received routing from=0x9e765a6c, id=0x31ed6021, portnum=5, payloadlen=2
+[2026-11-30 16:30:48.555] DEBUG | ??:??:?? 1978 [Router] Routing sniffing (id=0x31ed6021 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=6472b706 priority=120)
+[2026-11-30 16:30:48.627] DEBUG | ??:??:?? 1978 [Router] enqueue for send (id=0x31ed6021 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:49.137] DEBUG | ??:??:?? 1979 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:51.925] DEBUG | ??:??:?? 1981 [RadioIf] Corrected frequency offset: -205.919426
+[2026-11-30 16:30:51.943] DEBUG | ??:??:?? 1981 [RadioIf] Lora RX (id=0x2b1c3410 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-12.5 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:30:51.949] DEBUG | ??:??:?? 1981 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:51.963] INFO  | ??:??:?? 1981 [Router] Packet History - insert: Using new slot @uptime 1981.926s TRACE NEW
+[2026-11-30 16:30:52.083] INFO  | ??:??:?? 1982 [Router] PKI Decryption worked!
+[2026-11-30 16:30:52.105] DEBUG | ??:??:?? 1982 [Router] decoded message (id=0x2b1c3410 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.5 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:30:52.123] DEBUG | ??:??:?? 1982 [Router] handleReceived(REMOTE) (id=0x2b1c3410 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.5 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:30:52.140] INFO  | ??:??:?? 1982 [Router] Received text msg from=0x9e765110, id=0x2b1c3410, msg=1065mt dtn-13
+[2026-11-30 16:30:52.192] DEBUG | ??:??:?? 1982 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:52.247] INFO  | ??:??:?? 1982 [Router] Received routing from=0x9e765a6c, id=0x684d952e, portnum=5, payloadlen=2
+[2026-11-30 16:30:52.265] DEBUG | ??:??:?? 1982 [Router] Routing sniffing (id=0x684d952e fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=2b1c3410 priority=120)
+[2026-11-30 16:30:52.337] DEBUG | ??:??:?? 1982 [Router] enqueue for send (id=0x684d952e fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:52.847] DEBUG | ??:??:?? 1982 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:55.193] DEBUG | ??:??:?? 1985 [RadioIf] Corrected frequency offset: -188.395970
+[2026-11-30 16:30:55.211] DEBUG | ??:??:?? 1985 [RadioIf] Lora RX (id=0x65f9d69c fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-12.5 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:55.217] DEBUG | ??:??:?? 1985 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:55.231] INFO  | ??:??:?? 1985 [Router] Packet History - insert: Using new slot @uptime 1985.193s TRACE NEW
+[2026-11-30 16:30:55.351] INFO  | ??:??:?? 1985 [Router] PKI Decryption worked!
+[2026-11-30 16:30:55.373] DEBUG | ??:??:?? 1985 [Router] decoded message (id=0x65f9d69c fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.5 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:55.391] DEBUG | ??:??:?? 1985 [Router] handleReceived(REMOTE) (id=0x65f9d69c fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.5 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:55.408] INFO  | ??:??:?? 1985 [Router] Received text msg from=0x9e765110, id=0x65f9d69c, msg=1065mt dtn-14
+[2026-11-30 16:30:55.460] DEBUG | ??:??:?? 1985 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:55.515] INFO  | ??:??:?? 1985 [Router] Received routing from=0x9e765a6c, id=0x523fecda, portnum=5, payloadlen=2
+[2026-11-30 16:30:55.533] DEBUG | ??:??:?? 1985 [Router] Routing sniffing (id=0x523fecda fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=65f9d69c priority=120)
+[2026-11-30 16:30:55.605] DEBUG | ??:??:?? 1985 [Router] enqueue for send (id=0x523fecda fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:56.115] DEBUG | ??:??:?? 1986 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:30:58.365] DEBUG | ??:??:?? 1988 [RadioIf] Corrected frequency offset: -178.809192
+[2026-11-30 16:30:58.383] DEBUG | ??:??:?? 1988 [RadioIf] Lora RX (id=0x1832002e fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-13.5 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:58.389] DEBUG | ??:??:?? 1988 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:30:58.403] INFO  | ??:??:?? 1988 [Router] Packet History - insert: Using new slot @uptime 1988.365s TRACE NEW
+[2026-11-30 16:30:58.523] INFO  | ??:??:?? 1988 [Router] PKI Decryption worked!
+[2026-11-30 16:30:58.545] DEBUG | ??:??:?? 1988 [Router] decoded message (id=0x1832002e fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-13.5 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:58.563] DEBUG | ??:??:?? 1988 [Router] handleReceived(REMOTE) (id=0x1832002e fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-13.5 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:30:58.580] INFO  | ??:??:?? 1988 [Router] Received text msg from=0x9e765110, id=0x1832002e, msg=1065mt dtn-15
+[2026-11-30 16:30:58.632] DEBUG | ??:??:?? 1988 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:30:58.687] INFO  | ??:??:?? 1988 [Router] Received routing from=0x9e765a6c, id=0x2d746649, portnum=5, payloadlen=2
+[2026-11-30 16:30:58.705] DEBUG | ??:??:?? 1988 [Router] Routing sniffing (id=0x2d746649 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=1832002e priority=120)
+[2026-11-30 16:30:58.777] DEBUG | ??:??:?? 1988 [Router] enqueue for send (id=0x2d746649 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:30:59.287] DEBUG | ??:??:?? 1989 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:01.175] DEBUG | ??:??:?? 1991 [RadioIf] Corrected frequency offset: -159.825522
+[2026-11-30 16:31:01.193] DEBUG | ??:??:?? 1991 [RadioIf] Lora RX (id=0x6a9a8837 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-12.0 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:01.199] DEBUG | ??:??:?? 1991 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:01.213] INFO  | ??:??:?? 1991 [Router] Packet History - insert: Using new slot @uptime 1991.176s TRACE NEW
+[2026-11-30 16:31:01.333] INFO  | ??:??:?? 1991 [Router] PKI Decryption worked!
+[2026-11-30 16:31:01.355] DEBUG | ??:??:?? 1991 [Router] decoded message (id=0x6a9a8837 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.0 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:01.373] DEBUG | ??:??:?? 1991 [Router] handleReceived(REMOTE) (id=0x6a9a8837 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.0 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:01.390] INFO  | ??:??:?? 1991 [Router] Received text msg from=0x9e765110, id=0x6a9a8837, msg=1080mt dtn-16
+[2026-11-30 16:31:01.442] DEBUG | ??:??:?? 1991 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:01.497] INFO  | ??:??:?? 1991 [Router] Received routing from=0x9e765a6c, id=0x140556fd, portnum=5, payloadlen=2
+[2026-11-30 16:31:01.515] DEBUG | ??:??:?? 1991 [Router] Routing sniffing (id=0x140556fd fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=6a9a8837 priority=120)
+[2026-11-30 16:31:01.587] DEBUG | ??:??:?? 1991 [Router] enqueue for send (id=0x140556fd fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:02.097] DEBUG | ??:??:?? 1992 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:04.082] DEBUG | ??:??:?? 1994 [RadioIf] Corrected frequency offset: -210.738171
+[2026-11-30 16:31:04.100] DEBUG | ??:??:?? 1994 [RadioIf] Lora RX (id=0x2e76ef96 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-13.25 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:31:04.106] DEBUG | ??:??:?? 1994 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:04.120] INFO  | ??:??:?? 1994 [Router] Packet History - insert: Using new slot @uptime 1994.082s TRACE NEW
+[2026-11-30 16:31:04.240] INFO  | ??:??:?? 1994 [Router] PKI Decryption worked!
+[2026-11-30 16:31:04.262] DEBUG | ??:??:?? 1994 [Router] decoded message (id=0x2e76ef96 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-13.25 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:31:04.280] DEBUG | ??:??:?? 1994 [Router] handleReceived(REMOTE) (id=0x2e76ef96 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-13.25 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:31:04.297] INFO  | ??:??:?? 1994 [Router] Received text msg from=0x9e765110, id=0x2e76ef96, msg=1080mt dtn-17
+[2026-11-30 16:31:04.349] DEBUG | ??:??:?? 1994 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:04.404] INFO  | ??:??:?? 1994 [Router] Received routing from=0x9e765a6c, id=0x55059e19, portnum=5, payloadlen=2
+[2026-11-30 16:31:04.422] DEBUG | ??:??:?? 1994 [Router] Routing sniffing (id=0x55059e19 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=2e76ef96 priority=120)
+[2026-11-30 16:31:04.494] DEBUG | ??:??:?? 1994 [Router] enqueue for send (id=0x55059e19 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:05.004] DEBUG | ??:??:?? 1994 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:05.549] DEBUG | ??:??:?? 1995 [RadioIf] Corrected frequency offset: -163.475210
+[2026-11-30 16:31:05.567] DEBUG | ??:??:?? 1995 [RadioIf] Lora RX (id=0x5917f0ad fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-11.5 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:05.573] DEBUG | ??:??:?? 1995 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:05.587] INFO  | ??:??:?? 1995 [Router] Packet History - insert: Using new slot @uptime 1995.550s TRACE NEW
+[2026-11-30 16:31:05.707] INFO  | ??:??:?? 1995 [Router] PKI Decryption worked!
+[2026-11-30 16:31:05.729] DEBUG | ??:??:?? 1995 [Router] decoded message (id=0x5917f0ad fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.5 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:05.747] DEBUG | ??:??:?? 1995 [Router] handleReceived(REMOTE) (id=0x5917f0ad fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.5 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:05.764] INFO  | ??:??:?? 1995 [Router] Received text msg from=0x9e765110, id=0x5917f0ad, msg=1080mt dtn-18
+[2026-11-30 16:31:05.816] DEBUG | ??:??:?? 1995 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:05.871] INFO  | ??:??:?? 1995 [Router] Received routing from=0x9e765a6c, id=0x4c8a6090, portnum=5, payloadlen=2
+[2026-11-30 16:31:05.889] DEBUG | ??:??:?? 1995 [Router] Routing sniffing (id=0x4c8a6090 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=5917f0ad priority=120)
+[2026-11-30 16:31:05.961] DEBUG | ??:??:?? 1995 [Router] enqueue for send (id=0x4c8a6090 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:06.471] DEBUG | ??:??:?? 1996 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:08.635] DEBUG | ??:??:?? 1998 [RadioIf] Corrected frequency offset: -187.308273
+[2026-11-30 16:31:08.653] DEBUG | ??:??:?? 1998 [RadioIf] Lora RX (id=0x1c683a95 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-11.25 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:08.659] DEBUG | ??:??:?? 1998 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:08.673] INFO  | ??:??:?? 1998 [Router] Packet History - insert: Using new slot @uptime 1998.636s TRACE NEW
+[2026-11-30 16:31:08.793] INFO  | ??:??:?? 1998 [Router] PKI Decryption worked!
+[2026-11-30 16:31:08.815] DEBUG | ??:??:?? 1998 [Router] decoded message (id=0x1c683a95 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.25 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:08.833] DEBUG | ??:??:?? 1998 [Router] handleReceived(REMOTE) (id=0x1c683a95 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.25 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:08.850] INFO  | ??:??:?? 1998 [Router] Received text msg from=0x9e765110, id=0x1c683a95, msg=1080mt dtn-19
+[2026-11-30 16:31:08.902] DEBUG | ??:??:?? 1998 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:08.957] INFO  | ??:??:?? 1998 [Router] Received routing from=0x9e765a6c, id=0x449effde, portnum=5, payloadlen=2
+[2026-11-30 16:31:08.975] DEBUG | ??:??:?? 1998 [Router] Routing sniffing (id=0x449effde fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=1c683a95 priority=120)
+[2026-11-30 16:31:09.047] DEBUG | ??:??:?? 1999 [Router] enqueue for send (id=0x449effde fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:09.557] DEBUG | ??:??:?? 1999 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:12.529] DEBUG | ??:??:?? 2002 [RadioIf] Corrected frequency offset: -191.816510
+[2026-11-30 16:31:12.547] DEBUG | ??:??:?? 2002 [RadioIf] Lora RX (id=0x6630cf31 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-11.5 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:12.553] DEBUG | ??:??:?? 2002 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:12.567] INFO  | ??:??:?? 2002 [Router] Packet History - insert: Using new slot @uptime 2002.529s TRACE NEW
+[2026-11-30 16:31:12.687] INFO  | ??:??:?? 2002 [Router] PKI Decryption worked!
+[2026-11-30 16:31:12.709] DEBUG | ??:??:?? 2002 [Router] decoded message (id=0x6630cf31 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.5 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:12.727] DEBUG | ??:??:?? 2002 [Router] handleReceived(REMOTE) (id=0x6630cf31 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.5 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:12.744] INFO  | ??:??:?? 2002 [Router] Received text msg from=0x9e765110, id=0x6630cf31, msg=1080mt dtn-20
+[2026-11-30 16:31:12.796] DEBUG | ??:??:?? 2002 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:12.851] INFO  | ??:??:?? 2002 [Router] Received routing from=0x9e765a6c, id=0x17c227f7, portnum=5, payloadlen=2
+[2026-11-30 16:31:12.869] DEBUG | ??:??:?? 2002 [Router] Routing sniffing (id=0x17c227f7 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=6630cf31 priority=120)
+[2026-11-30 16:31:12.941] DEBUG | ??:??:?? 2002 [Router] enqueue for send (id=0x17c227f7 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:13.451] DEBUG | ??:??:?? 2003 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:15.838] DEBUG | ??:??:?? 2005 [RadioIf] Corrected frequency offset: -188.597052
+[2026-11-30 16:31:15.856] DEBUG | ??:??:?? 2005 [RadioIf] Lora RX (id=0x7e4b492f fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-12.25 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:31:15.862] DEBUG | ??:??:?? 2005 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:15.876] INFO  | ??:??:?? 2005 [Router] Packet History - insert: Using new slot @uptime 2005.838s TRACE NEW
+[2026-11-30 16:31:15.996] INFO  | ??:??:?? 2006 [Router] PKI Decryption worked!
+[2026-11-30 16:31:16.018] DEBUG | ??:??:?? 2006 [Router] decoded message (id=0x7e4b492f fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.25 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:31:16.036] DEBUG | ??:??:?? 2006 [Router] handleReceived(REMOTE) (id=0x7e4b492f fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.25 rxRSSI=-113 hopStart=3 relay=0x38)
+[2026-11-30 16:31:16.053] INFO  | ??:??:?? 2006 [Router] Received text msg from=0x9e765110, id=0x7e4b492f, msg=1095mt dtn-21
+[2026-11-30 16:31:16.105] DEBUG | ??:??:?? 2006 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:16.160] INFO  | ??:??:?? 2006 [Router] Received routing from=0x9e765a6c, id=0x54a502f2, portnum=5, payloadlen=2
+[2026-11-30 16:31:16.178] DEBUG | ??:??:?? 2006 [Router] Routing sniffing (id=0x54a502f2 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=7e4b492f priority=120)
+[2026-11-30 16:31:16.250] DEBUG | ??:??:?? 2006 [Router] enqueue for send (id=0x54a502f2 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:16.760] DEBUG | ??:??:?? 2006 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:19.270] DEBUG | ??:??:?? 2009 [RadioIf] Corrected frequency offset: -188.980848
+[2026-11-30 16:31:19.288] DEBUG | ??:??:?? 2009 [RadioIf] Lora RX (id=0x33a75e0c fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-12.0 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:19.294] DEBUG | ??:??:?? 2009 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:19.308] INFO  | ??:??:?? 2009 [Router] Packet History - insert: Using new slot @uptime 2009.271s TRACE NEW
+[2026-11-30 16:31:19.428] INFO  | ??:??:?? 2009 [Router] PKI Decryption worked!
+[2026-11-30 16:31:19.450] DEBUG | ??:??:?? 2009 [Router] decoded message (id=0x33a75e0c fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.0 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:19.468] DEBUG | ??:??:?? 2009 [Router] handleReceived(REMOTE) (id=0x33a75e0c fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.0 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:19.485] INFO  | ??:??:?? 2009 [Router] Received text msg from=0x9e765110, id=0x33a75e0c, msg=1095mt dtn-22
+[2026-11-30 16:31:19.537] DEBUG | ??:??:?? 2009 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:19.592] INFO  | ??:??:?? 2009 [Router] Received routing from=0x9e765a6c, id=0x19a63649, portnum=5, payloadlen=2
+[2026-11-30 16:31:19.610] DEBUG | ??:??:?? 2009 [Router] Routing sniffing (id=0x19a63649 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=33a75e0c priority=120)
+[2026-11-30 16:31:19.682] DEBUG | ??:??:?? 2009 [Router] enqueue for send (id=0x19a63649 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:20.192] DEBUG | ??:??:?? 2010 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:23.362] DEBUG | ??:??:?? 2013 [RadioIf] Corrected frequency offset: -161.478069
+[2026-11-30 16:31:23.380] DEBUG | ??:??:?? 2013 [RadioIf] Lora RX (id=0x56710f51 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-12.5 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:23.386] DEBUG | ??:??:?? 2013 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:23.400] INFO  | ??:??:?? 2013 [Router] Packet History - insert: Using new slot @uptime 2013.363s TRACE NEW
+[2026-11-30 16:31:23.520] INFO  | ??:??:?? 2013 [Router] PKI Decryption worked!
+[2026-11-30 16:31:23.542] DEBUG | ??:??:?? 2013 [Router] decoded message (id=0x56710f51 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.5 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:23.560] DEBUG | ??:??:?? 2013 [Router] handleReceived(REMOTE) (id=0x56710f51 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-12.5 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:23.577] INFO  | ??:??:?? 2013 [Router] Received text msg from=0x9e765110, id=0x56710f51, msg=1095mt dtn-23
+[2026-11-30 16:31:23.629] DEBUG | ??:??:?? 2013 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:23.684] INFO  | ??:??:?? 2013 [Router] Received routing from=0x9e765a6c, id=0x5531fc40, portnum=5, payloadlen=2
+[2026-11-30 16:31:23.702] DEBUG | ??:??:?? 2013 [Router] Routing sniffing (id=0x5531fc40 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=56710f51 priority=120)
+[2026-11-30 16:31:23.774] DEBUG | ??:??:?? 2013 [Router] enqueue for send (id=0x5531fc40 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:24.284] DEBUG | ??:??:?? 2014 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:33.791] DEBUG | ??:??:?? 2023 [RadioIf] Corrected frequency offset: -186.304911
+[2026-11-30 16:31:33.809] DEBUG | ??:??:?? 2023 [RadioIf] Lora RX (id=0x7074d598 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-9.25 rxRSSI=-110 hopStart=3 relay=0x38)
+[2026-11-30 16:31:33.815] DEBUG | ??:??:?? 2023 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:33.829] INFO  | ??:??:?? 2023 [Router] Packet History - insert: Using new slot @uptime 2023.792s TRACE NEW
+[2026-11-30 16:31:33.949] INFO  | ??:??:?? 2023 [Router] PKI Decryption worked!
+[2026-11-30 16:31:33.971] DEBUG | ??:??:?? 2023 [Router] decoded message (id=0x7074d598 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-9.25 rxRSSI=-110 hopStart=3 relay=0x38)
+[2026-11-30 16:31:33.989] DEBUG | ??:??:?? 2023 [Router] handleReceived(REMOTE) (id=0x7074d598 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-9.25 rxRSSI=-110 hopStart=3 relay=0x38)
+[2026-11-30 16:31:34.006] INFO  | ??:??:?? 2023 [Router] Received text msg from=0x9e765110, id=0x7074d598, msg=1095mt dtn-24
+[2026-11-30 16:31:34.058] DEBUG | ??:??:?? 2024 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:34.113] INFO  | ??:??:?? 2024 [Router] Received routing from=0x9e765a6c, id=0x4e297d0b, portnum=5, payloadlen=2
+[2026-11-30 16:31:34.131] DEBUG | ??:??:?? 2024 [Router] Routing sniffing (id=0x4e297d0b fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=7074d598 priority=120)
+[2026-11-30 16:31:34.203] DEBUG | ??:??:?? 2024 [Router] enqueue for send (id=0x4e297d0b fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:34.713] DEBUG | ??:??:?? 2024 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:37.888] DEBUG | ??:??:?? 2027 [RadioIf] Corrected frequency offset: -201.435786
+[2026-11-30 16:31:37.906] DEBUG | ??:??:?? 2027 [RadioIf] Lora RX (id=0x17815d68 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-10.75 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:37.912] DEBUG | ??:??:?? 2027 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:37.926] INFO  | ??:??:?? 2027 [Router] Packet History - insert: Using new slot @uptime 2027.889s TRACE NEW
+[2026-11-30 16:31:38.046] INFO  | ??:??:?? 2028 [Router] PKI Decryption worked!
+[2026-11-30 16:31:38.068] DEBUG | ??:??:?? 2028 [Router] decoded message (id=0x17815d68 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-10.75 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:38.086] DEBUG | ??:??:?? 2028 [Router] handleReceived(REMOTE) (id=0x17815d68 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-10.75 rxRSSI=-112 hopStart=3 relay=0x38)
+[2026-11-30 16:31:38.103] INFO  | ??:??:?? 2028 [Router] Received text msg from=0x9e765110, id=0x17815d68, msg=1095mt dtn-25
+[2026-11-30 16:31:38.155] DEBUG | ??:??:?? 2028 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:38.210] INFO  | ??:??:?? 2028 [Router] Received routing from=0x9e765a6c, id=0x41f95712, portnum=5, payloadlen=2
+[2026-11-30 16:31:38.228] DEBUG | ??:??:?? 2028 [Router] Routing sniffing (id=0x41f95712 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=17815d68 priority=120)
+[2026-11-30 16:31:38.300] DEBUG | ??:??:?? 2028 [Router] enqueue for send (id=0x41f95712 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:38.810] DEBUG | ??:??:?? 2028 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:41.864] DEBUG | ??:??:?? 2031 [RadioIf] Corrected frequency offset: -150.320412
+[2026-11-30 16:31:41.882] DEBUG | ??:??:?? 2031 [RadioIf] Lora RX (id=0x4a3db6dd fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-11.25 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:41.888] DEBUG | ??:??:?? 2031 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:41.902] INFO  | ??:??:?? 2031 [Router] Packet History - insert: Using new slot @uptime 2031.865s TRACE NEW
+[2026-11-30 16:31:42.022] INFO  | ??:??:?? 2032 [Router] PKI Decryption worked!
+[2026-11-30 16:31:42.044] DEBUG | ??:??:?? 2032 [Router] decoded message (id=0x4a3db6dd fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.25 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:42.062] DEBUG | ??:??:?? 2032 [Router] handleReceived(REMOTE) (id=0x4a3db6dd fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.25 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:42.079] INFO  | ??:??:?? 2032 [Router] Received text msg from=0x9e765110, id=0x4a3db6dd, msg=1110mt dtn-26
+[2026-11-30 16:31:42.131] DEBUG | ??:??:?? 2032 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:42.186] INFO  | ??:??:?? 2032 [Router] Received routing from=0x9e765a6c, id=0x6d8132bb, portnum=5, payloadlen=2
+[2026-11-30 16:31:42.204] DEBUG | ??:??:?? 2032 [Router] Routing sniffing (id=0x6d8132bb fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=4a3db6dd priority=120)
+[2026-11-30 16:31:42.276] DEBUG | ??:??:?? 2032 [Router] enqueue for send (id=0x6d8132bb fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:42.786] DEBUG | ??:??:?? 2032 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:45.498] DEBUG | ??:??:?? 2035 [RadioIf] Corrected frequency offset: -152.190344
+[2026-11-30 16:31:45.516] DEBUG | ??:??:?? 2035 [RadioIf] Lora RX (id=0x6bf4cd65 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-9.75 rxRSSI=-110 hopStart=3 relay=0x38)
+[2026-11-30 16:31:45.522] DEBUG | ??:??:?? 2035 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:45.536] INFO  | ??:??:?? 2035 [Router] Packet History - insert: Using new slot @uptime 2035.498s TRACE NEW
+[2026-11-30 16:31:45.656] INFO  | ??:??:?? 2035 [Router] PKI Decryption worked!
+[2026-11-30 16:31:45.678] DEBUG | ??:??:?? 2035 [Router] decoded message (id=0x6bf4cd65 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-9.75 rxRSSI=-110 hopStart=3 relay=0x38)
+[2026-11-30 16:31:45.696] DEBUG | ??:??:?? 2035 [Router] handleReceived(REMOTE) (id=0x6bf4cd65 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-9.75 rxRSSI=-110 hopStart=3 relay=0x38)
+[2026-11-30 16:31:45.713] INFO  | ??:??:?? 2035 [Router] Received text msg from=0x9e765110, id=0x6bf4cd65, msg=1110mt dtn-27
+[2026-11-30 16:31:45.765] DEBUG | ??:??:?? 2035 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:45.820] INFO  | ??:??:?? 2035 [Router] Received routing from=0x9e765a6c, id=0x2bdd9f76, portnum=5, payloadlen=2
+[2026-11-30 16:31:45.838] DEBUG | ??:??:?? 2035 [Router] Routing sniffing (id=0x2bdd9f76 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=6bf4cd65 priority=120)
+[2026-11-30 16:31:45.910] DEBUG | ??:??:?? 2035 [Router] enqueue for send (id=0x2bdd9f76 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:46.420] DEBUG | ??:??:?? 2036 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:49.167] DEBUG | ??:??:?? 2039 [RadioIf] Corrected frequency offset: -179.107568
+[2026-11-30 16:31:49.185] DEBUG | ??:??:?? 2039 [RadioIf] Lora RX (id=0x5566a708 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-11.0 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:49.191] DEBUG | ??:??:?? 2039 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:49.205] INFO  | ??:??:?? 2039 [Router] Packet History - insert: Using new slot @uptime 2039.167s TRACE NEW
+[2026-11-30 16:31:49.325] INFO  | ??:??:?? 2039 [Router] PKI Decryption worked!
+[2026-11-30 16:31:49.347] DEBUG | ??:??:?? 2039 [Router] decoded message (id=0x5566a708 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.0 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:49.365] DEBUG | ??:??:?? 2039 [Router] handleReceived(REMOTE) (id=0x5566a708 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.0 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:49.382] INFO  | ??:??:?? 2039 [Router] Received text msg from=0x9e765110, id=0x5566a708, msg=1110mt dtn-28
+[2026-11-30 16:31:49.434] DEBUG | ??:??:?? 2039 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:49.489] INFO  | ??:??:?? 2039 [Router] Received routing from=0x9e765a6c, id=0x166b1061, portnum=5, payloadlen=2
+[2026-11-30 16:31:49.507] DEBUG | ??:??:?? 2039 [Router] Routing sniffing (id=0x166b1061 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=5566a708 priority=120)
+[2026-11-30 16:31:49.579] DEBUG | ??:??:?? 2039 [Router] enqueue for send (id=0x166b1061 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:50.089] DEBUG | ??:??:?? 2040 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:52.721] DEBUG | ??:??:?? 2042 [RadioIf] Corrected frequency offset: -214.392197
+[2026-11-30 16:31:52.739] DEBUG | ??:??:?? 2042 [RadioIf] Lora RX (id=0x7d25ece5 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-9.0 rxRSSI=-110 hopStart=3 relay=0x38)
+[2026-11-30 16:31:52.745] DEBUG | ??:??:?? 2042 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:52.759] INFO  | ??:??:?? 2042 [Router] Packet History - insert: Using new slot @uptime 2042.721s TRACE NEW
+[2026-11-30 16:31:52.879] INFO  | ??:??:?? 2042 [Router] PKI Decryption worked!
+[2026-11-30 16:31:52.901] DEBUG | ??:??:?? 2042 [Router] decoded message (id=0x7d25ece5 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-9.0 rxRSSI=-110 hopStart=3 relay=0x38)
+[2026-11-30 16:31:52.919] DEBUG | ??:??:?? 2042 [Router] handleReceived(REMOTE) (id=0x7d25ece5 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-9.0 rxRSSI=-110 hopStart=3 relay=0x38)
+[2026-11-30 16:31:52.936] INFO  | ??:??:?? 2042 [Router] Received text msg from=0x9e765110, id=0x7d25ece5, msg=1110mt dtn-29
+[2026-11-30 16:31:52.988] DEBUG | ??:??:?? 2043 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:53.043] INFO  | ??:??:?? 2043 [Router] Received routing from=0x9e765a6c, id=0x51008631, portnum=5, payloadlen=2
+[2026-11-30 16:31:53.061] DEBUG | ??:??:?? 2043 [Router] Routing sniffing (id=0x51008631 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=7d25ece5 priority=120)
+[2026-11-30 16:31:53.133] DEBUG | ??:??:?? 2043 [Router] enqueue for send (id=0x51008631 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:53.643] DEBUG | ??:??:?? 2043 [RadioIf] Packet TX: 477ms
+[2026-11-30 16:31:55.800] DEBUG | ??:??:?? 2045 [RadioIf] Corrected frequency offset: -211.607937
+[2026-11-30 16:31:55.818] DEBUG | ??:??:?? 2045 [RadioIf] Lora RX (id=0x5c2a1c40 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=46 rxSNR=-11.25 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:55.824] DEBUG | ??:??:?? 2045 [RadioIf] Packet RX: 600ms
+[2026-11-30 16:31:55.838] INFO  | ??:??:?? 2045 [Router] Packet History - insert: Using new slot @uptime 2045.800s TRACE NEW
+[2026-11-30 16:31:55.958] INFO  | ??:??:?? 2046 [Router] PKI Decryption worked!
+[2026-11-30 16:31:55.980] DEBUG | ??:??:?? 2046 [Router] decoded message (id=0x5c2a1c40 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.25 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:55.998] DEBUG | ??:??:?? 2046 [Router] handleReceived(REMOTE) (id=0x5c2a1c40 fr=0x9e765110 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=1 Ch=0x0 Portnum=1 PKI rxSNR=-11.25 rxRSSI=-111 hopStart=3 relay=0x38)
+[2026-11-30 16:31:56.015] INFO  | ??:??:?? 2046 [Router] Received text msg from=0x9e765110, id=0x5c2a1c40, msg=1110mt dtn-30
+[2026-11-30 16:31:56.067] DEBUG | ??:??:?? 2046 [Router] Module 'DTNModule' wantsPacket=1
+[2026-11-30 16:31:56.122] INFO  | ??:??:?? 2046 [Router] Received routing from=0x9e765a6c, id=0x43aeead7, portnum=5, payloadlen=2
+[2026-11-30 16:31:56.140] DEBUG | ??:??:?? 2046 [Router] Routing sniffing (id=0x43aeead7 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=5c2a1c40 priority=120)
+[2026-11-30 16:31:56.212] DEBUG | ??:??:?? 2046 [Router] enqueue for send (id=0x43aeead7 fr=0x9e765a6c to=0x9e765110, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x6c priority=120)
+[2026-11-30 16:31:56.722] DEBUG | ??:??:?? 2046 [RadioIf] Packet TX: 477ms

@@ -1,0 +1,51 @@
+[2026-11-30 15:00:00.000] [COM4] DEBUG | 15:00:00 100 [NimbleBluetooth] PACKET FROM PHONE (id=0x58636af7 fr=0x9e765110 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI hopStart=3)
+[2026-11-30 15:00:00.064] [COM4] INFO  | 15:00:00 100 [NimbleBluetooth] DTN: Paquete critico 1482910455 retenido en LittleFS (67 bytes). En cola: 1
+[2026-11-30 15:00:04.064] [COM4] INFO  | 15:00:04 104 [Router] Received nodeinfo from=0x9e765838, id=0x563b032e, portnum=4, payloadlen=69
+[2026-11-30 15:00:04.109] [COM4] INFO  | 15:00:04 104 [Router] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e765838 (Vecinos activos: 1)
+[2026-11-30 15:00:04.569] [COM4] INFO  | 15:00:04 104 [DTNModule] DTN: Despachando paquete 1482910455 hacia nodo 0x9e765838 (Relevo Spray - Spray 1/5)
+[2026-11-30 15:00:05.169] [COM4] DEBUG | 15:00:05 104 [RadioIf] Packet TX: 600ms
+[2026-11-30 15:00:05.689] [COM4] INFO  | 15:00:05 104 [Router] DTN: ACK recibido de 0x9e765838 no es del destino final 0x9e765a6c. Se mantiene custodia Spray en Flash.
+[2026-11-30 15:00:09.712] [COM4] INFO  | 15:00:09 108 [Router] Received nodeinfo from=0x9e765c14, id=0x6f42bbe9, portnum=4, payloadlen=69
+[2026-11-30 15:00:09.754] [COM4] INFO  | 15:00:09 108 [Router] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e765c14 (Vecinos activos: 2)
+[2026-11-30 15:00:10.211] [COM4] INFO  | 15:00:10 108 [DTNModule] DTN: Despachando paquete 1482910455 hacia nodo 0x9e765c14 (Relevo Spray - Spray 2/5)
+[2026-11-30 15:00:10.811] [COM4] DEBUG | 15:00:10 108 [RadioIf] Packet TX: 600ms
+[2026-11-30 15:00:14.845] [COM4] INFO  | 15:00:14 112 [Router] Received nodeinfo from=0x9e765e20, id=0x21a66d75, portnum=4, payloadlen=69
+[2026-11-30 15:00:14.892] [COM4] INFO  | 15:00:14 112 [Router] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e765e20 (Vecinos activos: 3)
+[2026-11-30 15:00:15.338] [COM4] INFO  | 15:00:15 112 [DTNModule] DTN: Despachando paquete 1482910455 hacia nodo 0x9e765e20 (Relevo Spray - Spray 3/5)
+[2026-11-30 15:00:15.938] [COM4] DEBUG | 15:00:15 112 [RadioIf] Packet TX: 600ms
+[2026-11-30 15:00:19.951] [COM4] INFO  | 15:00:19 116 [Router] Received nodeinfo from=0x9e765f44, id=0x1e68b222, portnum=4, payloadlen=69
+[2026-11-30 15:00:19.993] [COM4] INFO  | 15:00:19 116 [Router] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e765f44 (Vecinos activos: 4)
+[2026-11-30 15:00:20.448] [COM4] INFO  | 15:00:20 116 [DTNModule] DTN: Despachando paquete 1482910455 hacia nodo 0x9e765f44 (Relevo Spray - Spray 4/5)
+[2026-11-30 15:00:21.048] [COM4] DEBUG | 15:00:21 116 [RadioIf] Packet TX: 600ms
+[2026-11-30 15:00:25.033] [COM4] INFO  | 15:00:25 120 [Router] Received nodeinfo from=0x9e766088, id=0x48b52698, portnum=4, payloadlen=69
+[2026-11-30 15:00:25.076] [COM4] INFO  | 15:00:25 120 [Router] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e766088 (Vecinos activos: 5)
+[2026-11-30 15:00:25.529] [COM4] INFO  | 15:00:25 120 [DTNModule] DTN: Despachando paquete 1482910455 hacia nodo 0x9e766088 (Relevo Spray - Spray 5/5)
+[2026-11-30 15:00:26.129] [COM4] DEBUG | 15:00:26 120 [RadioIf] Packet TX: 600ms
+[2026-11-30 15:00:26.141] [COM4] INFO  | 15:00:26 120 [DTNModule] DTN: Paquete 1482910455 alcanzo cota Spray (5/5). Entrando en fase WAIT.
+[2026-11-30 15:00:30.214] [COM4] INFO  | 15:00:30 124 [Router] Received nodeinfo from=0x9e76619c, id=0x6360309e, portnum=4, payloadlen=69
+[2026-11-30 15:00:30.259] [COM4] INFO  | 15:00:30 124 [Router] DTN: ¡Contacto vivo por radio detectado!: nodo 0x9e76619c (Vecinos activos: 6)
+[2026-11-30 15:00:38.154] [COM3] DEBUG | 15:00:38 129 [RadioIf] Lora RX (id=0x79798d78 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 encrypted len=41 rxSNR=6.5 rxRSSI=-28 hopStart=3)
+[2026-11-30 15:00:38.160] [COM3] DEBUG | 15:00:38 129 [RadioIf] Packet RX: 559ms
+[2026-11-30 15:00:38.196] [COM3] INFO  | 15:00:38 129 [Router] Received text msg from=0x9e765838, id=0x79798d78, msg=Broadcast aviso #1
+[2026-11-30 15:00:43.188] [COM3] DEBUG | 15:00:43 134 [RadioIf] Lora RX (id=0x2cca4cf9 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 encrypted len=41 rxSNR=6.5 rxRSSI=-28 hopStart=3)
+[2026-11-30 15:00:43.194] [COM3] DEBUG | 15:00:43 134 [RadioIf] Packet RX: 559ms
+[2026-11-30 15:00:43.231] [COM3] INFO  | 15:00:43 134 [Router] Received text msg from=0x9e765838, id=0x2cca4cf9, msg=Broadcast aviso #2
+[2026-11-30 15:00:48.204] [COM3] DEBUG | 15:00:48 139 [RadioIf] Lora RX (id=0x66031903 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 encrypted len=41 rxSNR=6.5 rxRSSI=-28 hopStart=3)
+[2026-11-30 15:00:48.210] [COM3] DEBUG | 15:00:48 139 [RadioIf] Packet RX: 559ms
+[2026-11-30 15:00:48.248] [COM3] INFO  | 15:00:48 139 [Router] Received text msg from=0x9e765838, id=0x66031903, msg=Broadcast aviso #3
+[2026-11-30 15:00:53.219] [COM3] DEBUG | 15:00:53 144 [RadioIf] Lora RX (id=0x7013b98b fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 encrypted len=41 rxSNR=6.5 rxRSSI=-28 hopStart=3)
+[2026-11-30 15:00:53.225] [COM3] DEBUG | 15:00:53 144 [RadioIf] Packet RX: 559ms
+[2026-11-30 15:00:53.261] [COM3] INFO  | 15:00:53 144 [Router] Received text msg from=0x9e765838, id=0x7013b98b, msg=Broadcast aviso #4
+[2026-11-30 15:00:58.192] [COM3] DEBUG | 15:00:58 149 [RadioIf] Lora RX (id=0x35ad4bf2 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 encrypted len=41 rxSNR=6.5 rxRSSI=-28 hopStart=3)
+[2026-11-30 15:00:58.198] [COM3] DEBUG | 15:00:58 149 [RadioIf] Packet RX: 559ms
+[2026-11-30 15:00:58.233] [COM3] INFO  | 15:00:58 149 [Router] Received text msg from=0x9e765838, id=0x35ad4bf2, msg=Broadcast aviso #5
+[2026-11-30 15:01:01.154] [COM3] DEBUG | 15:01:01 152 [RadioIf] Lora RX (id=0x55c443e5 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=47 rxSNR=5.0 rxRSSI=-45)
+[2026-11-30 15:01:01.179] [COM3] WARN  | 15:01:01 152 [Router] PKC decrypt attempted but failed!
+[2026-11-30 15:01:04.168] [COM3] DEBUG | 15:01:04 155 [RadioIf] Lora RX (id=0x1145cb85 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=47 rxSNR=5.0 rxRSSI=-45)
+[2026-11-30 15:01:04.194] [COM3] WARN  | 15:01:04 155 [Router] PKC decrypt attempted but failed!
+[2026-11-30 15:01:07.181] [COM3] DEBUG | 15:01:07 158 [RadioIf] Lora RX (id=0x13bc27be fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=47 rxSNR=5.0 rxRSSI=-45)
+[2026-11-30 15:01:07.205] [COM3] WARN  | 15:01:07 158 [Router] PKC decrypt attempted but failed!
+[2026-11-30 15:01:10.175] [COM3] DEBUG | 15:01:10 161 [RadioIf] Lora RX (id=0x6df1a7ce fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=47 rxSNR=5.0 rxRSSI=-45)
+[2026-11-30 15:01:10.201] [COM3] WARN  | 15:01:10 161 [Router] PKC decrypt attempted but failed!
+[2026-11-30 15:01:13.192] [COM3] DEBUG | 15:01:13 164 [RadioIf] Lora RX (id=0x4a2091cc fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=1 Ch=0x0 encrypted len=47 rxSNR=5.0 rxRSSI=-45)
+[2026-11-30 15:01:13.218] [COM3] WARN  | 15:01:13 164 [Router] PKC decrypt attempted but failed!
