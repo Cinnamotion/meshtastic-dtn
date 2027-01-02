@@ -1,0 +1,691 @@
+[2027-01-01 15:02:47.579] [HOST] === Opening COM4 (dtn2) and COM5 (dtn1) ===
+[2027-01-01 15:02:49.036] [SERIAL] [32mINFO  [0m| ??:??:?? 81 [SerialConsole] [32mClient wants config, nonce=523467432
+[2027-01-01 15:02:49.622] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mGot zu files in manifest
+[2027-01-01 15:02:49.630] [SERIAL] [0m[32mINFO  [0m| ??:??:?? 82 [SerialConsole] [32mStart API client config millis=82197
+[2027-01-01 15:02:49.637] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_MY_INFO
+[2027-01-01 15:02:49.650] [SERIAL] [0m[32mINFO  [0m| ??:??:?? 82 [SerialConsole] [32mgetFromRadio=STATE_SEND_UIDATA
+[2027-01-01 15:02:49.657] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend My NodeInfo
+[2027-01-01 15:02:49.673] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend device metadata
+[2027-01-01 15:02:49.691] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend channels 8
+[2027-01-01 15:02:49.699] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend config: device
+[2027-01-01 15:02:49.706] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend config: position
+[2027-01-01 15:02:49.715] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend config: power
+[2027-01-01 15:02:49.723] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend config: network
+[2027-01-01 15:02:49.733] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend config: display
+[2027-01-01 15:02:49.740] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend config: lora
+[2027-01-01 15:02:49.748] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend config: bluetooth
+[2027-01-01 15:02:49.757] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend config: security
+[2027-01-01 15:02:49.771] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend config: sessionkey
+[2027-01-01 15:02:49.779] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: mqtt
+[2027-01-01 15:02:49.792] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: serial
+[2027-01-01 15:02:49.801] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: ext notification
+[2027-01-01 15:02:49.809] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: store forward
+[2027-01-01 15:02:49.818] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: range test
+[2027-01-01 15:02:49.826] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: telemetry
+[2027-01-01 15:02:49.835] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: canned message
+[2027-01-01 15:02:49.843] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: audio
+[2027-01-01 15:02:49.852] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: remote hardware
+[2027-01-01 15:02:49.860] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: neighbor info
+[2027-01-01 15:02:49.868] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: ambient lighting
+[2027-01-01 15:02:49.878] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: detection sensor
+[2027-01-01 15:02:49.886] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mSend module config: paxcounter
+[2027-01-01 15:02:49.895] [SERIAL] [0m[31mERROR [0m| ??:??:?? 82 [SerialConsole] [31mUnknown module config type 14
+[2027-01-01 15:02:49.903] [SERIAL] [0m[31mERROR [0m| ??:??:?? 82 [SerialConsole] [31mUnknown module config type 15
+[2027-01-01 15:02:49.911] [SERIAL] [0m[31mERROR [0m| ??:??:?? 82 [SerialConsole] [31mUnknown module config type 16
+[2027-01-01 15:02:49.918] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mnodeinfo: 2/3
+[2027-01-01 15:02:49.943] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mDone sending 3 of 3 nodeinfos millis=82513
+[2027-01-01 15:02:49.951] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:49.959] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFile: /prefs/channels.proto (57) bytes
+[2027-01-01 15:02:49.970] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:49.978] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFile: /prefs/config.proto (174) bytes
+[2027-01-01 15:02:49.988] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:49.996] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFile: /prefs/device.proto (123) bytes
+[2027-01-01 15:02:50.006] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:50.015] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFile: /prefs/module.proto (101) bytes
+[2027-01-01 15:02:50.025] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:50.033] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFile: /prefs/nodes.proto (640) bytes
+[2027-01-01 15:02:50.043] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:50.052] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFile: /prefs/transmit_history.dat (13) bytes
+[2027-01-01 15:02:50.063] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:50.070] [SERIAL] [0m[32mINFO  [0m| ??:??:?? 82 [SerialConsole] [32mConfig Send Complete millis=82637
+[2027-01-01 15:02:51.077] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:51.080] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:51.081] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:51.085] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mphone downloaded packet (id=0x8502a48d fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=67 priority=10)
+[2027-01-01 15:02:51.087] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:51.090] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mphone downloaded packet (id=0xa2b3b88e fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=67 priority=10)
+[2027-01-01 15:02:51.094] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:51.097] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mphone downloaded packet (id=0x72d8da72 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=6 rxRSSI=-29 hopStart=3 relay=0x
+[2027-01-01 15:02:51.099] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mGot client heartbeat
+[2027-01-01 15:02:51.099] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 82 [SerialConsole] [34mFromRadio=STATE_SEND_QUEUE_STATUS, numbytes=6
+[2027-01-01 15:02:53.020] [SERIAL] [32mINFO  [0m| ??:??:?? 163 [SerialConsole] [32mClient wants config, nonce=2525454700
+[2027-01-01 15:02:53.327] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mGot zu files in manifest
+[2027-01-01 15:02:53.336] [SERIAL] [0m[32mINFO  [0m| ??:??:?? 163 [SerialConsole] [32mStart API client config millis=163791
+[2027-01-01 15:02:53.342] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mFromRadio=STATE_SEND_MY_INFO
+[2027-01-01 15:02:53.354] [SERIAL] [0m[32mINFO  [0m| ??:??:?? 163 [SerialConsole] [32mgetFromRadio=STATE_SEND_UIDATA
+[2027-01-01 15:02:53.362] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend My NodeInfo
+[2027-01-01 15:02:53.378] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend device metadata
+[2027-01-01 15:02:53.396] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend channels 8
+[2027-01-01 15:02:53.404] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend config: device
+[2027-01-01 15:02:53.411] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend config: position
+[2027-01-01 15:02:53.420] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend config: power
+[2027-01-01 15:02:53.429] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend config: network
+[2027-01-01 15:02:53.438] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend config: display
+[2027-01-01 15:02:53.446] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend config: lora
+[2027-01-01 15:02:53.455] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend config: bluetooth
+[2027-01-01 15:02:53.463] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend config: security
+[2027-01-01 15:02:53.476] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend config: sessionkey
+[2027-01-01 15:02:53.486] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend module config: mqtt
+[2027-01-01 15:02:53.499] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend module config: serial
+[2027-01-01 15:02:53.508] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend module config: ext notification
+[2027-01-01 15:02:53.516] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend module config: store forward
+[2027-01-01 15:02:53.524] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend module config: range test
+[2027-01-01 15:02:53.532] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 163 [SerialConsole] [34mSend module config: telemetry
+[2027-01-01 15:02:53.542] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mSend module config: canned message
+[2027-01-01 15:02:53.550] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mSend module config: audio
+[2027-01-01 15:02:53.559] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mSend module config: remote hardware
+[2027-01-01 15:02:53.567] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mSend module config: neighbor info
+[2027-01-01 15:02:53.576] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mSend module config: ambient lighting
+[2027-01-01 15:02:53.586] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mSend module config: detection sensor
+[2027-01-01 15:02:53.594] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mSend module config: paxcounter
+[2027-01-01 15:02:53.603] [SERIAL] [0m[31mERROR [0m| ??:??:?? 164 [SerialConsole] [31mUnknown module config type 14
+[2027-01-01 15:02:53.611] [SERIAL] [0m[31mERROR [0m| ??:??:?? 164 [SerialConsole] [31mUnknown module config type 15
+[2027-01-01 15:02:53.619] [SERIAL] [0m[31mERROR [0m| ??:??:?? 164 [SerialConsole] [31mUnknown module config type 16
+[2027-01-01 15:02:53.626] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mnodeinfo: 2/3
+[2027-01-01 15:02:53.652] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mDone sending 3 of 3 nodeinfos millis=164111
+[2027-01-01 15:02:53.659] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:53.668] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFile: /prefs/channels.proto (57) bytes
+[2027-01-01 15:02:53.678] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:53.686] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFile: /prefs/config.proto (176) bytes
+[2027-01-01 15:02:53.696] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:53.706] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFile: /prefs/device.proto (123) bytes
+[2027-01-01 15:02:53.715] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:53.724] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFile: /prefs/module.proto (104) bytes
+[2027-01-01 15:02:53.734] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:53.742] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFile: /prefs/nodes.proto (650) bytes
+[2027-01-01 15:02:53.753] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:53.761] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFile: /prefs/transmit_history.dat (13) bytes
+[2027-01-01 15:02:53.772] [SERIAL] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:02:53.780] [SERIAL] [0m[32mINFO  [0m| ??:??:?? 164 [SerialConsole] [32mConfig Send Complete millis=164237
+[2027-01-01 15:02:54.837] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:54.841] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:54.842] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:54.846] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mphone downloaded packet (id=0x0f20da6f fr=0xf6fbbaf4 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=67 priority=10)
+[2027-01-01 15:02:54.847] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:54.850] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mphone downloaded packet (id=0x8840fe70 fr=0xf6fbbaf4 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=67 priority=10)
+[2027-01-01 15:02:54.851] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:54.853] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mphone downloaded packet (id=0x5a337027 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=5.75 rxRSSI=-28 hopStart=3 relay
+[2027-01-01 15:02:54.856] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:54.858] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mphone downloaded packet (id=0x189de48c fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=6 rxRSSI=-28 hopStart=3 relay=0x
+[2027-01-01 15:02:54.860] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:54.862] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mphone downloaded packet (id=0xa06a5c8f fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay=
+[2027-01-01 15:02:54.863] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mGot client heartbeat
+[2027-01-01 15:02:54.864] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 164 [SerialConsole] [34mFromRadio=STATE_SEND_QUEUE_STATUS, numbytes=6
+[2027-01-01 15:02:55.974] [HOST] --- Sending DM_200B: dest=!9e765838 utf8_bytes=200 wantAck=True ---
+[2027-01-01 15:02:56.030] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mPACKET FROM PHONE (id=0x0b6adcfe fr=0x00000000 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:02:56.038] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mModule 'DTNModule' wantsPacket=1
+[2027-01-01 15:02:56.093] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 166 [SerialConsole] [32mDTN: Paquete critico 191552766 retenido en LittleFS (224 bytes). En cola: 1
+[2027-01-01 15:02:56.101] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mModule 'DTNModule' considered
+[2027-01-01 15:02:56.108] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:02:56.123] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mRouting sniffing (id=0x0b6adcfe fr=0x00000000 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:02:56.132] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mModule 'routing' considered
+[2027-01-01 15:02:56.138] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mlocalSend to channel 0
+[2027-01-01 15:02:56.147] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mSetting next retransmission in 9888 msecs:
+[2027-01-01 15:02:56.161] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34m (id=0x0b6adcfe fr=0x00000000 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:02:56.172] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 166 [SerialConsole] [32mPacket History - insert: Using new slot @uptime 166.622s TRACE NEW
+[2027-01-01 15:02:56.181] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mSetting next hop for packet with dest 9e765838 to 0
+[2027-01-01 15:02:56.187] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mUse PKI!
+[2027-01-01 15:02:56.194] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mRandom nonce value: 1481765933
+[2027-01-01 15:02:56.289] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mAttempt encrypt with nonce:  fe dc 6a 0b 2d f4 51 58 f4 ba fb f6 00
+[2027-01-01 15:02:56.289] [COM5/dtn1] 
+[2027-01-01 15:02:56.300] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mAttempt encrypt with shared_key starting with:  02 8b 84 11 44 54 0f e8
+[2027-01-01 15:02:56.300] [COM5/dtn1] 
+[2027-01-01 15:02:56.321] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34menqueue for send (id=0x0b6adcfe fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=235 hopStart=3 relay=0xf4 priority=70)
+[2027-01-01 15:02:56.329] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mtxGood=6,txRelay=3,rxGood=6,rxBad=0
+[2027-01-01 15:02:56.336] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:56.353] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 166 [32mTell client we have new packets 10
+[2027-01-01 15:02:56.474] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [RadioIf] [34mStarted Tx (id=0x0b6adcfe fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=235 hopStart=3 relay=0xf4 priority=70)
+[2027-01-01 15:02:56.481] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 166 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:02:57.010] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 167 [DeviceTelemetry] [32mSend: air_util_tx=0.154500, channel_utilization=6.180000, battery_level=101, voltage=4.247000, uptime=167
+[2027-01-01 15:02:57.019] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 167 [DeviceTelemetry] [34mPartially randomized packet id 632237683
+[2027-01-01 15:02:57.026] [HOST] sendText returned id=191552766
+[2027-01-01 15:02:57.026] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 167 [DeviceTelemetry] [34mupdateTelemetry LOCAL
+[2027-01-01 15:02:57.034] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 167 [DeviceTelemetry] [34mNode status update: 3 online, 3 total
+[2027-01-01 15:02:57.041] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 167 [DeviceTelemetry] [32mSend packet to phone
+[2027-01-01 15:02:57.048] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 167 [32mTell client we have new packets 11
+[2027-01-01 15:02:57.055] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 167 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:57.072] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 167 [SerialConsole] [34mphone downloaded packet (id=0x25af2e73 fr=0xf6fbbaf4 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=67 priority=10)
+[2027-01-01 15:02:58.455] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 168 [RadioIf] [34mPacket TX: 1992ms
+[2027-01-01 15:02:58.468] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [RadioIf] [34mCorrected frequency offset: -355.531219
+[2027-01-01 15:02:58.473] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 168 [RadioIf] [34mCompleted sending (id=0x0b6adcfe fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=235 hopStart=3 relay=0xf4 priority=70)
+[2027-01-01 15:02:58.486] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [RadioIf] [34mLora RX (id=0x0b6adcfe fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=235 rxSNR=6.75 rxRSSI=-28 hopStart=3 relay=0xf4)
+[2027-01-01 15:02:58.491] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [RadioIf] [34mPacket RX: 1992ms
+[2027-01-01 15:02:58.504] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 91 [Router] [32mPacket History - insert: Using new slot @uptime 91.072s TRACE NEW
+[2027-01-01 15:02:58.510] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mAttempt PKI decryption
+[2027-01-01 15:02:58.517] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 91 [Router] [32mRandom nonce value: 1481765933
+[2027-01-01 15:02:58.613] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mAttempt decrypt with nonce:  fe dc 6a 0b 2d f4 51 58 f4 ba fb f6 00
+[2027-01-01 15:02:58.613] [COM4/dtn2] 
+[2027-01-01 15:02:58.623] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mAttempt decrypt with shared_key starting with:  02 8b 84 11 44 54 0f e8
+[2027-01-01 15:02:58.624] [COM4/dtn2] 
+[2027-01-01 15:02:58.630] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 91 [Router] [32mPKI Decryption worked!
+[2027-01-01 15:02:58.636] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 91 [Router] [32mPacket decrypted using PKI!
+[2027-01-01 15:02:58.654] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mdecoded message (id=0x0b6adcfe fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=6.75 rxRSSI=-28 hopStart=3 relay=0xf
+[2027-01-01 15:02:58.672] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mhandleReceived(REMOTE) (id=0x0b6adcfe fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=6.75 rxRSSI=-28 hopStart=3 re
+[2027-01-01 15:02:58.679] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mModule 'text' wantsPacket=1
+[2027-01-01 15:02:58.697] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 91 [Router] [32mReceived text msg from=0xf6fbbaf4, id=0xb6adcfe, msg=[RNF03-200B] Brigada 2 en Puente Viejo (-38.7421,-72.5914): 3 lesionados conscientes, 1 adulto mayor con
+[2027-01-01 15:02:58.721] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mModule 'text' considered
+[2027-01-01 15:02:58.730] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mModule 'ExternalNotificationModule' wantsPacket=1
+[2027-01-01 15:02:58.738] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 91 [Router] [32mExternal Notification Module Disabled or muted
+[2027-01-01 15:02:58.746] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mModule 'ExternalNotificationModule' considered
+[2027-01-01 15:02:58.753] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mModule 'DTNModule' wantsPacket=1
+[2027-01-01 15:02:58.760] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mModule 'DTNModule' considered
+[2027-01-01 15:02:58.767] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:02:58.785] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mRouting sniffing (id=0x0b6adcfe fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=6.75 rxRSSI=-28 hopStart=3 relay=0x
+[2027-01-01 15:02:58.793] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mPartially randomized packet id 1938277520
+[2027-01-01 15:02:58.799] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:02:58.810] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 91 [Router] [32mReceived routing from=0x9e765838, id=0x7387c490, portnum=5, payloadlen=2
+[2027-01-01 15:02:58.826] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mRouting sniffing (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b6adcfe priority=120)
+[2027-01-01 15:02:58.834] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mcancelSending id=0xb6adcfe, removed=0
+[2027-01-01 15:02:58.841] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mModule 'routing' considered
+[2027-01-01 15:02:58.847] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mlocalSend to channel 0
+[2027-01-01 15:02:58.855] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mSetting next retransmission in 6940 msecs:
+[2027-01-01 15:02:58.870] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34m (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b6adcfe priority=120)
+[2027-01-01 15:02:58.880] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 91 [Router] [32mPacket History - insert: Using new slot @uptime 91.444s TRACE NEW
+[2027-01-01 15:02:58.889] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mSetting next hop for packet with dest f6fbbaf4 to 0
+[2027-01-01 15:02:58.895] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mExpand short PSK #1
+[2027-01-01 15:02:58.900] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mUse AES128 key!
+[2027-01-01 15:02:58.918] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34menqueue for send (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x38 priority=120)
+[2027-01-01 15:02:58.925] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mtxGood=3,txRelay=1,rxGood=4,rxBad=0
+[2027-01-01 15:02:58.943] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mDelivering rx packet (id=0x0b6adcfe fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=6.75 rxRSSI=-28 hopStart=3 rela
+[2027-01-01 15:02:58.951] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mUpdate DB node 0xf6fbbaf4, rx_time=0
+[2027-01-01 15:02:58.957] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 91 [Router] [32mSort took 0 milliseconds
+[2027-01-01 15:02:58.975] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mForwarding to phone (id=0x0b6adcfe fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=6.75 rxRSSI=-28 hopStart=3 relay
+[2027-01-01 15:02:58.981] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [Router] [34mModule 'routing' considered
+[2027-01-01 15:02:58.994] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 91 [32mTell client we have new packets 7
+[2027-01-01 15:02:59.001] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:02:59.020] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [SerialConsole] [34mphone downloaded packet (id=0x0b6adcfe fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=6.75 rxRSSI=-28 hopStart=3 r
+[2027-01-01 15:02:59.047] [COM4/dtn2] APP_RX from=!f6fbbaf4 to=!9e765838 len_bytes=200 text='[RNF03-200B] Brigada 2 en Puente Viejo (-38.7421,-72.5914): 3 lesionados conscientes, 1 adulto mayor con fractura expuesta. Ruta norte cortada por caida de arboles. Solicitamos ambulancia 4x4, agua po'
+[2027-01-01 15:02:59.147] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [RadioIf] [34mStarted Tx (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x38 priority=120)
+[2027-01-01 15:02:59.155] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 91 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:02:59.613] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 92 [RadioIf] [34mPacket TX: 477ms
+[2027-01-01 15:02:59.625] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [RadioIf] [34mCorrected frequency offset: 458.218719
+[2027-01-01 15:02:59.630] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 92 [RadioIf] [34mCompleted sending (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x38 priority=120)
+[2027-01-01 15:02:59.642] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [RadioIf] [34mLora RX (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 rxSNR=5.5 rxRSSI=-28 hopStart=2 relay=0x38)
+[2027-01-01 15:02:59.648] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [RadioIf] [34mPacket RX: 477ms
+[2027-01-01 15:02:59.661] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 170 [Router] [32mPacket History - insert: Using new slot @uptime 170.119s TRACE NEW
+[2027-01-01 15:02:59.668] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mUse channel 0 (hash 0x8)
+[2027-01-01 15:02:59.674] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mExpand short PSK #1
+[2027-01-01 15:02:59.679] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mUse AES128 key!
+[2027-01-01 15:02:59.697] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mdecoded message (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b6adcfe rxSNR=5.5 rxRSSI=-28 hopStar
+[2027-01-01 15:02:59.715] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mhandleReceived(REMOTE) (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b6adcfe rxSNR=5.5 rxRSSI=-28
+[2027-01-01 15:02:59.722] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:02:59.733] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 170 [Router] [32mReceived routing from=0x9e765838, id=0x7387c490, portnum=5, payloadlen=2
+[2027-01-01 15:02:59.751] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mRouting sniffing (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b6adcfe rxSNR=5.5 rxRSSI=-28 hopSta
+[2027-01-01 15:02:59.759] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mPartially randomized packet id 1210819188
+[2027-01-01 15:02:59.766] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:02:59.776] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 170 [Router] [32mReceived routing from=0xf6fbbaf4, id=0x482ba274, portnum=5, payloadlen=2
+[2027-01-01 15:02:59.793] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mRouting sniffing (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7387c490 priority=120)
+[2027-01-01 15:02:59.801] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mcancelSending id=0x7387c490, removed=0
+[2027-01-01 15:02:59.808] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mModule 'routing' considered
+[2027-01-01 15:02:59.814] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mlocalSend to channel 0
+[2027-01-01 15:02:59.824] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 170 [Router] [32mPacket History - insert: Using new slot @uptime 170.277s TRACE NEW
+[2027-01-01 15:02:59.833] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mSetting next hop for packet with dest 9e765838 to 0
+[2027-01-01 15:02:59.839] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mExpand short PSK #1
+[2027-01-01 15:02:59.844] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mUse AES128 key!
+[2027-01-01 15:02:59.861] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34menqueue for send (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x8 encrypted len=29 relay=0xf4 priority=120)
+[2027-01-01 15:02:59.868] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mtxGood=7,txRelay=3,rxGood=7,rxBad=0
+[2027-01-01 15:02:59.877] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mReceived a ACK for 0xb6adcfe, stopping retransmissions
+[2027-01-01 15:02:59.948] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 170 [Router] [32mDTN: [Custody Finalized] Confirmacion final recibida de 0x9e765838 para paquete 191552766. Custodia en Flash finalizada.
+[2027-01-01 15:02:59.961] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 170 [Router] [32mUpdate next hop of 0x9e765838 to 0x38 based on ACK/reply (was relayer 0 we were sole 1)
+[2027-01-01 15:02:59.978] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mDelivering rx packet (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b6adcfe rxSNR=5.5 rxRSSI=-28 ho
+[2027-01-01 15:02:59.986] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mUpdate DB node 0x9e765838, rx_time=0
+[2027-01-01 15:02:59.993] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 170 [Router] [32mSort took 0 milliseconds
+[2027-01-01 15:03:00.011] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mForwarding to phone (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b6adcfe rxSNR=5.5 rxRSSI=-28 hop
+[2027-01-01 15:03:00.018] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:00.024] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 170 [32mTell client we have new packets 12
+[2027-01-01 15:03:00.031] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:00.050] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [SerialConsole] [34mphone downloaded packet (id=0x7387c490 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b6adcfe rxSNR=5.5 rxRSSI=-28
+[2027-01-01 15:03:00.118] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [RadioIf] [34mStarted Tx (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x8 encrypted len=29 relay=0xf4 priority=120)
+[2027-01-01 15:03:00.125] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 170 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:03:00.585] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 171 [RadioIf] [34mPacket TX: 477ms
+[2027-01-01 15:03:00.597] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [RadioIf] [34mCorrected frequency offset: -376.843719
+[2027-01-01 15:03:00.604] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 171 [RadioIf] [34mCompleted sending (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x8 encrypted len=29 relay=0xf4 priority=120)
+[2027-01-01 15:03:00.611] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [RadioIf] [34mLora RX (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x8 encrypted len=29 rxSNR=7.25 rxRSSI=-28)
+[2027-01-01 15:03:00.617] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [RadioIf] [34mPacket RX: 477ms
+[2027-01-01 15:03:00.631] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 93 [Router] [32mPacket History - insert: Using new slot @uptime 93.199s TRACE NEW
+[2027-01-01 15:03:00.637] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mUse channel 0 (hash 0x8)
+[2027-01-01 15:03:00.643] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mExpand short PSK #1
+[2027-01-01 15:03:00.649] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mUse AES128 key!
+[2027-01-01 15:03:00.667] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mdecoded message (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7387c490 rxSNR=7.25 rxRSSI=-28)
+[2027-01-01 15:03:00.684] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mhandleReceived(REMOTE) (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7387c490 rxSNR=7.25 rxRSSI=-2
+[2027-01-01 15:03:00.691] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:00.702] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 93 [Router] [32mReceived routing from=0xf6fbbaf4, id=0x482ba274, portnum=5, payloadlen=2
+[2027-01-01 15:03:00.719] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mRouting sniffing (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7387c490 rxSNR=7.25 rxRSSI=-28)
+[2027-01-01 15:03:00.728] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mReceived a ACK for 0x7387c490, stopping retransmissions
+[2027-01-01 15:03:00.746] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mDelivering rx packet (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7387c490 rxSNR=7.25 rxRSSI=-28)
+[2027-01-01 15:03:00.754] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mUpdate DB node 0xf6fbbaf4, rx_time=0
+[2027-01-01 15:03:00.770] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mForwarding to phone (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7387c490 rxSNR=7.25 rxRSSI=-28)
+[2027-01-01 15:03:00.778] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:00.784] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 93 [32mTell client we have new packets 8
+[2027-01-01 15:03:00.792] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:00.811] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 93 [SerialConsole] [34mphone downloaded packet (id=0x482ba274 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7387c490 rxSNR=7.25 rxRSSI=-
+[2027-01-01 15:03:06.026] [HOST] --- Sending DM_220B: dest=!9e765838 utf8_bytes=220 wantAck=True ---
+[2027-01-01 15:03:06.170] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mPACKET FROM PHONE (id=0xb1d41cff fr=0x00000000 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:06.178] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mModule 'DTNModule' wantsPacket=1
+[2027-01-01 15:03:06.238] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 176 [SerialConsole] [32mDTN: Paquete critico 2983468287 retenido en LittleFS (244 bytes). En cola: 1
+[2027-01-01 15:03:06.246] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mModule 'DTNModule' considered
+[2027-01-01 15:03:06.254] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:06.268] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mRouting sniffing (id=0xb1d41cff fr=0x00000000 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:06.277] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mModule 'routing' considered
+[2027-01-01 15:03:06.284] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mlocalSend to channel 0
+[2027-01-01 15:03:06.292] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mSetting next retransmission in 10134 msecs:
+[2027-01-01 15:03:06.307] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34m (id=0xb1d41cff fr=0x00000000 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:06.317] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 176 [SerialConsole] [32mPacket History - insert: Using new slot @uptime 176.767s TRACE NEW
+[2027-01-01 15:03:06.327] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mSetting next hop for packet with dest 9e765838 to 38
+[2027-01-01 15:03:06.332] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mUse PKI!
+[2027-01-01 15:03:06.340] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mRandom nonce value: 1085377743
+[2027-01-01 15:03:06.434] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mAttempt encrypt with nonce:  ff 1c d4 b1 cf 8c b1 40 f4 ba fb f6 00
+[2027-01-01 15:03:06.434] [COM5/dtn1] 
+[2027-01-01 15:03:06.445] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mAttempt encrypt with shared_key starting with:  02 8b 84 11 44 54 0f e8
+[2027-01-01 15:03:06.446] [COM5/dtn1] 
+[2027-01-01 15:03:06.466] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34menqueue for send (id=0xb1d41cff fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=255 hopStart=3 nextHop=0x38 relay=0xf4 pr
+[2027-01-01 15:03:06.474] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mtxGood=8,txRelay=3,rxGood=7,rxBad=0
+[2027-01-01 15:03:06.482] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 176 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:06.490] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 176 [32mTell client we have new packets 13
+[2027-01-01 15:03:06.733] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 177 [RadioIf] [34mStarted Tx (id=0xb1d41cff fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=255 hopStart=3 nextHop=0x38 relay=0xf4 priority
+[2027-01-01 15:03:06.740] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 177 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:03:07.078] [HOST] sendText returned id=2983468287
+[2027-01-01 15:03:08.877] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 179 [RadioIf] [34mPacket TX: 2156ms
+[2027-01-01 15:03:08.889] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [RadioIf] [34mCorrected frequency offset: -363.281250
+[2027-01-01 15:03:08.895] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 179 [RadioIf] [34mCompleted sending (id=0xb1d41cff fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=255 hopStart=3 nextHop=0x38 relay=0xf4 p
+[2027-01-01 15:03:08.907] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [RadioIf] [34mLora RX (id=0xb1d41cff fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=255 rxSNR=5.5 rxRSSI=-29 hopStart=3 nextHop=0x38 r
+[2027-01-01 15:03:08.914] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [RadioIf] [34mPacket RX: 2156ms
+[2027-01-01 15:03:08.926] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 101 [Router] [32mPacket History - insert: Using new slot @uptime 101.494s TRACE NEW
+[2027-01-01 15:03:08.932] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mAttempt PKI decryption
+[2027-01-01 15:03:08.939] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 101 [Router] [32mRandom nonce value: 1085377743
+[2027-01-01 15:03:09.035] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mAttempt decrypt with nonce:  ff 1c d4 b1 cf 8c b1 40 f4 ba fb f6 00
+[2027-01-01 15:03:09.036] [COM4/dtn2] 
+[2027-01-01 15:03:09.046] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mAttempt decrypt with shared_key starting with:  02 8b 84 11 44 54 0f e8
+[2027-01-01 15:03:09.046] [COM4/dtn2] 
+[2027-01-01 15:03:09.052] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 101 [Router] [32mPKI Decryption worked!
+[2027-01-01 15:03:09.059] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 101 [Router] [32mPacket decrypted using PKI!
+[2027-01-01 15:03:09.077] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mdecoded message (id=0xb1d41cff fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=5.5 rxRSSI=-29 hopStart=3 nextHop=0x
+[2027-01-01 15:03:09.095] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mhandleReceived(REMOTE) (id=0xb1d41cff fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=5.5 rxRSSI=-29 hopStart=3 nex
+[2027-01-01 15:03:09.102] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mModule 'text' wantsPacket=1
+[2027-01-01 15:03:09.120] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 101 [Router] [32mReceived text msg from=0xf6fbbaf4, id=0xb1d41cff, msg=[RNF03-220B] Brigada 2 en Puente Viejo (-38.7421,-72.5914): 3 lesionados conscientes, 1 adulto mayor con
+[2027-01-01 15:03:09.147] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mModule 'text' considered
+[2027-01-01 15:03:09.156] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mModule 'ExternalNotificationModule' wantsPacket=1
+[2027-01-01 15:03:09.164] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 101 [Router] [32mExternal Notification Module Disabled or muted
+[2027-01-01 15:03:09.173] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mModule 'ExternalNotificationModule' considered
+[2027-01-01 15:03:09.179] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mModule 'DTNModule' wantsPacket=1
+[2027-01-01 15:03:09.187] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mModule 'DTNModule' considered
+[2027-01-01 15:03:09.194] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:09.212] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mRouting sniffing (id=0xb1d41cff fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=5.5 rxRSSI=-29 hopStart=3 nextHop=0
+[2027-01-01 15:03:09.220] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mPartially randomized packet id 1544875153
+[2027-01-01 15:03:09.227] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:09.237] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 101 [Router] [32mReceived routing from=0x9e765838, id=0x5c14ec91, portnum=5, payloadlen=2
+[2027-01-01 15:03:09.254] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mRouting sniffing (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b1d41cff priority=120)
+[2027-01-01 15:03:09.262] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mcancelSending id=0xb1d41cff, removed=0
+[2027-01-01 15:03:09.269] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:09.275] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mlocalSend to channel 0
+[2027-01-01 15:03:09.283] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mSetting next retransmission in 6940 msecs:
+[2027-01-01 15:03:09.299] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34m (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b1d41cff priority=120)
+[2027-01-01 15:03:09.308] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 101 [Router] [32mPacket History - insert: Using new slot @uptime 101.872s TRACE NEW
+[2027-01-01 15:03:09.317] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mSetting next hop for packet with dest f6fbbaf4 to 0
+[2027-01-01 15:03:09.323] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mExpand short PSK #1
+[2027-01-01 15:03:09.329] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mUse AES128 key!
+[2027-01-01 15:03:09.346] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34menqueue for send (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x38 priority=120)
+[2027-01-01 15:03:09.354] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mtxGood=4,txRelay=1,rxGood=6,rxBad=0
+[2027-01-01 15:03:09.372] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mDelivering rx packet (id=0xb1d41cff fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=5.5 rxRSSI=-29 hopStart=3 nextH
+[2027-01-01 15:03:09.379] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mUpdate DB node 0xf6fbbaf4, rx_time=0
+[2027-01-01 15:03:09.386] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 101 [Router] [32mSort took 0 milliseconds
+[2027-01-01 15:03:09.405] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mForwarding to phone (id=0xb1d41cff fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=5.5 rxRSSI=-29 hopStart=3 nextHo
+[2027-01-01 15:03:09.411] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:09.422] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 101 [32mTell client we have new packets 9
+[2027-01-01 15:03:09.429] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 101 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:09.448] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 102 [SerialConsole] [34mphone downloaded packet (id=0xb1d41cff fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 PKI rxSNR=5.5 rxRSSI=-29 hopStart=3 ne
+[2027-01-01 15:03:09.476] [COM4/dtn2] APP_RX from=!f6fbbaf4 to=!9e765838 len_bytes=220 text='[RNF03-220B] Brigada 2 en Puente Viejo (-38.7421,-72.5914): 3 lesionados conscientes, 1 adulto mayor con fractura expuesta. Ruta norte cortada por caida de arboles. Solicitamos ambulancia 4x4, agua potable y camilla urge'
+[2027-01-01 15:03:09.538] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 102 [RadioIf] [34mStarted Tx (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x38 priority=120)
+[2027-01-01 15:03:09.546] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 102 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:03:10.004] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 102 [RadioIf] [34mPacket TX: 477ms
+[2027-01-01 15:03:10.016] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [RadioIf] [34mCorrected frequency offset: 464.031219
+[2027-01-01 15:03:10.022] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 102 [RadioIf] [34mCompleted sending (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 hopStart=2 relay=0x38 priority=120)
+[2027-01-01 15:03:10.034] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [RadioIf] [34mLora RX (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 0, WantAck=1, HopLim=2 Ch=0x8 encrypted len=29 rxSNR=6 rxRSSI=-28 hopStart=2 relay=0x38)
+[2027-01-01 15:03:10.039] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [RadioIf] [34mPacket RX: 477ms
+[2027-01-01 15:03:10.053] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 180 [Router] [32mPacket History - insert: Using new slot @uptime 180.511s TRACE NEW
+[2027-01-01 15:03:10.059] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mUse channel 0 (hash 0x8)
+[2027-01-01 15:03:10.065] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mExpand short PSK #1
+[2027-01-01 15:03:10.071] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mUse AES128 key!
+[2027-01-01 15:03:10.088] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mdecoded message (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b1d41cff rxSNR=6 rxRSSI=-28 hopStart
+[2027-01-01 15:03:10.107] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mhandleReceived(REMOTE) (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b1d41cff rxSNR=6 rxRSSI=-28 h
+[2027-01-01 15:03:10.114] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:10.125] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 180 [Router] [32mReceived routing from=0x9e765838, id=0x5c14ec91, portnum=5, payloadlen=2
+[2027-01-01 15:03:10.141] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mRouting sniffing (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b1d41cff rxSNR=6 rxRSSI=-28 hopStar
+[2027-01-01 15:03:10.150] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mPartially randomized packet id 3772865141
+[2027-01-01 15:03:10.157] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:10.168] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 180 [Router] [32mReceived routing from=0xf6fbbaf4, id=0xe0e15a75, portnum=5, payloadlen=2
+[2027-01-01 15:03:10.185] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mRouting sniffing (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=5c14ec91 priority=120)
+[2027-01-01 15:03:10.192] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mcancelSending id=0x5c14ec91, removed=0
+[2027-01-01 15:03:10.199] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:10.206] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mlocalSend to channel 0
+[2027-01-01 15:03:10.215] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 180 [Router] [32mPacket History - insert: Using new slot @uptime 180.668s TRACE NEW
+[2027-01-01 15:03:10.224] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mSetting next hop for packet with dest 9e765838 to 38
+[2027-01-01 15:03:10.230] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mExpand short PSK #1
+[2027-01-01 15:03:10.236] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mUse AES128 key!
+[2027-01-01 15:03:10.254] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34menqueue for send (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x8 encrypted len=29 nextHop=0x38 relay=0xf4 priority=120)
+[2027-01-01 15:03:10.261] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mtxGood=9,txRelay=3,rxGood=8,rxBad=0
+[2027-01-01 15:03:10.270] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mReceived a ACK for 0xb1d41cff, stopping retransmissions
+[2027-01-01 15:03:10.360] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 180 [Router] [32mDTN: [Custody Finalized] Confirmacion final recibida de 0x9e765838 para paquete 2983468287. Custodia en Flash finalizada.
+[2027-01-01 15:03:10.377] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mDelivering rx packet (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b1d41cff rxSNR=6 rxRSSI=-28 hop
+[2027-01-01 15:03:10.384] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mUpdate DB node 0x9e765838, rx_time=0
+[2027-01-01 15:03:10.392] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 180 [Router] [32mSort took 0 milliseconds
+[2027-01-01 15:03:10.410] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mForwarding to phone (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b1d41cff rxSNR=6 rxRSSI=-28 hopS
+[2027-01-01 15:03:10.416] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:10.422] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 180 [32mTell client we have new packets 14
+[2027-01-01 15:03:10.429] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:10.448] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [SerialConsole] [34mphone downloaded packet (id=0x5c14ec91 fr=0x9e765838 to=0xf6fbbaf4, transport = 1, WantAck=1, HopLim=2 Ch=0x0 Portnum=5 requestId=b1d41cff rxSNR=6 rxRSSI=-28
+[2027-01-01 15:03:10.517] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [RadioIf] [34mStarted Tx (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x8 encrypted len=29 nextHop=0x38 relay=0xf4 priority=120)
+[2027-01-01 15:03:10.524] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 180 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:03:10.982] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 181 [RadioIf] [34mPacket TX: 477ms
+[2027-01-01 15:03:10.994] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [RadioIf] [34mCorrected frequency offset: -382.656250
+[2027-01-01 15:03:11.000] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 181 [RadioIf] [34mCompleted sending (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x8 encrypted len=29 nextHop=0x38 relay=0xf4 priority=120)
+[2027-01-01 15:03:11.010] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [RadioIf] [34mLora RX (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x8 encrypted len=29 rxSNR=7.75 rxRSSI=-29)
+[2027-01-01 15:03:11.016] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [RadioIf] [34mPacket RX: 477ms
+[2027-01-01 15:03:11.028] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 103 [Router] [32mPacket History - insert: Using new slot @uptime 103.598s TRACE NEW
+[2027-01-01 15:03:11.035] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mUse channel 0 (hash 0x8)
+[2027-01-01 15:03:11.042] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mExpand short PSK #1
+[2027-01-01 15:03:11.047] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mUse AES128 key!
+[2027-01-01 15:03:11.064] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mdecoded message (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=5c14ec91 rxSNR=7.75 rxRSSI=-29)
+[2027-01-01 15:03:11.083] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mhandleReceived(REMOTE) (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=5c14ec91 rxSNR=7.75 rxRSSI=-2
+[2027-01-01 15:03:11.090] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:11.101] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 103 [Router] [32mReceived routing from=0xf6fbbaf4, id=0xe0e15a75, portnum=5, payloadlen=2
+[2027-01-01 15:03:11.118] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mRouting sniffing (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=5c14ec91 rxSNR=7.75 rxRSSI=-29)
+[2027-01-01 15:03:11.127] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mReceived a ACK for 0x5c14ec91, stopping retransmissions
+[2027-01-01 15:03:11.145] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mDelivering rx packet (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=5c14ec91 rxSNR=7.75 rxRSSI=-29)
+[2027-01-01 15:03:11.153] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mUpdate DB node 0xf6fbbaf4, rx_time=0
+[2027-01-01 15:03:11.171] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mForwarding to phone (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=5c14ec91 rxSNR=7.75 rxRSSI=-29)
+[2027-01-01 15:03:11.178] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:11.184] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 103 [32mTell client we have new packets 10
+[2027-01-01 15:03:11.191] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:11.211] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 103 [SerialConsole] [34mphone downloaded packet (id=0xe0e15a75 fr=0xf6fbbaf4 to=0x9e765838, transport = 1, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=5c14ec91 rxSNR=7.75 rxRSSI=-
+[2027-01-01 15:03:12.619] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 183 [Power] [34mBattery: usbPower=1, isCharging=1, batMv=4277, batPct=100
+[2027-01-01 15:03:15.297] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 107 [DeviceTelemetry] [32mSend: air_util_tx=0.103750, channel_utilization=14.728333, battery_level=101, voltage=4.305000, uptime=107
+[2027-01-01 15:03:15.306] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 107 [DeviceTelemetry] [34mPartially randomized packet id 4231731346
+[2027-01-01 15:03:15.313] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 107 [DeviceTelemetry] [34mupdateTelemetry LOCAL
+[2027-01-01 15:03:15.321] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 107 [DeviceTelemetry] [34mNode status update: 3 online, 3 total
+[2027-01-01 15:03:15.328] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 107 [DeviceTelemetry] [32mSend packet to phone
+[2027-01-01 15:03:15.335] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 107 [32mTell client we have new packets 11
+[2027-01-01 15:03:15.343] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 107 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:15.359] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 107 [SerialConsole] [34mphone downloaded packet (id=0xfc3b1892 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=67 priority=10)
+[2027-01-01 15:03:16.078] [HOST] --- Sending DM_228B: dest=!9e765838 utf8_bytes=228 wantAck=True ---
+[2027-01-01 15:03:16.113] [COM5/dtn1] [0m[186570][W][HardwareSerial.cpp:234] _uartEventTask(): UART0 Buffer Full. Consider increasing your buffer size of your Application.
+[2027-01-01 15:03:16.162] [COM5/dtn1] [34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mPACKET FROM PHONE (id=0x64f14500 fr=0x00000000 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:16.170] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mModule 'DTNModule' wantsPacket=1
+[2027-01-01 15:03:16.238] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 186 [SerialConsole] [32mDTN: Paquete critico 1693533440 retenido en LittleFS (252 bytes). En cola: 1
+[2027-01-01 15:03:16.246] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mModule 'DTNModule' considered
+[2027-01-01 15:03:16.253] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:16.269] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mRouting sniffing (id=0x64f14500 fr=0x00000000 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:16.277] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mModule 'routing' considered
+[2027-01-01 15:03:16.284] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mlocalSend to channel 0
+[2027-01-01 15:03:16.292] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mSetting next retransmission in 10298 msecs:
+[2027-01-01 15:03:16.307] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34m (id=0x64f14500 fr=0x00000000 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:16.318] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 186 [SerialConsole] [32mPacket History - insert: Using new slot @uptime 186.767s TRACE NEW
+[2027-01-01 15:03:16.327] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mSetting next hop for packet with dest 9e765838 to 38
+[2027-01-01 15:03:16.333] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mUse PKI!
+[2027-01-01 15:03:16.340] [COM5/dtn1] [0m[31mERROR [0m| ??:??:?? 186 [SerialConsole] [31mError=7, return NAK and drop packet
+[2027-01-01 15:03:16.349] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mPartially randomized packet id 2198595190
+[2027-01-01 15:03:16.359] [COM5/dtn1] [0m[33mWARN  [0m| ??:??:?? 186 [SerialConsole] [33mAlloc an err=7,to=0xf6fbbaf4,idFrom=0x64f14500,id=0x830be676
+[2027-01-01 15:03:16.377] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mEnqueued local (id=0x830be676 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:16.384] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:16.404] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [Router] [34mRx someone rebroadcasting for us (id=0x830be676 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=1
+[2027-01-01 15:03:16.411] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [Router] [34mDidn't find pending packet
+[2027-01-01 15:03:16.421] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 186 [Router] [32mPacket History - insert: Using new slot @uptime 186.877s TRACE NEW
+[2027-01-01 15:03:16.438] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [Router] [34mhandleReceived(REMOTE) (id=0x830be676 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:16.445] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:16.456] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 186 [Router] [32mReceived routing from=0xf6fbbaf4, id=0x830be676, portnum=5, payloadlen=2
+[2027-01-01 15:03:16.472] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [Router] [34mRouting sniffing (id=0x830be676 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:16.481] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [Router] [34mReceived a NAK for 0x0, stopping retransmissions
+[2027-01-01 15:03:16.498] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [Router] [34mDelivering rx packet (id=0x830be676 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:16.505] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [Router] [34mIgnore update from self
+[2027-01-01 15:03:16.522] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [Router] [34mForwarding to phone (id=0x830be676 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:16.529] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 186 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:16.535] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 186 [32mTell client we have new packets 16
+[2027-01-01 15:03:16.542] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:16.562] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [SerialConsole] [34mphone downloaded packet (id=0x830be676 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:17.129] [HOST] sendText returned id=1693533440
+[2027-01-01 15:03:17.427] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 187 [NodeInfo] [32mSend our nodeinfo to mesh (wantReplies=0)
+[2027-01-01 15:03:17.435] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [NodeInfo] [34mcancelSending id=0x72d8da72, removed=0
+[2027-01-01 15:03:17.442] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 187 [NodeInfo] [32mSend owner !f6fbbaf4/dtn1/dtn1
+[2027-01-01 15:03:17.450] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [NodeInfo] [34mPartially randomized packet id 863132279
+[2027-01-01 15:03:17.456] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [NodeInfo] [34mIgnore update from self
+[2027-01-01 15:03:17.472] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [NodeInfo] [34mhandleReceived(LOCAL) (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 priority=64)
+[2027-01-01 15:03:17.481] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [NodeInfo] [34mNo modules interested in portnum=4, src=LOCAL
+[2027-01-01 15:03:17.491] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 187 [NodeInfo] [32mPacket History - insert: Using new slot @uptime 187.940s TRACE NEW
+[2027-01-01 15:03:17.497] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [NodeInfo] [34mExpand short PSK #1
+[2027-01-01 15:03:17.503] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [NodeInfo] [34mUse AES128 key!
+[2027-01-01 15:03:17.521] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [NodeInfo] [34menqueue for send (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0xf4 priority=64)
+[2027-01-01 15:03:17.528] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 187 [NodeInfo] [34mtxGood=10,txRelay=3,rxGood=8,rxBad=0
+[2027-01-01 15:03:17.535] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 187 [32mTell client we have new packets 17
+[2027-01-01 15:03:17.542] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 188 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:17.787] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 188 [RadioIf] [34mStarted Tx (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0xf4 priority=64)
+[2027-01-01 15:03:17.793] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 188 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:03:18.703] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 189 [RadioIf] [34mPacket TX: 927ms
+[2027-01-01 15:03:18.715] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [RadioIf] [34mCorrected frequency offset: -367.156250
+[2027-01-01 15:03:18.721] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 189 [RadioIf] [34mCompleted sending (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0xf4 priority=64)
+[2027-01-01 15:03:18.732] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [RadioIf] [34mLora RX (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 rxSNR=7 rxRSSI=-28 hopStart=3 relay=0xf4)
+[2027-01-01 15:03:18.737] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [RadioIf] [34mPacket RX: 927ms
+[2027-01-01 15:03:18.750] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 111 [Router] [32mPacket History - insert: Using new slot @uptime 111.318s TRACE NEW
+[2027-01-01 15:03:18.757] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mUse channel 0 (hash 0x8)
+[2027-01-01 15:03:18.762] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mExpand short PSK #1
+[2027-01-01 15:03:18.768] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mUse AES128 key!
+[2027-01-01 15:03:18.786] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mdecoded message (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=7 rxRSSI=-28 hopStart=3 relay=0xf4)
+[2027-01-01 15:03:18.804] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mhandleReceived(REMOTE) (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=7 rxRSSI=-28 hopStart=3 relay=0xf
+[2027-01-01 15:03:18.811] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mModule 'nodeinfo' wantsPacket=1
+[2027-01-01 15:03:18.822] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 111 [Router] [32mReceived nodeinfo from=0xf6fbbaf4, id=0x33725a77, portnum=4, payloadlen=69
+[2027-01-01 15:03:18.836] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mIncoming Pubkey:  0a 9f f6 08 70 6b 64 0f 86 75 a0 ed 2c 20 36 0e bc 48 4b ef 0d 0e 0b a2 24 a7 08 60 3c c7 ab 30
+[2027-01-01 15:03:18.836] [COM4/dtn2] 
+[2027-01-01 15:03:18.844] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 111 [Router] [32mPublic Key set for node, not updating!
+[2027-01-01 15:03:18.856] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mSaved Pubkey:  0a 9f f6 08 70 6b 64 0f 86 75 a0 ed 2c 20 36 0e bc 48 4b ef 0d 0e 0b a2 24 a7 08 60 3c c7 ab 30
+[2027-01-01 15:03:18.859] [COM4/dtn2] 
+[2027-01-01 15:03:18.867] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mUpdate changed=0 user dtn1/dtn1, id=0xf6fbbaf4, channel=0
+[2027-01-01 15:03:18.874] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mModule 'nodeinfo' considered
+[2027-01-01 15:03:18.881] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:18.898] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mRouting sniffing (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=7 rxRSSI=-28 hopStart=3 relay=0xf4)
+[2027-01-01 15:03:18.906] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 111 [Router] [32mRebroadcast received message coming from f4
+[2027-01-01 15:03:18.917] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 111 [Router] [32mPacket History - insert: Reusing slot aged 0.159s TRACE MATCHED PACKET
+[2027-01-01 15:03:18.923] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mExpand short PSK #1
+[2027-01-01 15:03:18.928] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mUse AES128 key!
+[2027-01-01 15:03:18.946] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34menqueue for send (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=7 rxRSSI=-28 hopStart=3 relay=0x
+[2027-01-01 15:03:18.954] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mtxGood=5,txRelay=1,rxGood=8,rxBad=0
+[2027-01-01 15:03:18.962] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mrx_snr found. hop_limit:2 rx_snr:7.000000
+[2027-01-01 15:03:18.970] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mrx_snr found in packet. Setting tx delay:924
+[2027-01-01 15:03:18.987] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mDelivering rx packet (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=7 rxRSSI=-28 hopStart=3 relay=0xf4)
+[2027-01-01 15:03:18.995] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mUpdate DB node 0xf6fbbaf4, rx_time=0
+[2027-01-01 15:03:19.002] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 111 [Router] [32mSort took 0 milliseconds
+[2027-01-01 15:03:19.020] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mForwarding to phone (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=7 rxRSSI=-28 hopStart=3 relay=0xf4)
+[2027-01-01 15:03:19.027] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:19.033] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 111 [32mTell client we have new packets 12
+[2027-01-01 15:03:19.040] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:19.059] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 111 [SerialConsole] [34mphone downloaded packet (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=7 rxRSSI=-28 hopStart=3 relay=0x
+[2027-01-01 15:03:19.958] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 112 [RadioIf] [34mStarted Tx (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=7 rxRSSI=-28 hopStart=3 relay=0x38 pri
+[2027-01-01 15:03:19.966] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 112 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:03:20.874] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 113 [RadioIf] [34mPacket TX: 927ms
+[2027-01-01 15:03:20.886] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 191 [RadioIf] [34mCorrected frequency offset: 464.031219
+[2027-01-01 15:03:20.892] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 113 [RadioIf] [34mCompleted sending (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=7 rxRSSI=-28 hopStart=3 relay=0
+[2027-01-01 15:03:20.903] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 191 [RadioIf] [34mLora RX (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 0, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=5.75 rxRSSI=-28 hopStart=3 relay=0x38)
+[2027-01-01 15:03:20.909] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 191 [RadioIf] [34mPacket RX: 927ms
+[2027-01-01 15:03:20.931] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 191 [Router] [34mRx someone rebroadcasting for us (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=5.75 rxRSSI=-28
+[2027-01-01 15:03:20.937] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 191 [Router] [34mDidn't find pending packet
+[2027-01-01 15:03:20.947] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 191 [Router] [32mPacket History - insert: Reusing slot aged 3.464s TRACE MATCHED PACKET
+[2027-01-01 15:03:20.965] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 191 [Router] [34mIgnore dupe incoming msg (id=0x33725a77 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=5.75 rxRSSI=-28 hopStart
+[2027-01-01 15:03:20.973] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 191 [Router] [34mcancelSending id=0x33725a77, removed=0
+[2027-01-01 15:03:20.981] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 191 [Router] [34mIncoming msg was filtered from 0xf6fbbaf4
+[2027-01-01 15:03:26.130] [HOST] --- Sending BC_233B: dest=^all utf8_bytes=233 wantAck=False ---
+[2027-01-01 15:03:26.166] [COM5/dtn1] [0m[196622][W][HardwareSerial.cpp:234] _uartEventTask(): UART0 Buffer Full. Consider increasing your buffer size of your Application.
+[2027-01-01 15:03:26.223] [COM5/dtn1] [34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mPACKET FROM PHONE (id=0x7fd55d01 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:26.239] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mhandleReceived(USER) (id=0x7fd55d01 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:26.247] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mModule 'text' wantsPacket=1
+[2027-01-01 15:03:26.265] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 196 [SerialConsole] [32mReceived text msg from=0x0, id=0x7fd55d01, msg=[RNF03-233B] Brigada 2 en Puente Viejo (-38.7421,-72.5914): 3 lesionados conscientes, 1 adulto mayor con fractu
+[2027-01-01 15:03:26.272] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mModule 'text' considered
+[2027-01-01 15:03:26.281] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mModule 'ExternalNotificationModule' wantsPacket=1
+[2027-01-01 15:03:26.291] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 196 [SerialConsole] [32mExternal Notification Module Disabled or muted
+[2027-01-01 15:03:26.299] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mModule 'ExternalNotificationModule' considered
+[2027-01-01 15:03:26.307] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mModule 'DTNModule' wantsPacket=1
+[2027-01-01 15:03:26.372] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 196 [SerialConsole] [32mDTN: Paquete critico 2144689409 retenido en LittleFS (255 bytes). En cola: 2
+[2027-01-01 15:03:26.380] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mModule 'DTNModule' considered
+[2027-01-01 15:03:26.387] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:26.402] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mRouting sniffing (id=0x7fd55d01 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:26.410] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mModule 'routing' considered
+[2027-01-01 15:03:26.421] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 196 [SerialConsole] [32mPacket History - insert: Using new slot @uptime 196.875s TRACE NEW
+[2027-01-01 15:03:26.429] [COM5/dtn1] [0m[31mERROR [0m| ??:??:?? 196 [SerialConsole] [31mError=7, return NAK and drop packet
+[2027-01-01 15:03:26.438] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mPartially randomized packet id 3645087352
+[2027-01-01 15:03:26.448] [COM5/dtn1] [0m[33mWARN  [0m| ??:??:?? 196 [SerialConsole] [33mAlloc an err=7,to=0xf6fbbaf4,idFrom=0x7fd55d01,id=0xd9439e78
+[2027-01-01 15:03:26.465] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mEnqueued local (id=0xd9439e78 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:26.473] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:26.493] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [Router] [34mRx someone rebroadcasting for us (id=0xd9439e78 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=1
+[2027-01-01 15:03:26.500] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [Router] [34mDidn't find pending packet
+[2027-01-01 15:03:26.509] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 196 [Router] [32mPacket History - insert: Using new slot @uptime 196.966s TRACE NEW
+[2027-01-01 15:03:26.527] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [Router] [34mhandleReceived(REMOTE) (id=0xd9439e78 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:26.534] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 196 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:26.544] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 196 [Router] [32mReceived routing from=0xf6fbbaf4, id=0xd9439e78, portnum=5, payloadlen=2
+[2027-01-01 15:03:26.561] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mRouting sniffing (id=0xd9439e78 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:26.570] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mReceived a NAK for 0x0, stopping retransmissions
+[2027-01-01 15:03:26.587] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mDelivering rx packet (id=0xd9439e78 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:26.593] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mIgnore update from self
+[2027-01-01 15:03:26.611] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mForwarding to phone (id=0xd9439e78 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:26.617] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:26.624] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 197 [32mTell client we have new packets 19
+[2027-01-01 15:03:26.632] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:26.649] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [SerialConsole] [34mphone downloaded packet (id=0xd9439e78 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:26.987] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 197 [DTNModule] [32mDTN: Despachando paquete 2144689409 hacia nodo 0x9e765838 (Relevo Spray - Spray 1/5)
+[2027-01-01 15:03:27.002] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [DTNModule] [34mhandleReceived(LOCAL) (id=0x7fd55d01 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:27.011] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [DTNModule] [34mNo modules interested in portnum=1, src=LOCAL
+[2027-01-01 15:03:27.019] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [DTNModule] [34mSetting next retransmission in 10380 msecs:
+[2027-01-01 15:03:27.033] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [DTNModule] [34m (id=0x7fd55d01 fr=0x00000000 to=0xffffffff, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:27.044] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 197 [DTNModule] [32mPacket History - insert: Reusing slot aged 0.619s TRACE MATCHED PACKET
+[2027-01-01 15:03:27.052] [COM5/dtn1] [0m[31mERROR [0m| ??:??:?? 197 [DTNModule] [31mError=7, return NAK and drop packet
+[2027-01-01 15:03:27.060] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [DTNModule] [34mPartially randomized packet id 4272364153
+[2027-01-01 15:03:27.069] [COM5/dtn1] [0m[33mWARN  [0m| ??:??:?? 197 [DTNModule] [33mAlloc an err=7,to=0xf6fbbaf4,idFrom=0x7fd55d01,id=0xfea71a79
+[2027-01-01 15:03:27.086] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [DTNModule] [34mEnqueued local (id=0xfea71a79 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:27.179] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 197 [32mTell client we have new packets 20
+[2027-01-01 15:03:27.181] [HOST] sendText returned id=2144689409
+[2027-01-01 15:03:27.187] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:27.207] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mRx someone rebroadcasting for us (id=0xfea71a79 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=1
+[2027-01-01 15:03:27.214] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mDidn't find pending packet
+[2027-01-01 15:03:27.224] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 197 [Router] [32mPacket History - insert: Using new slot @uptime 197.681s TRACE NEW
+[2027-01-01 15:03:27.241] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mhandleReceived(REMOTE) (id=0xfea71a79 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:27.248] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:27.259] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 197 [Router] [32mReceived routing from=0xf6fbbaf4, id=0xfea71a79, portnum=5, payloadlen=2
+[2027-01-01 15:03:27.276] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mRouting sniffing (id=0xfea71a79 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:27.284] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mReceived a NAK for 0x0, stopping retransmissions
+[2027-01-01 15:03:27.301] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mDelivering rx packet (id=0xfea71a79 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:27.308] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mIgnore update from self
+[2027-01-01 15:03:27.325] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mForwarding to phone (id=0xfea71a79 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:27.332] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:27.338] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 197 [32mTell client we have new packets 21
+[2027-01-01 15:03:27.346] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:27.364] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 197 [SerialConsole] [34mphone downloaded packet (id=0xfea71a79 fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=7fd55d01 priority=120)
+[2027-01-01 15:03:30.952] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 123 [Power] [34mBattery: usbPower=1, isCharging=1, batMv=4293, batPct=100
+[2027-01-01 15:03:35.764] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 128 [NodeInfo] [32mSend our nodeinfo to mesh (wantReplies=0)
+[2027-01-01 15:03:35.771] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [NodeInfo] [34mcancelSending id=0xa06a5c8f, removed=0
+[2027-01-01 15:03:35.778] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 128 [NodeInfo] [32mSend owner !9e765838/dtn2/dtn2
+[2027-01-01 15:03:35.786] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [NodeInfo] [34mPartially randomized packet id 3720522899
+[2027-01-01 15:03:35.792] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [NodeInfo] [34mIgnore update from self
+[2027-01-01 15:03:35.808] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [NodeInfo] [34mhandleReceived(LOCAL) (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 priority=64)
+[2027-01-01 15:03:35.817] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [NodeInfo] [34mNo modules interested in portnum=4, src=LOCAL
+[2027-01-01 15:03:35.827] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 128 [NodeInfo] [32mPacket History - insert: Using new slot @uptime 128.385s TRACE NEW
+[2027-01-01 15:03:35.833] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [NodeInfo] [34mExpand short PSK #1
+[2027-01-01 15:03:35.839] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [NodeInfo] [34mUse AES128 key!
+[2027-01-01 15:03:35.857] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [NodeInfo] [34menqueue for send (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0x38 priority=64)
+[2027-01-01 15:03:35.864] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [NodeInfo] [34mtxGood=6,txRelay=2,rxGood=8,rxBad=0
+[2027-01-01 15:03:35.870] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 128 [32mTell client we have new packets 13
+[2027-01-01 15:03:35.877] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:35.982] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [RadioIf] [34mIgnore false preamble detection
+[2027-01-01 15:03:36.041] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [RadioIf] [34mStarted Tx (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0x38 priority=64)
+[2027-01-01 15:03:36.049] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 128 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:03:36.958] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 129 [RadioIf] [34mPacket TX: 927ms
+[2027-01-01 15:03:36.969] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [RadioIf] [34mCorrected frequency offset: 452.406219
+[2027-01-01 15:03:36.976] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 129 [RadioIf] [34mCompleted sending (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0x38 priority=64)
+[2027-01-01 15:03:36.987] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [RadioIf] [34mLora RX (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay=0x38)
+[2027-01-01 15:03:36.993] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [RadioIf] [34mPacket RX: 927ms
+[2027-01-01 15:03:37.006] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 207 [Router] [32mPacket History - insert: Using new slot @uptime 207.464s TRACE NEW
+[2027-01-01 15:03:37.012] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mUse channel 0 (hash 0x8)
+[2027-01-01 15:03:37.018] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mExpand short PSK #1
+[2027-01-01 15:03:37.024] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mUse AES128 key!
+[2027-01-01 15:03:37.042] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mdecoded message (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay=0x38)
+[2027-01-01 15:03:37.060] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mhandleReceived(REMOTE) (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay=0
+[2027-01-01 15:03:37.067] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mModule 'nodeinfo' wantsPacket=1
+[2027-01-01 15:03:37.077] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 207 [Router] [32mReceived nodeinfo from=0x9e765838, id=0xddc2ac93, portnum=4, payloadlen=69
+[2027-01-01 15:03:37.091] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mIncoming Pubkey:  d6 a3 86 83 ad c4 5f 8c 4e da b6 17 30 2b 65 15 ea b1 a3 14 17 80 94 6c 57 7a c6 f7 4f 9a 22 42
+[2027-01-01 15:03:37.092] [COM5/dtn1] 
+[2027-01-01 15:03:37.099] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 207 [Router] [32mPublic Key set for node, not updating!
+[2027-01-01 15:03:37.113] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mSaved Pubkey:  d6 a3 86 83 ad c4 5f 8c 4e da b6 17 30 2b 65 15 ea b1 a3 14 17 80 94 6c 57 7a c6 f7 4f 9a 22 42
+[2027-01-01 15:03:37.113] [COM5/dtn1] 
+[2027-01-01 15:03:37.123] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mUpdate changed=0 user dtn2/dtn2, id=0x9e765838, channel=0
+[2027-01-01 15:03:37.129] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mModule 'nodeinfo' considered
+[2027-01-01 15:03:37.136] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:37.154] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mRouting sniffing (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay=0x38)
+[2027-01-01 15:03:37.162] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 207 [Router] [32mRebroadcast received message coming from 38
+[2027-01-01 15:03:37.173] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 207 [Router] [32mPacket History - insert: Reusing slot aged 0.159s TRACE MATCHED PACKET
+[2027-01-01 15:03:37.179] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mExpand short PSK #1
+[2027-01-01 15:03:37.184] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mUse AES128 key!
+[2027-01-01 15:03:37.202] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34menqueue for send (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay=
+[2027-01-01 15:03:37.210] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mtxGood=11,txRelay=3,rxGood=10,rxBad=0
+[2027-01-01 15:03:37.218] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mrx_snr found. hop_limit:2 rx_snr:5.500000
+[2027-01-01 15:03:37.226] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mrx_snr found in packet. Setting tx delay:2828
+[2027-01-01 15:03:37.244] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mDelivering rx packet (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay=0x3
+[2027-01-01 15:03:37.252] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mUpdate DB node 0x9e765838, rx_time=0
+[2027-01-01 15:03:37.258] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 207 [Router] [32mSort took 0 milliseconds
+[2027-01-01 15:03:37.275] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mForwarding to phone (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay=0x38
+[2027-01-01 15:03:37.283] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:37.290] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 207 [32mTell client we have new packets 22
+[2027-01-01 15:03:37.297] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:37.315] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [SerialConsole] [34mphone downloaded packet (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay=
+[2027-01-01 15:03:37.483] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 207 [DTNModule] [32mDTN: Despachando paquete 1693533440 hacia nodo 0x9e765838 (Destino Final - Spray 1/5)
+[2027-01-01 15:03:37.492] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [DTNModule] [34mNo modules interested in portnum=1, src=LOCAL
+[2027-01-01 15:03:37.498] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [DTNModule] [34mlocalSend to channel 0
+[2027-01-01 15:03:37.507] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [DTNModule] [34mSetting next retransmission in 10298 msecs:
+[2027-01-01 15:03:37.521] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [DTNModule] [34m (id=0x64f14500 fr=0x00000000 to=0x9e765838, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:03:37.532] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 207 [DTNModule] [32mPacket History - insert: Reusing slot aged 21.219s TRACE MATCHED PACKET
+[2027-01-01 15:03:37.541] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 207 [DTNModule] [34mSetting next hop for packet with dest 9e765838 to 38
+[2027-01-01 15:03:37.546] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [DTNModule] [34mUse PKI!
+[2027-01-01 15:03:37.553] [COM5/dtn1] [0m[31mERROR [0m| ??:??:?? 208 [DTNModule] [31mError=7, return NAK and drop packet
+[2027-01-01 15:03:37.562] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [DTNModule] [34mPartially randomized packet id 505059962
+[2027-01-01 15:03:37.572] [COM5/dtn1] [0m[33mWARN  [0m| ??:??:?? 208 [DTNModule] [33mAlloc an err=7,to=0xf6fbbaf4,idFrom=0x64f14500,id=0x1e1a9a7a
+[2027-01-01 15:03:37.588] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [DTNModule] [34mEnqueued local (id=0x1e1a9a7a fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:37.603] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 208 [DTNModule] [32mDTN: Intento de entrega directa enviado para paquete 1693533440. Esperando ACK para finalizar custodia.
+[2027-01-01 15:03:37.609] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 208 [32mTell client we have new packets 23
+[2027-01-01 15:03:37.616] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:37.636] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [Router] [34mRx someone rebroadcasting for us (id=0x1e1a9a7a fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=1
+[2027-01-01 15:03:37.643] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [Router] [34mDidn't find pending packet
+[2027-01-01 15:03:37.653] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 208 [Router] [32mPacket History - insert: Using new slot @uptime 208.110s TRACE NEW
+[2027-01-01 15:03:37.670] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [Router] [34mhandleReceived(REMOTE) (id=0x1e1a9a7a fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:37.677] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:03:37.688] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 208 [Router] [32mReceived routing from=0xf6fbbaf4, id=0x1e1a9a7a, portnum=5, payloadlen=2
+[2027-01-01 15:03:37.705] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [Router] [34mRouting sniffing (id=0x1e1a9a7a fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:37.713] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [Router] [34mReceived a NAK for 0x0, stopping retransmissions
+[2027-01-01 15:03:37.731] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [Router] [34mDelivering rx packet (id=0x1e1a9a7a fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:37.737] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [Router] [34mIgnore update from self
+[2027-01-01 15:03:37.754] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [Router] [34mForwarding to phone (id=0x1e1a9a7a fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:37.761] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [Router] [34mModule 'routing' considered
+[2027-01-01 15:03:37.768] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 208 [32mTell client we have new packets 24
+[2027-01-01 15:03:37.775] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:03:37.793] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 208 [SerialConsole] [34mphone downloaded packet (id=0x1e1a9a7a fr=0xf6fbbaf4 to=0xf6fbbaf4, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=64f14500 priority=120)
+[2027-01-01 15:03:40.111] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 210 [RadioIf] [34mStarted Tx (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay=0xf4 p
+[2027-01-01 15:03:40.118] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 210 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:03:40.182] [HOST] === Closing interfaces ===
+[2027-01-01 15:03:40.423] [COM5/dtn1] [0m[32mINFO  [0m| ??:??:?? 210 [SerialConsole] [32mDisconnect from phone
+[2027-01-01 15:03:40.429] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 210 [SerialConsole] [34mPhoneAPI::close()
+[2027-01-01 15:03:41.026] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 211 [RadioIf] [34mPacket TX: 927ms
+[2027-01-01 15:03:41.038] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 133 [RadioIf] [34mCorrected frequency offset: -353.593750
+[2027-01-01 15:03:41.044] [COM5/dtn1] [0m[34mDEBUG [0m| ??:??:?? 211 [RadioIf] [34mCompleted sending (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=5.5 rxRSSI=-28 hopStart=3 relay
+[2027-01-01 15:03:41.056] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 133 [RadioIf] [34mLora RX (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=6.75 rxRSSI=-29 hopStart=3 relay=0xf4)
+[2027-01-01 15:03:41.062] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 133 [RadioIf] [34mPacket RX: 927ms
+[2027-01-01 15:03:41.083] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 133 [Router] [34mRx someone rebroadcasting for us (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=6.75 rxRSSI=-29
+[2027-01-01 15:03:41.089] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 133 [Router] [34mDidn't find pending packet
+[2027-01-01 15:03:41.100] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 133 [Router] [32mPacket History - insert: Reusing slot aged 5.281s TRACE MATCHED PACKET
+[2027-01-01 15:03:41.118] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 133 [Router] [34mIgnore dupe incoming msg (id=0xddc2ac93 fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=6.75 rxRSSI=-29 hopStart
+[2027-01-01 15:03:41.125] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 133 [Router] [34mcancelSending id=0xddc2ac93, removed=0
+[2027-01-01 15:03:41.133] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 133 [Router] [34mIncoming msg was filtered from 0x9e765838
+[2027-01-01 15:03:41.795] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 134 [SerialConsole] [32mDisconnect from phone
+[2027-01-01 15:03:41.802] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 134 [SerialConsole] [34mPhoneAPI::close()

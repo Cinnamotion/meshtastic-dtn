@@ -1,0 +1,445 @@
+[2027-01-01 15:17:31.997] [HOST] === SPRAY PERSISTENCE TEST: Sending 1 DM from dtn2 (COM4) -> offline dtn3 (!9e765a6c) ===
+[2027-01-01 15:17:33.460] [COM4/dtn2] [32mINFO  [0m| ??:??:?? 48 [SerialConsole] [32mClient wants config, nonce=474897976
+[2027-01-01 15:17:33.844] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mGot zu files in manifest
+[2027-01-01 15:17:33.851] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 48 [SerialConsole] [32mStart API client config millis=48875
+[2027-01-01 15:17:33.858] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mFromRadio=STATE_SEND_MY_INFO
+[2027-01-01 15:17:33.870] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 48 [SerialConsole] [32mgetFromRadio=STATE_SEND_UIDATA
+[2027-01-01 15:17:33.879] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mSend My NodeInfo
+[2027-01-01 15:17:33.894] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mSend device metadata
+[2027-01-01 15:17:33.912] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mSend channels 8
+[2027-01-01 15:17:33.920] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mSend config: device
+[2027-01-01 15:17:33.927] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mSend config: position
+[2027-01-01 15:17:33.936] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mSend config: power
+[2027-01-01 15:17:33.944] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mSend config: network
+[2027-01-01 15:17:33.954] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mSend config: display
+[2027-01-01 15:17:33.961] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 48 [SerialConsole] [34mSend config: lora
+[2027-01-01 15:17:33.970] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend config: bluetooth
+[2027-01-01 15:17:33.979] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend config: security
+[2027-01-01 15:17:33.993] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend config: sessionkey
+[2027-01-01 15:17:34.002] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: mqtt
+[2027-01-01 15:17:34.013] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: serial
+[2027-01-01 15:17:34.023] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: ext notification
+[2027-01-01 15:17:34.030] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: store forward
+[2027-01-01 15:17:34.039] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: range test
+[2027-01-01 15:17:34.047] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: telemetry
+[2027-01-01 15:17:34.056] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: canned message
+[2027-01-01 15:17:34.064] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: audio
+[2027-01-01 15:17:34.073] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: remote hardware
+[2027-01-01 15:17:34.081] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: neighbor info
+[2027-01-01 15:17:34.090] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: ambient lighting
+[2027-01-01 15:17:34.099] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: detection sensor
+[2027-01-01 15:17:34.108] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mSend module config: paxcounter
+[2027-01-01 15:17:34.116] [COM4/dtn2] [0m[31mERROR [0m| ??:??:?? 49 [SerialConsole] [31mUnknown module config type 14
+[2027-01-01 15:17:34.125] [COM4/dtn2] [0m[31mERROR [0m| ??:??:?? 49 [SerialConsole] [31mUnknown module config type 15
+[2027-01-01 15:17:34.132] [COM4/dtn2] [0m[31mERROR [0m| ??:??:?? 49 [SerialConsole] [31mUnknown module config type 16
+[2027-01-01 15:17:34.140] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mnodeinfo: 2/3
+[2027-01-01 15:17:34.164] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mDone sending 3 of 3 nodeinfos millis=49192
+[2027-01-01 15:17:34.173] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:17:34.180] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFile: /prefs/channels.proto (57) bytes
+[2027-01-01 15:17:34.191] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:17:34.198] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFile: /prefs/config.proto (174) bytes
+[2027-01-01 15:17:34.209] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:17:34.217] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFile: /prefs/device.proto (123) bytes
+[2027-01-01 15:17:34.228] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:17:34.236] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFile: /prefs/module.proto (101) bytes
+[2027-01-01 15:17:34.246] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:17:34.254] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFile: /prefs/nodes.proto (640) bytes
+[2027-01-01 15:17:34.264] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:17:34.273] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFile: /prefs/transmit_history.dat (13) bytes
+[2027-01-01 15:17:34.284] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_FILEMANIFEST
+[2027-01-01 15:17:34.291] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 49 [SerialConsole] [32mConfig Send Complete millis=49316
+[2027-01-01 15:17:35.346] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:17:35.348] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:17:35.349] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:17:35.351] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mphone downloaded packet (id=0x3ae34e06 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=6.25 rxRSSI=-15 hopStart=3 relay
+[2027-01-01 15:17:35.352] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mGot client heartbeat
+[2027-01-01 15:17:35.353] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 49 [SerialConsole] [34mFromRadio=STATE_SEND_QUEUE_STATUS, numbytes=6
+[2027-01-01 15:17:36.498] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mPACKET FROM PHONE (id=0x357e0ed0 fr=0x00000000 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:17:36.505] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mModule 'DTNModule' wantsPacket=1
+[2027-01-01 15:17:36.568] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 51 [SerialConsole] [32mDTN: Paquete critico 897453776 retenido en LittleFS (94 bytes). En cola: 1
+[2027-01-01 15:17:36.576] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mModule 'DTNModule' considered
+[2027-01-01 15:17:36.583] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:17:36.598] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mRouting sniffing (id=0x357e0ed0 fr=0x00000000 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:17:36.605] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mModule 'routing' considered
+[2027-01-01 15:17:36.613] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mlocalSend to channel 0
+[2027-01-01 15:17:36.620] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mSetting next retransmission in 7922 msecs:
+[2027-01-01 15:17:36.635] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34m (id=0x357e0ed0 fr=0x00000000 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:17:36.645] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 51 [SerialConsole] [32mPacket History - insert: Using new slot @uptime 51.663s TRACE NEW
+[2027-01-01 15:17:36.654] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mSetting next hop for packet with dest 9e765a6c to 6c
+[2027-01-01 15:17:36.660] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mUse PKI!
+[2027-01-01 15:17:36.667] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mRandom nonce value: 1481765933
+[2027-01-01 15:17:36.762] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mAttempt encrypt with nonce:  d0 0e 7e 35 2d f4 51 58 38 58 76 9e 00
+[2027-01-01 15:17:36.774] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mAttempt encrypt with shared_key starting with:  56 16 31 da 63 09 5a 26
+[2027-01-01 15:17:36.793] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34menqueue for send (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 pr
+[2027-01-01 15:17:36.800] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mtxGood=2,txRelay=1,rxGood=2,rxBad=0
+[2027-01-01 15:17:36.807] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:17:36.815] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 51 [32mTell client we have new packets 4
+[2027-01-01 15:17:36.955] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [RadioIf] [34mStarted Tx (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 priority
+[2027-01-01 15:17:36.962] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 51 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:17:37.150] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 52 [DTNModule] [32mDTN: Despachando paquete 897453776 hacia nodo 0xf6fbbaf4 (Relevo Spray - Spray 1/5)
+[2027-01-01 15:17:37.159] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34mNo modules interested in portnum=1, src=LOCAL
+[2027-01-01 15:17:37.165] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34mlocalSend to channel 0
+[2027-01-01 15:17:37.173] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34mSetting next retransmission in 7922 msecs:
+[2027-01-01 15:17:37.188] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34m (id=0x357e0ed0 fr=0x00000000 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:17:37.198] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 52 [DTNModule] [32mPacket History - insert: Reusing slot aged 0.557s TRACE MATCHED PACKET
+[2027-01-01 15:17:37.207] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34mSetting next hop for packet with dest 9e765a6c to 6c
+[2027-01-01 15:17:37.212] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34mUse PKI!
+[2027-01-01 15:17:37.219] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34mRandom nonce value: 1085377743
+[2027-01-01 15:17:37.308] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34mAttempt encrypt with nonce:  d0 0e 7e 35 cf 8c b1 40 38 58 76 9e 00
+[2027-01-01 15:17:37.320] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34mAttempt encrypt with shared_key starting with:  56 16 31 da 63 09 5a 26
+[2027-01-01 15:17:37.339] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34menqueue for send (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 pr
+[2027-01-01 15:17:37.346] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [DTNModule] [34mtxGood=2,txRelay=1,rxGood=2,rxBad=0
+[2027-01-01 15:17:37.447] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 52 [32mTell client we have new packets 5
+[2027-01-01 15:17:37.455] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 52 [SerialConsole] [34mFromRadio=STATE_SEND_PACKETS
+[2027-01-01 15:17:37.472] [COM4/dtn2] [0m[33mWARN  [0m| ??:??:?? 52 [RadioIf] [33mCan not send yet, busyTx
+[2027-01-01 15:17:37.474] [HOST] Sent packet id=897453776 to offline dtn3; waiting for Spray 1/5 toward dtn1 (0xf6fbbaf4)...
+[2027-01-01 15:17:37.671] [COM4/dtn2] [0m[33mWARN  [0m| ??:??:?? 52 [RadioIf] [33mCan not send yet, busyTx
+[2027-01-01 15:17:37.843] [COM4/dtn2] [0m[33mWARN  [0m| ??:??:?? 52 [RadioIf] [33mCan not send yet, busyTx
+[2027-01-01 15:17:37.931] [COM4/dtn2] [0m[33mWARN  [0m| ??:??:?? 52 [RadioIf] [33mCan not send yet, busyTx
+[2027-01-01 15:17:37.992] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 53 [RadioIf] [34mPacket TX: 1050ms
+[2027-01-01 15:17:38.011] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 53 [RadioIf] [34mCompleted sending (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 p
+[2027-01-01 15:17:38.249] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 53 [RadioIf] [34mStarted Tx (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 priority
+[2027-01-01 15:17:38.256] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 53 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:17:39.288] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 54 [RadioIf] [34mPacket TX: 1050ms
+[2027-01-01 15:17:39.305] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 54 [RadioIf] [34mCompleted sending (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 p
+[2027-01-01 15:17:40.708] [COM4/dtn2] [0m[32mINFO  [0m| ??:??:?? 55 [SerialConsole] [32mDisconnect from phone
+[2027-01-01 15:17:40.714] [COM4/dtn2] [0m[34mDEBUG [0m| ??:??:?? 55 [SerialConsole] [34mPhoneAPI::close()
+[2027-01-01 15:17:41.734] [HOST] Stage 1 closed. Spray events so far: 1
+
+[2027-01-01 15:23:31.868] [HOST] === READY FOR PHYSICAL USB-C CUT #1 ON COM4 (dtn2), expecting 'Spray 2/5' ===
+[2027-01-01 15:24:10.464] [HOST] --- COM4 (dtn2) disconnected: physical USB-C cut #1! ---
+[2027-01-01 15:24:18.108] [HOST] --- COM4 (dtn2) reconnected after cut #1: capturing cold boot (raw 115200) ---
+[2027-01-01 15:24:18.813] [COM4/dtn2-BOOT1] E (382) esp_core_dump_flash: No core dump partition found!
+[2027-01-01 15:24:18.819] [COM4/dtn2-BOOT1] E (382) esp_core_dump_flash: No core dump partition found!
+[2027-01-01 15:24:18.826] [COM4/dtn2-BOOT1] �� @[32mINFO  [0m| ??:??:?? 0 [32m
+[2027-01-01 15:24:18.828] [COM4/dtn2-BOOT1] //\ E S H T /\ S T / C
+[2027-01-01 15:24:18.836] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 0 [32mBooted, wake cause 0 (boot count 1), reset_reason=reset
+[2027-01-01 15:24:18.920] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mFilesystem files (28672/1572864 Bytes):
+[2027-01-01 15:24:18.935] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34m /dtn_s3_897453776_2.bin (94 Bytes)
+[2027-01-01 15:24:19.012] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34m /prefs/channels.proto (57 Bytes)
+[2027-01-01 15:24:19.042] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34m /prefs/config.proto (174 Bytes)
+[2027-01-01 15:24:19.065] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34m /prefs/device.proto (123 Bytes)
+[2027-01-01 15:24:19.095] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34m /prefs/module.proto (101 Bytes)
+[2027-01-01 15:24:19.122] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34m /prefs/nodes.proto (640 Bytes)
+[2027-01-01 15:24:19.141] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34m /prefs/transmit_history.dat (13 Bytes)
+[2027-01-01 15:24:19.150] [COM4/dtn2-BOOT1] [0m[   710][I][esp32-hal-i2c.c:75] i2cInit(): Initialising I2C Master: sda=41 scl=42 freq=100000
+[2027-01-01 15:24:19.157] [COM4/dtn2-BOOT1] [32mINFO  [0m| ??:??:?? 0 [32mStarting Bus with (SDA) 17 and (SCL) 18:
+[2027-01-01 15:24:19.165] [COM4/dtn2-BOOT1] [0m[   726][I][esp32-hal-i2c.c:75] i2cInit(): Initialising I2C Master: sda=17 scl=18 freq=100000
+[2027-01-01 15:24:19.173] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 0 [34mPower::max17048Init lipo sensor is not ready yet
+[2027-01-01 15:24:19.180] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mUse analog input 1 for battery level
+[2027-01-01 15:24:19.191] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 0 [32mADC config based on Two Point values and fitting curve coefficients stored in eFuse
+[2027-01-01 15:24:19.195] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 0 [32mScan for i2c devices
+[2027-01-01 15:24:19.202] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mScan for I2C devices on port 2
+[2027-01-01 15:24:19.213] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mScan for I2C devices on port 1
+[2027-01-01 15:24:19.222] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34m0x2 subtype probed in 2 tries
+[2027-01-01 15:24:19.230] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 0 [32m1 I2C devices found
+[2027-01-01 15:24:19.235] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34macc_info = 0
+[2027-01-01 15:24:19.239] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mmag_info = 0
+[2027-01-01 15:24:19.247] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 0 [32mS:B:43,2.7.26.325153c,heltec-v3-dtn,meshtastic/firmware
+[2027-01-01 15:24:19.252] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 0 [32mBuild timestamp: 1792983600
+[2027-01-01 15:24:19.258] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mTotal heap: 253120
+[2027-01-01 15:24:19.262] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mFree heap: 206256
+[2027-01-01 15:24:19.267] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mTotal PSRAM: 0
+[2027-01-01 15:24:19.271] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mFree PSRAM: 0
+[2027-01-01 15:24:19.281] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mNVS: UsedEntries 101, FreeEntries 529, AllEntries 630, NameSpaces 5
+[2027-01-01 15:24:19.287] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mSetup Preferences in Flash Storage
+[2027-01-01 15:24:19.293] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 0 [34mNumber of Device Reboots: 183
+[2027-01-01 15:24:19.300] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 0 [32mesp_ota_get_partition_description failed
+[2027-01-01 15:24:19.306] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 0 [32mMeshtasticOTA firmware not available
+[2027-01-01 15:24:19.503] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 1 [34mSwitch RTC Source to 32.768kHz succeeded, using 32k XTAL
+[2027-01-01 15:24:19.713] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:20.111] [COM4/dtn2-BOOT1] [32mINFO  [0m| ??:??:?? 1 [32mInit NodeDB
+[2027-01-01 15:24:20.122] [COM4/dtn2-BOOT1] [0m[  1687][E][vfs_api.cpp:105] open(): /littlefs/static/static does not exist, no permits for creation
+[2027-01-01 15:24:20.142] [COM4/dtn2-BOOT1] [  1707][E][vfs_api.cpp:105] open(): /littlefs/prefs/db.proto does not exist, no permits for creation
+[2027-01-01 15:24:20.186] [COM4/dtn2-BOOT1] [32mINFO  [0m| ??:??:?? 1 [32mLoad /prefs/nodes.proto
+[2027-01-01 15:24:20.213] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoaded /prefs/nodes.proto successfully
+[2027-01-01 15:24:20.222] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoaded saved nodedatabase version 24, with nodes count: 3
+[2027-01-01 15:24:20.259] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoad /prefs/device.proto
+[2027-01-01 15:24:20.276] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoaded /prefs/device.proto successfully
+[2027-01-01 15:24:20.283] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoaded saved devicestate version 24
+[2027-01-01 15:24:20.318] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoad /prefs/config.proto
+[2027-01-01 15:24:20.338] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoaded /prefs/config.proto successfully
+[2027-01-01 15:24:20.345] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoaded saved config version 24
+[2027-01-01 15:24:20.382] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoad /prefs/module.proto
+[2027-01-01 15:24:20.400] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoaded /prefs/module.proto successfully
+[2027-01-01 15:24:20.407] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 1 [32mLoaded saved moduleConfig version 24
+[2027-01-01 15:24:20.443] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mLoad /prefs/channels.proto
+[2027-01-01 15:24:20.464] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mLoaded /prefs/channels.proto successfully
+[2027-01-01 15:24:20.470] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mLoaded saved channelFile version 24
+[2027-01-01 15:24:20.479] [COM4/dtn2-BOOT1] [0m[  2044][E][vfs_api.cpp:105] open(): /littlefs/prefs/uiconfig.proto does not exist, no permits for creation
+[2027-01-01 15:24:20.486] [COM4/dtn2-BOOT1] [31mERROR [0m| ??:??:?? 2 [31mCould not open / read /prefs/uiconfig.proto
+[2027-01-01 15:24:20.493] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mcleanupMeshDB purged 0 entries
+[2027-01-01 15:24:20.499] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mUse nodenum 0x9e765838
+[2027-01-01 15:24:20.567] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mNumber of Device Reboots: 183
+[2027-01-01 15:24:20.572] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mExpand short PSK #1
+[2027-01-01 15:24:20.577] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mWanted region 6, using ANZ
+[2027-01-01 15:24:20.585] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mCoerce telemetry to role-aware minimum on defaults
+[2027-01-01 15:24:20.598] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mCoerce position broadcasts to role-aware minimum and smart broadcast min of 5 minutes on defaults
+[2027-01-01 15:24:20.602] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mSort took 0 milliseconds
+[2027-01-01 15:24:20.608] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mSave to disk 4
+[2027-01-01 15:24:20.640] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mOpening /prefs/device.proto, fullAtomic=1
+[2027-01-01 15:24:20.668] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mSave /prefs/device.proto
+[2027-01-01 15:24:20.847] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mTransmitHistory: loaded 1 entries from disk
+[2027-01-01 15:24:20.855] [COM4/dtn2-BOOT1] [0m[33mWARN  [0m| ??:??:?? 2 [33mPacket History - Invalid size -1, using default 400
+[2027-01-01 15:24:20.862] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mSPI.begin(SCK=9, MISO=11, MOSI=10, NSS=8)
+[2027-01-01 15:24:20.870] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mSetting screen RGB color to default: (255,255,128)
+[2027-01-01 15:24:20.879] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mUse compiled/slipstreamed tzplaceholder
+[2027-01-01 15:24:20.887] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mSet Timezone to CLT4CLST,M9.1.0/0,M4.1.0/0
+[2027-01-01 15:24:20.893] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mSeed time from system clock: 2
+[2027-01-01 15:24:20.898] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mStart multicast thread
+[2027-01-01 15:24:20.915] [COM4/dtn2-BOOT1] [0m[  2479][E][vfs_api.cpp:105] open(): /littlefs/prefs/cannedConf.proto does not exist, no permits for creation
+[2027-01-01 15:24:20.923] [COM4/dtn2-BOOT1] [31mERROR [0m| ??:??:?? 2 [31mCould not open / read /prefs/cannedConf.proto
+[2027-01-01 15:24:20.928] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mCannedMessageModule is enabled
+[2027-01-01 15:24:20.934] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mExternal Notification Module Disabled
+[2027-01-01 15:24:20.942] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mInit DTN Module (Spray and Wait & Passive Discovery)
+[2027-01-01 15:24:20.948] [COM4/dtn2-BOOT1] [0m[  2514][W][LittleFS.cpp:77] begin(): LittleFS Already Mounted!
+[2027-01-01 15:24:20.955] [COM4/dtn2-BOOT1] [32mINFO  [0m| ??:??:?? 2 [32mDTN: LittleFS inicializado correctamente.
+[2027-01-01 15:24:20.963] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mDTN: Cargando indice de mensajes retenidos desde Flash...
+[2027-01-01 15:24:21.171] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:21.261] [COM4/dtn2-BOOT1] [32mINFO  [0m| ??:??:?? 2 [32mDTN: Indice cargado con 1 mensajes retenidos.
+[2027-01-01 15:24:21.266] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mRescan for I2C keyboard
+[2027-01-01 15:24:21.272] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan for I2C devices on port 2
+[2027-01-01 15:24:21.277] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan address 0x1f
+[2027-01-01 15:24:21.282] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan address 0x34
+[2027-01-01 15:24:21.288] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan address 0x55
+[2027-01-01 15:24:21.293] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan address 0x5a
+[2027-01-01 15:24:21.296] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan address 0x5f
+[2027-01-01 15:24:21.302] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan for I2C devices on port 1
+[2027-01-01 15:24:21.307] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan address 0x1f
+[2027-01-01 15:24:21.312] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan address 0x34
+[2027-01-01 15:24:21.317] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan address 0x55
+[2027-01-01 15:24:21.322] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan address 0x5a
+[2027-01-01 15:24:21.327] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mScan address 0x5f
+[2027-01-01 15:24:21.344] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mApplied screen brightness: 153
+[2027-01-01 15:24:21.348] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mTurn on screen
+[2027-01-01 15:24:21.372] [COM4/dtn2-BOOT1] [0m[  2936][E][vfs_api.cpp:105] open(): /littlefs/Messages_default.msgs does not exist, no permits for creation
+[2027-01-01 15:24:21.378] [COM4/dtn2-BOOT1] [32mINFO  [0m| ??:??:?? 2 [32mMessageStore loaded from flash
+[2027-01-01 15:24:21.383] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mwaypoint wants a UI Frame
+[2027-01-01 15:24:21.390] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mtraceroute wants a UI Frame
+[2027-01-01 15:24:21.394] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mcanned wants a UI Frame
+[2027-01-01 15:24:21.402] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mSX126xInterface(cs=8, irq=14, rst=12, busy=13)
+[2027-01-01 15:24:21.412] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 2 [34mSX126X_DIO3_TCXO_VOLTAGE defined, using DIO3 as TCXO reference voltage at 1.800000 V
+[2027-01-01 15:24:21.418] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mStart meshradio init
+[2027-01-01 15:24:21.426] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mRadio freq=919.875, config.lora.frequency_offset=0.000
+[2027-01-01 15:24:21.434] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 2 [32mSet radio: region=ANZ, name=LongFast, config=0, ch=19, power=30
+[2027-01-01 15:24:21.445] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mmyRegion->freqStart -> myRegion->freqEnd: 915.000000 -> 928.000000 (13.000000 MHz)
+[2027-01-01 15:24:21.451] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mnumChannels: 52 x 250.000kHz
+[2027-01-01 15:24:21.455] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mchannel_num: 20
+[2027-01-01 15:24:21.461] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mfrequency: 919.875000
+[2027-01-01 15:24:21.468] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mSlot time: 28 msec, preamble time: 131 msec
+[2027-01-01 15:24:21.473] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mFinal Tx power: 22 dBm
+[2027-01-01 15:24:21.513] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mSX126x init result 0
+[2027-01-01 15:24:21.519] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mFrequency set to 919.875000
+[2027-01-01 15:24:21.525] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mBandwidth set to 250.000000
+[2027-01-01 15:24:21.531] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mPower output set to 22
+[2027-01-01 15:24:21.536] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 3 [34mCurrent limit set to 140.000000
+[2027-01-01 15:24:21.542] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 3 [34mCurrent limit set result 0
+[2027-01-01 15:24:21.548] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 3 [34mSet DIO2 as RF switch, result: 0
+[2027-01-01 15:24:21.556] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 3 [34mSX126X_RXEN not defined, defaulting to RADIOLIB_NC
+[2027-01-01 15:24:21.562] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 3 [34mSX126X_TXEN not defined, defaulting to RADIOLIB_NC
+[2027-01-01 15:24:21.572] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 3 [34mUse MCU pin -1 as RXEN and pin -1 as TXEN to control RF switching
+[2027-01-01 15:24:21.579] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mSet RX gain to boosted mode; result: 0
+[2027-01-01 15:24:21.587] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mApplied SX1262 register 0x8B5 patch for RX improvement
+[2027-01-01 15:24:21.594] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mSX1262 init success
+[2027-01-01 15:24:21.599] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mNot using WIFI
+[2027-01-01 15:24:21.606] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 3 [34mLoRA bitrate = 116.967873 bytes / sec
+[2027-01-01 15:24:21.612] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [32mPowerFSM init, USB power=1
+[2027-01-01 15:24:21.621] [COM4/dtn2-BOOT1] [0m[  3179][D][esp32-hal-cpu.c:244] setCpuFrequencyMhz(): PLL: 480 / 6 = 80 Mhz, APB: 80000000 Hz
+[2027-01-01 15:24:21.625] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 3 [34mFree heap  :  135428 bytes
+[2027-01-01 15:24:21.631] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 3 [34mFree PSRAM :       0 bytes
+[2027-01-01 15:24:21.638] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 3 [34mNode status update: 3 online, 3 total
+[2027-01-01 15:24:21.648] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 3 [Power] [32mPower: battery hardware detected
+[2027-01-01 15:24:21.857] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:24.679] [COM4/dtn2-BOOT1] [32mINFO  [0m| ??:??:?? 6 [PowerFSM] [32mInit the NimBLE bluetooth module
+[2027-01-01 15:24:24.892] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:25.901] [COM4/dtn2-BOOT1] [32mINFO  [0m| ??:??:?? 7 [NodeInfo] [32mSend our nodeinfo to mesh (wantReplies=0)
+[2027-01-01 15:24:25.908] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 7 [NodeInfo] [32mSend owner !9e765838/dtn2/dtn2
+[2027-01-01 15:24:26.110] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:26.264] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 7 [NodeInfo] [34mTransmitHistory: saved 1 entries to disk
+[2027-01-01 15:24:26.271] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 7 [NodeInfo] [34mInitial packet id 1840336588
+[2027-01-01 15:24:26.279] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 7 [NodeInfo] [34mPartially randomized packet id 2192301773
+[2027-01-01 15:24:26.284] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 7 [NodeInfo] [34mIgnore update from self
+[2027-01-01 15:24:26.300] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 7 [NodeInfo] [34mhandleReceived(LOCAL) (id=0x82abdecd fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 priority=64)
+[2027-01-01 15:24:26.308] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 7 [NodeInfo] [34mNo modules interested in portnum=4, src=LOCAL
+[2027-01-01 15:24:26.319] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 7 [NodeInfo] [32mPacket History - insert: Using new slot @uptime 7.877s TRACE NEW
+[2027-01-01 15:24:26.324] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 7 [NodeInfo] [34mExpand short PSK #1
+[2027-01-01 15:24:26.330] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 7 [NodeInfo] [34mUse AES128 key!
+[2027-01-01 15:24:26.347] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 7 [NodeInfo] [34menqueue for send (id=0x82abdecd fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0x38 priority=64)
+[2027-01-01 15:24:26.354] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 7 [NodeInfo] [34mtxGood=0,txRelay=0,rxGood=0,rxBad=0
+[2027-01-01 15:24:26.552] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 8 [RadioIf] [34mStarted Tx (id=0x82abdecd fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0x38 priority=64)
+[2027-01-01 15:24:26.560] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 8 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:24:26.761] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:26.778] [COM4/dtn2-BOOT1] [32mINFO  [0m| ??:??:?? 8 [Screen] [32mDone with boot screen
+[2027-01-01 15:24:26.783] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 8 [Screen] [34mShow standard frames
+[2027-01-01 15:24:26.789] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 8 [Screen] [34mShow 9 module frames
+[2027-01-01 15:24:26.796] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 8 [Screen] [34mAdded modules.  numframes: 9
+[2027-01-01 15:24:26.803] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 8 [Screen] [34mFinished build frames. numframes: 10
+[2027-01-01 15:24:27.011] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:27.470] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 9 [RadioIf] [34mPacket TX: 927ms
+[2027-01-01 15:24:27.486] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 9 [RadioIf] [34mCompleted sending (id=0x82abdecd fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0x38 priority=64)
+[2027-01-01 15:24:27.698] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:30.440] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 12 [RadioIf] [34mCorrected frequency offset: -351.656219
+[2027-01-01 15:24:30.457] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 12 [RadioIf] [34mLora RX (id=0x82abdecd fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=5.75 rxRSSI=-9 hopStart=3 relay=0xf4)
+[2027-01-01 15:24:30.462] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 12 [RadioIf] [34mPacket RX: 927ms
+[2027-01-01 15:24:30.484] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 12 [Router] [34mRx someone rebroadcasting for us (id=0x82abdecd fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=5.75 rxRSSI=-9 h
+[2027-01-01 15:24:30.492] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 12 [Router] [34mDidn't find pending packet
+[2027-01-01 15:24:30.502] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 12 [Router] [32mPacket History - insert: Reusing slot aged 4.186s TRACE MATCHED PACKET
+[2027-01-01 15:24:30.519] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 12 [Router] [34mIgnore dupe incoming msg (id=0x82abdecd fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=5.75 rxRSSI=-9 hopStart=
+[2027-01-01 15:24:30.527] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 12 [Router] [34mcancelSending id=0x82abdecd, removed=0
+[2027-01-01 15:24:30.535] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 12 [Router] [34mIncoming msg was filtered from 0x9e765838
+[2027-01-01 15:24:30.750] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:53.783] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 35 [RadioIf] [34mCorrected frequency offset: -351.656219
+[2027-01-01 15:24:53.800] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [RadioIf] [34mLora RX (id=0xc2be2a31 fr=0xf6fbbaf4 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 rxSNR=6.5 rxRSSI=-32 hopStart=3 relay=0xf4)
+[2027-01-01 15:24:53.805] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [RadioIf] [34mPacket RX: 927ms
+[2027-01-01 15:24:53.818] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 35 [Router] [32mPacket History - insert: Using new slot @uptime 35.383s TRACE NEW
+[2027-01-01 15:24:53.824] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mUse channel 0 (hash 0x8)
+[2027-01-01 15:24:53.831] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mExpand short PSK #1
+[2027-01-01 15:24:53.837] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mUse AES128 key!
+[2027-01-01 15:24:53.855] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mdecoded message (id=0xc2be2a31 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=6.5 rxRSSI=-32 hopStart=3 relay=0xf4)
+[2027-01-01 15:24:53.871] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mhandleReceived(REMOTE) (id=0xc2be2a31 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=6.5 rxRSSI=-32 hopStart=3 relay=0
+[2027-01-01 15:24:53.879] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mModule 'nodeinfo' wantsPacket=1
+[2027-01-01 15:24:53.889] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 35 [Router] [32mReceived nodeinfo from=0xf6fbbaf4, id=0xc2be2a31, portnum=4, payloadlen=69
+[2027-01-01 15:24:53.903] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mIncoming Pubkey:  0a 9f f6 08 70 6b 64 0f 86 75 a0 ed 2c 20 36 0e bc 48 4b ef 0d 0e 0b a2 24 a7 08 60 3c c7 ab 30
+[2027-01-01 15:24:53.912] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 35 [Router] [32mPublic Key set for node, not updating!
+[2027-01-01 15:24:53.925] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mSaved Pubkey:  0a 9f f6 08 70 6b 64 0f 86 75 a0 ed 2c 20 36 0e bc 48 4b ef 0d 0e 0b a2 24 a7 08 60 3c c7 ab 30
+[2027-01-01 15:24:53.934] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mUpdate changed=0 user dtn1/dtn1, id=0xf6fbbaf4, channel=0
+[2027-01-01 15:24:53.941] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mModule 'nodeinfo' considered
+[2027-01-01 15:24:53.952] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 35 [Router] [32mDTN: ##Contacto vivo por radio detectado!: nodo 0xf6fbbaf4 (Vecinos activos: 1)
+[2027-01-01 15:24:53.960] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:24:53.976] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mRouting sniffing (id=0xc2be2a31 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=6.5 rxRSSI=-32 hopStart=3 relay=0xf4)
+[2027-01-01 15:24:53.985] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 35 [Router] [32mRebroadcast received message coming from f4
+[2027-01-01 15:24:53.995] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 35 [Router] [32mPacket History - insert: Reusing slot aged 0.174s TRACE MATCHED PACKET
+[2027-01-01 15:24:54.002] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mExpand short PSK #1
+[2027-01-01 15:24:54.006] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mUse AES128 key!
+[2027-01-01 15:24:54.024] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34menqueue for send (id=0xc2be2a31 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=6.5 rxRSSI=-32 hopStart=3 relay=
+[2027-01-01 15:24:54.032] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mtxGood=1,txRelay=0,rxGood=2,rxBad=0
+[2027-01-01 15:24:54.038] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mrx_snr found. hop_limit:2 rx_snr:6.500000
+[2027-01-01 15:24:54.049] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mrx_snr found in packet. Setting tx delay:3640
+[2027-01-01 15:24:54.065] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mDelivering rx packet (id=0xc2be2a31 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=6.5 rxRSSI=-32 hopStart=3 relay=0xf
+[2027-01-01 15:24:54.074] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mUpdate DB node 0xf6fbbaf4, rx_time=0
+[2027-01-01 15:24:54.080] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 35 [Router] [32mSort took 0 milliseconds
+[2027-01-01 15:24:54.098] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mForwarding to phone (id=0xc2be2a31 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 rxSNR=6.5 rxRSSI=-32 hopStart=3 relay=0xf4
+[2027-01-01 15:24:54.105] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [Router] [34mModule 'routing' considered
+[2027-01-01 15:24:54.202] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 35 [DTNModule] [32mDTN: Despachando paquete 897453776 hacia nodo 0xf6fbbaf4 (Relevo Spray - Spray 3/5)
+[2027-01-01 15:24:54.210] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34mNo modules interested in portnum=1, src=LOCAL
+[2027-01-01 15:24:54.217] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34mlocalSend to channel 0
+[2027-01-01 15:24:54.225] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34mSetting next retransmission in 7922 msecs:
+[2027-01-01 15:24:54.240] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34m (id=0x357e0ed0 fr=0x00000000 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:24:54.250] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 35 [DTNModule] [32mPacket History - insert: Using new slot @uptime 35.811s TRACE NEW
+[2027-01-01 15:24:54.258] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34mSetting next hop for packet with dest 9e765a6c to 6c
+[2027-01-01 15:24:54.263] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34mUse PKI!
+[2027-01-01 15:24:54.271] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34mRandom nonce value: 1481765933
+[2027-01-01 15:24:54.360] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34mAttempt encrypt with nonce:  d0 0e 7e 35 2d f4 51 58 38 58 76 9e 00
+[2027-01-01 15:24:54.371] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34mAttempt encrypt with shared_key starting with:  56 16 31 da 63 09 5a 26
+[2027-01-01 15:24:54.388] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34menqueue for send (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 pr
+[2027-01-01 15:24:54.396] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 35 [DTNModule] [34mtxGood=1,txRelay=0,rxGood=2,rxBad=0
+[2027-01-01 15:24:54.406] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 35 [DTNModule] [32mtophone queue status queue is full, discard oldest
+[2027-01-01 15:24:54.614] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:57.751] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 39 [RadioIf] [34mStarted Tx (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 priority
+[2027-01-01 15:24:57.758] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 39 [RadioIf] [34m1 packets remain in the TX queue
+[2027-01-01 15:24:57.972] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:58.788] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 40 [RadioIf] [34mPacket TX: 1050ms
+[2027-01-01 15:24:58.807] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 40 [RadioIf] [34mCompleted sending (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 p
+[2027-01-01 15:24:58.820] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 40 [RadioIf] [34mrx_snr found. hop_limit:2 rx_snr:6.500000
+[2027-01-01 15:24:58.829] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 40 [RadioIf] [34mrx_snr found in packet. Setting tx delay:784
+[2027-01-01 15:24:59.031] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:24:59.678] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 41 [RadioIf] [34mStarted Tx (id=0xc2be2a31 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=6.5 rxRSSI=-32 hopStart=3 relay=0x38 p
+[2027-01-01 15:24:59.687] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 41 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:24:59.889] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:00.595] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 42 [RadioIf] [34mPacket TX: 927ms
+[2027-01-01 15:25:00.612] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 42 [RadioIf] [34mCompleted sending (id=0xc2be2a31 fr=0xf6fbbaf4 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=6.5 rxRSSI=-32 hopStart=3 relay
+[2027-01-01 15:25:00.822] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:02.148] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 43 [Router] [34mSending retransmission fr=0x0,to=0x9e765a6c,id=0x357e0ed0, tries left=2
+[2027-01-01 15:25:02.157] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 43 [Router] [32mPacket History - insert: Reusing slot aged 7.906s TRACE MATCHED PACKET
+[2027-01-01 15:25:02.167] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [Router] [34mSetting next hop for packet with dest 9e765a6c to 6c
+[2027-01-01 15:25:02.172] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [Router] [34mUse PKI!
+[2027-01-01 15:25:02.178] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [Router] [34mRandom nonce value: 1085377743
+[2027-01-01 15:25:02.266] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [Router] [34mAttempt encrypt with nonce:  d0 0e 7e 35 cf 8c b1 40 38 58 76 9e 00
+[2027-01-01 15:25:02.276] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [Router] [34mAttempt encrypt with shared_key starting with:  56 16 31 da 63 09 5a 26
+[2027-01-01 15:25:02.294] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [Router] [34menqueue for send (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 pr
+[2027-01-01 15:25:02.301] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [Router] [34mtxGood=3,txRelay=1,rxGood=2,rxBad=0
+[2027-01-01 15:25:02.310] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [Router] [34mSetting next retransmission in 7922 msecs:
+[2027-01-01 15:25:02.324] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [Router] [34m (id=0x357e0ed0 fr=0x00000000 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:25:02.387] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [RadioIf] [34mStarted Tx (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 priority
+[2027-01-01 15:25:02.394] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 43 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:25:02.608] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:03.425] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 44 [RadioIf] [34mPacket TX: 1050ms
+[2027-01-01 15:25:03.444] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 44 [RadioIf] [34mCompleted sending (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 nextHop=0x6c relay=0x38 p
+[2027-01-01 15:25:03.653] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:10.223] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 51 [Router] [34mSending retransmission fr=0x0,to=0x9e765a6c,id=0x357e0ed0, tries left=1
+[2027-01-01 15:25:10.232] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 51 [Router] [32mResetting next hop for packet with dest 0x9e765a6c
+[2027-01-01 15:25:10.242] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 51 [Router] [32mPacket History - insert: Reusing slot aged 8.080s TRACE MATCHED PACKET
+[2027-01-01 15:25:10.247] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 51 [Router] [34mUse PKI!
+[2027-01-01 15:25:10.254] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 51 [Router] [34mRandom nonce value: 1270216262
+[2027-01-01 15:25:10.342] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 51 [Router] [34mAttempt encrypt with nonce:  d0 0e 7e 35 46 f6 b5 4b 38 58 76 9e 00
+[2027-01-01 15:25:10.352] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 51 [Router] [34mAttempt encrypt with shared_key starting with:  56 16 31 da 63 09 5a 26
+[2027-01-01 15:25:10.369] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 51 [Router] [34menqueue for send (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 relay=0x38 priority=70)
+[2027-01-01 15:25:10.377] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 51 [Router] [34mtxGood=4,txRelay=1,rxGood=2,rxBad=0
+[2027-01-01 15:25:10.384] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 51 [Router] [34mSetting next retransmission in 7922 msecs:
+[2027-01-01 15:25:10.398] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 51 [Router] [34m (id=0x357e0ed0 fr=0x00000000 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 Portnum=1 priority=70)
+[2027-01-01 15:25:10.606] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 52 [RadioIf] [34mStarted Tx (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 relay=0x38 priority=70)
+[2027-01-01 15:25:10.614] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 52 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:25:10.817] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:11.646] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 53 [RadioIf] [34mPacket TX: 1050ms
+[2027-01-01 15:25:11.663] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 53 [RadioIf] [34mCompleted sending (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=3 Ch=0x0 encrypted len=106 hopStart=3 relay=0x38 priority=70)
+[2027-01-01 15:25:11.879] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:16.436] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 58 [RadioIf] [34mCorrected frequency offset: -340.031250
+[2027-01-01 15:25:16.455] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [RadioIf] [34mLora RX (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 0, WantAck=1, HopLim=2 Ch=0x0 encrypted len=106 rxSNR=5.5 rxRSSI=-21 hopStart=3 relay=0xf4)
+[2027-01-01 15:25:16.460] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [RadioIf] [34mPacket RX: 1050ms
+[2027-01-01 15:25:16.482] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mRx someone rebroadcasting for us (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 encrypted len=106 rxSNR=5.5 rxRSSI=-21
+[2027-01-01 15:25:16.488] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mGenerate implicit ack
+[2027-01-01 15:25:16.496] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mPartially randomized packet id 3887567566
+[2027-01-01 15:25:16.512] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mEnqueued local (id=0xe7b792ce fr=0x9e765838 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=357e0ed0 priority=120)
+[2027-01-01 15:25:16.520] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mcancelSending id=0x357e0ed0, removed=0
+[2027-01-01 15:25:16.530] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 58 [Router] [32mPacket History - insert: Reusing slot aged 6.291s TRACE MATCHED PACKET
+[2027-01-01 15:25:16.548] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mIgnore dupe incoming msg (id=0x357e0ed0 fr=0x9e765838 to=0x9e765a6c, transport = 1, WantAck=1, HopLim=2 Ch=0x0 encrypted len=106 rxSNR=5.5 rxRSSI=-21 hopStart
+[2027-01-01 15:25:16.555] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mcancelSending id=0x357e0ed0, removed=0
+[2027-01-01 15:25:16.563] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mIncoming msg was filtered from 0x9e765838
+[2027-01-01 15:25:16.582] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mRx someone rebroadcasting for us (id=0xe7b792ce fr=0x9e765838 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=357e0ed0 priority=1
+[2027-01-01 15:25:16.589] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mDidn't find pending packet
+[2027-01-01 15:25:16.599] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 58 [Router] [32mPacket History - insert: Using new slot @uptime 58.153s TRACE NEW
+[2027-01-01 15:25:16.615] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mhandleReceived(REMOTE) (id=0xe7b792ce fr=0x9e765838 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=357e0ed0 priority=120)
+[2027-01-01 15:25:16.622] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mModule 'routing' wantsPacket=1
+[2027-01-01 15:25:16.632] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 58 [Router] [32mReceived routing from=0x9e765838, id=0xe7b792ce, portnum=5, payloadlen=2
+[2027-01-01 15:25:16.649] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mRouting sniffing (id=0xe7b792ce fr=0x9e765838 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=357e0ed0 priority=120)
+[2027-01-01 15:25:16.658] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mReceived a ACK for 0x357e0ed0, stopping retransmissions
+[2027-01-01 15:25:16.672] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 58 [Router] [32mDTN: ACK recibido de 0x9e765838 no es del destino final 0x9e765a6c. Se mantiene custodia Spray en Flash.
+[2027-01-01 15:25:16.690] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mDelivering rx packet (id=0xe7b792ce fr=0x9e765838 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=357e0ed0 priority=120)
+[2027-01-01 15:25:16.695] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mIgnore update from self
+[2027-01-01 15:25:16.713] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mForwarding to phone (id=0xe7b792ce fr=0x9e765838 to=0x9e765838, transport = 0, WantAck=0, HopLim=0 Ch=0x0 Portnum=5 requestId=357e0ed0 priority=120)
+[2027-01-01 15:25:16.719] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 58 [Router] [34mModule 'routing' considered
+[2027-01-01 15:25:16.923] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:18.447] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 60 [34mSX126x AGC reset: warm sleep + Calibrate(0x7F)
+[2027-01-01 15:25:18.649] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:21.685] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 63 [Power] [34mBattery: usbPower=1, isCharging=1, batMv=4296, batPct=100
+[2027-01-01 15:25:21.887] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:26.357] [COM4/dtn2-BOOT1] [32mINFO  [0m| ??:??:?? 67 [NodeInfo] [32mSend our nodeinfo to mesh (wantReplies=0)
+[2027-01-01 15:25:26.364] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 67 [NodeInfo] [34mcancelSending id=0x82abdecd, removed=0
+[2027-01-01 15:25:26.371] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 67 [NodeInfo] [32mSend owner !9e765838/dtn2/dtn2
+[2027-01-01 15:25:26.379] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 67 [NodeInfo] [34mPartially randomized packet id 3182362319
+[2027-01-01 15:25:26.386] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 67 [NodeInfo] [34mIgnore update from self
+[2027-01-01 15:25:26.402] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 67 [NodeInfo] [34mhandleReceived(LOCAL) (id=0xbdaefecf fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x0 Portnum=4 priority=64)
+[2027-01-01 15:25:26.409] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 67 [NodeInfo] [34mNo modules interested in portnum=4, src=LOCAL
+[2027-01-01 15:25:26.419] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 67 [NodeInfo] [32mPacket History - insert: Using new slot @uptime 67.975s TRACE NEW
+[2027-01-01 15:25:26.425] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 67 [NodeInfo] [34mExpand short PSK #1
+[2027-01-01 15:25:26.431] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 67 [NodeInfo] [34mUse AES128 key!
+[2027-01-01 15:25:26.449] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 67 [NodeInfo] [34menqueue for send (id=0xbdaefecf fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0x38 priority=64)
+[2027-01-01 15:25:26.456] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 68 [NodeInfo] [34mtxGood=5,txRelay=1,rxGood=3,rxBad=0
+[2027-01-01 15:25:26.465] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 68 [NodeInfo] [32mtophone queue status queue is full, discard oldest
+[2027-01-01 15:25:26.669] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 68 [RadioIf] [34mStarted Tx (id=0xbdaefecf fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0x38 priority=64)
+[2027-01-01 15:25:26.676] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 68 [RadioIf] [34m0 packets remain in the TX queue
+[2027-01-01 15:25:26.881] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:27.584] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 69 [RadioIf] [34mPacket TX: 927ms
+[2027-01-01 15:25:27.602] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 69 [RadioIf] [34mCompleted sending (id=0xbdaefecf fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=3 Ch=0x8 encrypted len=91 hopStart=3 relay=0x38 priority=64)
+[2027-01-01 15:25:27.803] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:29.407] [COM4/dtn2-BOOT1] [34mDEBUG [0m| ??:??:?? 70 [RadioIf] [34mCorrected frequency offset: -343.906250
+[2027-01-01 15:25:29.425] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 70 [RadioIf] [34mLora RX (id=0xbdaefecf fr=0x9e765838 to=0xffffffff, transport = 0, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=6 rxRSSI=-26 hopStart=3 relay=0xf4)
+[2027-01-01 15:25:29.431] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 70 [RadioIf] [34mPacket RX: 927ms
+[2027-01-01 15:25:29.452] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 71 [Router] [34mRx someone rebroadcasting for us (id=0xbdaefecf fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=6 rxRSSI=-26 hop
+[2027-01-01 15:25:29.460] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 71 [Router] [34mDidn't find pending packet
+[2027-01-01 15:25:29.469] [COM4/dtn2-BOOT1] [0m[32mINFO  [0m| ??:??:?? 71 [Router] [32mPacket History - insert: Reusing slot aged 3.057s TRACE MATCHED PACKET
+[2027-01-01 15:25:29.487] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 71 [Router] [34mIgnore dupe incoming msg (id=0xbdaefecf fr=0x9e765838 to=0xffffffff, transport = 1, WantAck=0, HopLim=2 Ch=0x8 encrypted len=91 rxSNR=6 rxRSSI=-26 hopStart=3
+[2027-01-01 15:25:29.496] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 71 [Router] [34mcancelSending id=0xbdaefecf, removed=0
+[2027-01-01 15:25:29.504] [COM4/dtn2-BOOT1] [0m[34mDEBUG [0m| ??:??:?? 71 [Router] [34mIncoming msg was filtered from 0x9e765838
+[2027-01-01 15:25:29.708] [COM4/dtn2-BOOT1] [0m
+[2027-01-01 15:25:43.510] [HOST] --- Cut #1 finished: saw 'Spray 2/5' = False ---
